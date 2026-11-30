@@ -1,0 +1,576 @@
+/* Provenance Badge System for TSC Data Journalism Platform */
+
+/* Base badge styles - Container for badge content */
+.provenance-badge {
+    position: absolute;
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.15s ease;
+    user-select: none;
+    opacity: 0.8;
+    /* Smart positioning to avoid Chart.js legends and axes */
+    top: 8px;
+    right: 8px;
+    /* Reset any inherited styles that might interfere */
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    /* Ensure it doesn't collapse */
+    min-width: 24px !important;
+    min-height: 18px !important;
+    width: auto !important;
+    height: auto !important;
+    display: block !important;
+    overflow: visible;
+}
+
+/* Chart-specific positioning adjustments */
+.chart-container.has-legend .provenance-badge {
+    top: 8px;
+    right: 32px; /* Move left to avoid legend collision */
+}
+
+.chart-container.has-y-axis-labels .provenance-badge {
+    top: 8px;
+    right: 8px; /* Y-axis labels are on left, safe on right */
+}
+
+.chart-container.has-title .provenance-badge {
+    top: 32px; /* Move below chart title */
+    right: 8px;
+}
+
+/* Responsive positioning for different chart sizes */
+.chart-container.small .provenance-badge {
+    top: 4px;
+    right: 4px;
+    transform: scale(0.9);
+}
+
+.chart-container.large .provenance-badge {
+    top: 12px;
+    right: 12px;
+}
+
+.provenance-badge:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 1);
+    color: #333333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+/* Confidence level indicators - subtle color coding */
+.provenance-badge.confidence-high {
+    border-left: 2px solid #059669;
+}
+
+.provenance-badge.confidence-medium {
+    border-left: 2px solid #d97706;
+}
+
+.provenance-badge.confidence-low {
+    border-left: 2px solid #dc2626;
+}
+
+/* Badge content structure */
+.badge-source {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 1px;
+}
+
+.badge-details {
+    display: block;
+    opacity: 0.8;
+    font-size: 9px;
+}
+
+/* Provenance badge content structure (used by provenance-badge.js) */
+.provenance-badge-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-width: 24px !important;
+    min-height: 18px !important;
+    width: 24px !important;
+    height: 18px !important;
+    padding: 2px 4px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 3px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.confidence-indicator {
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.confidence-indicator.verified {
+    color: #059669;
+}
+
+.source-count {
+    font-size: 10px;
+    font-weight: 700;
+    color: #333;
+    line-height: 1;
+}
+
+/* Chart container positioning */
+.chart-container {
+    position: relative;
+    display: inline-block;
+}
+
+/* Compact provenance tooltip */
+.provenance-panel {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 4px;
+    background: #ffffff;
+    color: #333333;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 10px;
+    line-height: 1.3;
+    width: 240px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 1001;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: all 0.15s ease;
+    pointer-events: none;
+}
+
+/* REL.tgE.5: a closed panel sits below its chart (top: 100%). With only
+   opacity 0 it still took up room, so a chart inside a scroll box
+   (Appointees) scrolled into a blank strip the panel's height. Take a
+   closed panel out of layout entirely. */
+.provenance-panel:not(.active) {
+    display: none;
+}
+
+.provenance-panel.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Panel content styling - compact */
+.panel-header {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #111827;
+    font-size: 10px;
+}
+
+.panel-row {
+    margin-bottom: 3px;
+    display: block;
+}
+
+.panel-label {
+    color: #6b7280;
+    font-size: 9px;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 1px;
+}
+
+.panel-value {
+    color: #374151;
+    font-size: 10px;
+    display: block;
+    word-wrap: break-word;
+}
+
+.panel-link {
+    color: #2563eb;
+    text-decoration: none;
+    border-bottom: 1px dotted #93c5fd;
+}
+
+.panel-link:hover {
+    color: #1d4ed8;
+    border-bottom-color: #2563eb;
+}
+
+/* Source type indicators */
+.source-type-icon {
+    font-size: 10px;
+    margin-right: 2px;
+    display: inline-block;
+}
+
+/* Badge source type styling */
+.provenance-badge.source-official {
+    border-left: 3px solid #059669; /* Green for official */
+}
+
+.provenance-badge.source-verified {
+    border-left: 3px solid #0ea5e9; /* Blue for verified */
+}
+
+.provenance-badge.source-ai_generated {
+    border-left: 3px solid #f59e0b; /* Orange for AI-generated */
+}
+
+.provenance-badge.source-estimated {
+    border-left: 3px solid #8b5cf6; /* Purple for estimated */
+}
+
+.provenance-badge.source-hybrid {
+    border-left: 3px solid #64748b; /* Gray for hybrid */
+}
+
+/* Panel source type styling */
+.panel-value.source-type-official {
+    color: #059669;
+    font-weight: 500;
+}
+
+.panel-value.source-type-verified {
+    color: #0ea5e9;
+    font-weight: 500;
+}
+
+.panel-value.source-type-ai_generated {
+    color: #f59e0b;
+    font-weight: 500;
+}
+
+.panel-value.source-type-estimated {
+    color: #8b5cf6;
+    font-weight: 500;
+}
+
+.panel-value.source-type-hybrid {
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* Confidence dots indicator */
+.confidence-dots {
+    display: inline-flex;
+    gap: 2px;
+    margin-left: 4px;
+}
+
+.confidence-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #333333;
+}
+
+.confidence-dot.filled {
+    background: #22c55e;
+}
+
+.confidence-dot.medium {
+    background: #f59e0b;
+}
+
+.confidence-dot.low {
+    background: #ef4444;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+    .provenance-badge {
+        font-size: 8px;
+        padding: 1px 4px;
+        top: 4px;
+        right: 4px;
+        /* Larger touch target for mobile */
+        min-width: 32px !important;
+        min-height: 24px !important;
+    }
+
+    .chart-container.has-legend .provenance-badge {
+        top: 4px;
+        right: 24px;
+    }
+
+    .chart-container.has-title .provenance-badge {
+        top: 28px;
+        right: 4px;
+    }
+
+    .provenance-panel {
+        width: 200px;
+        font-size: 9px;
+        padding: 6px 8px;
+        /* Better mobile positioning */
+        top: 100%;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        margin-top: 8px;
+    }
+
+    .panel-header {
+        font-size: 9px;
+    }
+
+    .panel-label {
+        font-size: 8px;
+    }
+
+    .panel-value {
+        font-size: 9px;
+    }
+}
+
+/* Close button for panels */
+.panel-close {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    background: none;
+    border: none;
+    color: #999999;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 2px;
+    line-height: 1;
+}
+
+.panel-close:hover {
+    color: #ffffff;
+}
+
+/* Data quality indicators */
+.data-quality-indicator {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+}
+
+.data-quality-high {
+    background: #22c55e;
+}
+
+.data-quality-medium {
+    background: #f59e0b;
+}
+
+.data-quality-low {
+    background: #ef4444;
+}
+
+/* Methodology links */
+.methodology-link {
+    font-size: 9px;
+    color: #60a5fa;
+    text-decoration: none;
+    border-bottom: 1px dotted transparent;
+    margin-top: 4px;
+    display: inline-block;
+}
+
+.methodology-link:hover {
+    border-bottom-color: #60a5fa;
+}
+
+/* Loading state for badges */
+.provenance-badge.loading {
+    background: rgba(0, 0, 0, 0.5);
+    color: #999999;
+}
+
+.provenance-badge.loading::after {
+    content: '...';
+    animation: loading-dots 1.5s infinite;
+}
+
+@keyframes loading-dots {
+    0%, 20% { content: '.'; }
+    40% { content: '..'; }
+    60%, 100% { content: '...'; }
+}
+
+/* Error state */
+.provenance-badge.error {
+    background: rgba(239, 68, 68, 0.9);
+    border-left-color: #dc2626;
+}
+
+/* Consistent error state styling across platform */
+.alert-high, .error-banner.high, .provenance-badge.error {
+    background: rgba(239, 68, 68, 0.95) !important;
+    color: white !important;
+    border-left: 3px solid #dc2626 !important;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(239, 68, 68, 0.25);
+}
+
+.alert-medium, .error-banner.medium {
+    background: rgba(245, 158, 11, 0.95) !important;
+    color: white !important;
+    border-left: 3px solid #d97706 !important;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(245, 158, 11, 0.25);
+}
+
+.alert-success, .success-banner {
+    background: rgba(34, 197, 94, 0.95) !important;
+    color: white !important;
+    border-left: 3px solid #059669 !important;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.25);
+}
+
+/* Error banner animations */
+.error-banner, .alert-high, .alert-medium {
+    animation: slideInFromTop 0.3s ease-out;
+    margin-bottom: 16px;
+}
+
+@keyframes slideInFromTop {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Retry button styling in error states */
+.error-retry-btn, .alert-retry-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background 0.2s ease;
+}
+
+.error-retry-btn:hover, .alert-retry-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Accessibility improvements */
+.provenance-badge:focus {
+    outline: 2px solid #60a5fa;
+    outline-offset: 2px;
+}
+
+.provenance-panel {
+    /* Ensure panel is announced by screen readers */
+    role: region;
+}
+
+/* Phase 1 Enhancement: Authority Tier Styling */
+.provenance-badge.tier-a {
+    border-top: 2px solid #fbbf24; /* gold accent for Tier A */
+}
+
+.provenance-badge.tier-b {
+    border-top: 2px solid #e5e7eb; /* silver accent for Tier B */
+}
+
+.provenance-badge.tier-c {
+    border-top: 2px solid #3b82f6; /* blue accent for Tier C */
+}
+
+.provenance-badge.tier-d {
+    border-top: 2px solid #6b7280; /* gray accent for Tier D */
+}
+
+/* Temporal Health Styling */
+.provenance-badge.temporal-high {
+    box-shadow: 0 0 3px #10b981; /* green glow for fresh data */
+}
+
+.provenance-badge.temporal-medium {
+    box-shadow: 0 0 3px #f59e0b; /* amber glow for recent data */
+}
+
+.provenance-badge.temporal-caution {
+    box-shadow: 0 0 3px #f97316; /* orange glow for aging data */
+}
+
+.provenance-badge.temporal-warning {
+    box-shadow: 0 0 3px #ef4444; /* red glow for stale data */
+}
+
+/* Authority and temporal indicator spacing */
+.authority-indicator, .temporal-health {
+    margin: 0 2px;
+    font-size: 10px;
+}
+
+.authority-score {
+    font-size: 9px;
+    color: #6b7280;
+    font-weight: normal;
+}
+
+/* Conflict indicator styling */
+.conflict-indicator {
+    color: #dc2626;
+    font-weight: 500;
+}
+
+.view-conflicts-btn {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid #fca5a5;
+    color: #dc2626;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 9px;
+    cursor: pointer;
+    margin-left: 4px;
+}
+
+.view-conflicts-btn:hover {
+    background: rgba(239, 68, 68, 0.2);
+}
+
+/* Enhanced panel styling for new fields */
+.panel-value.temporal-high {
+    color: #059669;
+}
+
+.panel-value.temporal-medium {
+    color: #d97706;
+}
+
+.panel-value.temporal-caution {
+    color: #ea580c;
+}
+
+.panel-value.temporal-warning {
+    color: #dc2626;
+}
+
+/* Print styles - hide badges in print */
+@media print {
+    .provenance-badge,
+    .provenance-panel {
+        display: none;
+    }
+}

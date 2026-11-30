@@ -1,0 +1,83 @@
+{
+  "agency": "va",
+  "agency_name": "Department of Veterans Affairs",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+      "recipient_id": null,
+      "amount": 20142964983.85,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MCKESSON CORPORATION",
+      "recipient_id": null,
+      "amount": 8608918824.79,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "TRIWEST HEALTHCARE ALLIANCE CORP",
+      "recipient_id": null,
+      "amount": 8255039844.16,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "QTC MEDICAL SERVICES INC",
+      "recipient_id": null,
+      "amount": 1803818057.37,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "OPTUMSERVE HEALTH SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 1573874007.71,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "VETERANS EVALUATION SERVICES, INC",
+      "recipient_id": null,
+      "amount": 1137966519.71,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 887759679.87,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "recipient_id": null,
+      "amount": 826716158.22,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DELL FEDERAL SYSTEMS L.P",
+      "recipient_id": null,
+      "amount": 546383711.22,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LIBERTY IT SOLUTIONS LLC",
+      "recipient_id": null,
+      "amount": 510650029.85,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:48:27.776285",
+  "cached": false
+}

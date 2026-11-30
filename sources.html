@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Methods | FORM</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/covid-theme.css">
+    <link rel="stylesheet" href="css/bulletin-system.css?v=20260809d"/>
+    <link rel="stylesheet" href="css/provenance-badges.css">
+    <link rel="stylesheet" href="css/citation-modal.css">
+    <style>
+        .sources-page-content { color: #1f2937; line-height: 1.6; }
+        .sources-page-content h2,
+        .sources-page-content h3 { color: #111827; }
+
+        #sources-legend { margin: 24px 0; }
+        .tier-legend {
+            background: white;
+            border-radius: 8px;
+            padding: 20px 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+        .tier-legend h2 { margin: 0 0 12px 0; font-size: 18px; }
+        .tier-legend dl { display: grid; grid-template-columns: 140px 1fr; gap: 8px 16px; margin: 0; }
+        .tier-legend dt { font-weight: 600; }
+        .tier-legend dd { margin: 0; font-size: 14px; }
+        .tier-legend-cite { margin: 16px 0 0 0; font-size: 14px; }
+
+        .tier-pill {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+        .tier-pill.tier-a { background: #b45309; }
+        .tier-pill.tier-b { background: #6b7280; }
+        .tier-pill.tier-c { background: #2563eb; }
+        .tier-pill.tier-d { background: #374151; }
+
+        #sources-list { display: flex; flex-direction: column; gap: 20px; margin: 24px 0; }
+
+        .source-card {
+            background: white;
+            border-radius: 8px;
+            padding: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+            border-left: 4px solid #d1d5db;
+        }
+        .source-card.tier-a { border-left-color: #b45309; }
+        .source-card.tier-b { border-left-color: #6b7280; }
+        .source-card.tier-c { border-left-color: #2563eb; }
+        .source-card.tier-d { border-left-color: #374151; }
+
+        .source-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 12px;
+        }
+        .source-title-block { flex: 1; }
+        .source-name { margin: 0 0 4px 0; font-size: 20px; color: #111827; }
+        .source-fullname { margin: 0 0 6px 0; font-size: 14px; color: #6b7280; }
+        .source-url {
+            display: inline-block;
+            font-size: 13px;
+            color: #2563eb;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .source-url:hover { text-decoration: underline; }
+        .source-badge-container { flex-shrink: 0; min-width: 220px; }
+
+        .source-rationale {
+            background: #f9fafb;
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin: 12px 0;
+        }
+        .source-rationale strong { display: block; margin-bottom: 4px; color: #374151; font-size: 13px; }
+        .source-rationale p { margin: 0; font-size: 14px; color: #4b5563; }
+        /* Same colors as .tier-pill above, so a card's type box matches the Dataset types box. */
+        .source-rationale.tier-a { background: #b45309; }
+        .source-rationale.tier-b { background: #6b7280; }
+        .source-rationale.tier-c { background: #2563eb; }
+        .source-rationale.tier-d { background: #374151; }
+        .source-rationale[class*="tier-"] strong,
+        .source-rationale[class*="tier-"] p { color: white; }
+
+        .source-decision {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            margin: 8px 0;
+        }
+        .decision-approved { background: #d1fae5; color: #065f46; }
+        .decision-rejected { background: #fee2e2; color: #991b1b; }
+        .decision-pending { background: #fef3c7; color: #92400e; }
+        .decision-default { background: #e5e7eb; color: #374151; }
+
+        .source-decision-rationale { font-size: 14px; color: #4b5563; margin: 8px 0; }
+        .source-data-type { font-size: 14px; margin: 12px 0; }
+
+        .source-card h4 {
+            margin: 16px 0 6px 0;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #6b7280;
+        }
+        .source-scope, .source-data-access dl {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 4px 16px;
+            margin: 8px 0;
+            font-size: 14px;
+        }
+        .source-scope dt, .source-data-access dt { font-weight: 600; color: #374151; text-transform: capitalize; }
+        .source-scope dd, .source-data-access dd { margin: 0; color: #4b5563; }
+        .source-scope ul, .source-use-cases ul, .source-limitations ul, .source-standards ul {
+            margin: 4px 0;
+            padding-left: 20px;
+            font-size: 14px;
+            color: #4b5563;
+        }
+
+        .source-actions { margin-top: 20px; padding-top: 16px; border-top: 1px solid #e5e7eb; }
+        .source-cite-btn {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .source-cite-btn:hover { background: #1d4ed8; }
+
+        .sources-error {
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 24px 0;
+        }
+
+        #scope-conflicts h2 {
+            margin: 0 0 8px 0;
+            font-size: 22px;
+            color: #111827;
+        }
+        .scope-conflicts-intro {
+            color: #6b7280;
+            font-size: 14px;
+            margin: 0 0 16px 0;
+            max-width: 780px;
+        }
+        .scope-conflict-card {
+            border-left: 4px solid #d1d5db;
+            margin-top: 16px;
+        }
+        /* Data Notes and Change Log, merged here from the former Data Notes and
+           Change Log pages (REL.drA.26). Scoped so they cannot restyle the
+           source cards above. */
+        .methods-section { margin-top: 48px; }
+        .methods-section > h2 { font-size: 26px; margin: 0 0 8px 0; color: #111827; }
+        #data-notes { max-width: 960px; }
+        #data-notes .notes-intro, #data-notes .note-entry, #data-notes .notes-box,
+        #change-log .changelog-intro {
+            background: white;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin: 20px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+        }
+        #change-log { max-width: 780px; }
+        #change-log .changelog-intro p { font-size: 14px; margin: 0; }
+        #data-notes .notes-intro p, #data-notes .notes-intro li, #data-notes .notes-box p,
+        #data-notes .notes-box li, #data-notes .note-entry p, #data-notes .note-entry li { font-size: 14px; }
+        #data-notes .notes-intro h3.notes-box-title, #data-notes .notes-box h3.notes-box-title { margin: 0 0 8px 0; font-size: 18px; color: #111827; }
+        #data-notes .principles li { margin-bottom: 8px; }
+        #data-notes .principle-sources { color: #4b5563; font-size: 13px; }
+        #data-notes .notes-group > h3 { font-size: 20px; margin: 32px 0 4px 0; color: #111827; }
+        #data-notes .group-intro { font-size: 14px; color: #4b5563; margin: 0; }
+        #data-notes .note-entry { border-left: 4px solid #d1d5db; }
+        #data-notes .note-entry.kind-contradiction { border-left-color: #2563eb; }
+        #data-notes .note-entry.kind-gap { border-left-color: #6b7280; }
+        #data-notes .note-entry.kind-definition { border-left-color: #0f766e; }
+        #data-notes .note-entry.kind-our-error { border-left-color: #b45309; }
+        #data-notes .note-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+        #data-notes .note-head h4 { margin: 0; font-size: 17px; }
+        #data-notes .note-head h4 a { color: #111827; text-decoration: none; }
+        #data-notes .note-head h4 a:hover { text-decoration: underline; }
+        #data-notes .note-meta { color: #6b7280; font-size: 13px; margin: 4px 0 12px 0; }
+        #data-notes .note-field { margin: 8px 0; }
+        #data-notes .status-pill { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+        #data-notes .status-resolved { background: #dcfce7; color: #166534; }
+        #data-notes .status-held { background: #fef3c7; color: #92400e; }
+        #data-notes .status-open { background: #e0e7ff; color: #3730a3; }
+        #data-notes .table-wrap { overflow-x: auto; margin: 8px 0 12px 0; }
+        #data-notes table.side-by-side { border-collapse: collapse; width: 100%; font-size: 13px; }
+        #data-notes table.side-by-side th, #data-notes table.side-by-side td { border-bottom: 1px solid #e5e7eb; padding: 6px 8px; text-align: left; vertical-align: top; }
+        #data-notes table.side-by-side th { background: #f9fafb; font-weight: 600; }
+        #data-notes .gov-value { font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace; }
+        #data-notes .form-row td { background: #eff6ff; font-weight: 600; }
+        #data-notes .withheld { color: #6b7280; font-style: italic; }
+        #data-notes .check-found { color: #166534; font-weight: 600; }
+        #data-notes .check-not_found { color: #991b1b; font-weight: 600; }
+        #data-notes .check-not_checked { color: #6b7280; font-weight: 600; }
+        #data-notes code { font-size: 12px; background: #f3f4f6; padding: 1px 4px; border-radius: 4px; word-break: break-word; }
+        #data-notes .held-table table { font-size: 12px; }
+        #data-notes .held-table td:first-child code, #data-notes .held-table td:last-child { white-space: nowrap; }
+        #data-notes .held-table .table-wrap { max-height: 480px; overflow-y: auto; }
+        @media (max-width: 640px) {
+            #data-notes .notes-intro, #data-notes .note-entry, #data-notes .notes-box,
+            #change-log .changelog-intro { padding: 16px; }
+        }
+
+        section.method {
+            background: white;
+            border-radius: 8px;
+            padding: 24px;
+            margin: 16px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            scroll-margin-top: 24px;
+        }
+        section.method h2 {
+            margin: 0 0 12px 0;
+            font-size: 22px;
+            color: #111827;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 8px;
+        }
+        section.method p { margin: 8px 0; font-size: 15px; }
+        section.method code {
+            background: #f3f4f6;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+        section.method pre {
+            background: #1f2937;
+            color: #e5e7eb;
+            padding: 12px 16px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        section.method ul { margin: 8px 0; padding-left: 24px; }
+        section.method dl { margin: 8px 0; }
+        section.method dt { font-weight: 600; margin-top: 8px; }
+        section.method dd { margin: 0 0 4px 16px; color: #4b5563; }
+
+        .source-pill {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+            margin-right: 6px;
+        }
+        .source-pill.tier-a { background: #b45309; }
+        .source-pill.tier-b { background: #6b7280; }
+        .source-pill.tier-c { background: #2563eb; }
+        .source-pill.tier-d { background: #374151; }
+    </style>
+</head>
+<body class="covid-theme">
+    <header class="site-header"></header>
+    <script src="/js/components/site-header.js"></script>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Our Methods</h1>
+            <p>The figures on this beta site are drawn from official government records on the federal workforce, senior appointees, and contract spending: all publicly available data from the U.S. Office of Personnel Management and USASpending.gov. This page lists each data source, what information we use from it, and a link to the original source enabling all data points to be traced to a government website or resource.</p>
+            <p class="page-meta" id="sources-updated" style="font-size: 13px; color: #9ca3af; margin-top: 8px;"></p>
+        </div>
+    </section>
+
+    <main class="container sources-page-content">
+        <div id="sources-legend"></div>
+
+        <section id="sources-list" aria-label="External data sources"></section>
+
+        <section id="related-records" aria-label="Related public records" hidden style="margin-top: 32px;">
+            <h2 style="font-size: 18px; margin: 0 0 8px 0;">Related public records</h2>
+            <p style="font-size: 14px; margin: 0 0 8px 0;">No figure on this site is drawn from these. They are the public records on federal unions behind the union-represented positions shown on the Workforce page.</p>
+            <div id="related-records-list" style="display: flex; flex-direction: column; gap: 20px; margin: 16px 0;"></div>
+        </section>
+
+        <section id="scope-conflicts" aria-label="Cross-source scope checks" style="margin-top: 32px;"></section>
+
+        <section id="methods" aria-label="How the figures are computed" style="margin-top: 32px;">
+            <h2 style="font-size: 18px; margin: 0 0 8px 0;">How the figures are computed</h2>
+        <section id="usaspending" class="method">
+            <h2><span class="source-pill tier-a">Tier A</span>USASpending data ingestion</h2>
+            <p>Federal contract and award data is fetched from the official USASpending.gov API. We use the agency-level budgetary resources endpoint and the spending-by-award endpoint, paginated by agency and fiscal year.</p>
+            <p>Endpoints used:</p>
+            <ul>
+                <li><code>/api/v2/agency/{toptier_code}/budgetary_resources/?fiscal_year={fy}</code></li>
+                <li><code>/api/v2/search/spending_by_award/</code></li>
+                <li><code>/api/v2/spending/</code> (toptier breakdowns)</li>
+            </ul>
+            <p>Fetched data is stored as JSON under <code>data/</code>. Refresh is a manual step; we do not run live API calls from the browser.</p>
+            <p class="src-link">Code: [internal script, not in this copy] &middot; scripts/usaspending_common.py</p>
+        </section>
+        <section id="budgetary-resources-aggregate" class="method">
+            <h2><span class="source-pill tier-a">Tier A</span>Budgetary resources: what the aggregate totals include</h2>
+            <p>The top-of-page totals on <code>/spending</code> and <code>/budget-execution</code> are summed from the <code>agency_budgetary_resources</code> field returned by the USASpending API. This is a <em>broader</em> concept than the term "Budget Authority" as used in OMB Historical Tables; it is the union of every source of authority an agency had available to obligate in a given fiscal year.</p>
+            <p>Total Budgetary Resources includes:</p>
+            <ul>
+                <li>New budget authority enacted for the fiscal year (discretionary + mandatory)</li>
+                <li>Unobligated balances carried forward from prior years</li>
+                <li>Transfers from other accounts</li>
+                <li>Offsetting collections and receipts</li>
+                <li>Trust fund flows (for agencies with major trust funds: HHS Medicare/Medicaid, Treasury Social Security, etc.)</li>
+            </ul>
+            <p>Because of the carryover and trust-fund components, Total Budgetary Resources for a single agency in a single year can substantially exceed that agency's annual budget authority as reported in the President's Budget. For FY2025, for example, HHS reports $3.13T in Total Budgetary Resources via USASpending, while HHS's enacted discretionary budget authority is roughly $111B and its mandatory authority (Medicare, Medicaid, etc.) is roughly $1.8T; the gap is carryover, trust fund flows, and offsetting receipts.</p>
+            <p>If you need the narrower "Budget Authority" concept (e.g., for comparison to OMB Historical Tables), see the per-account Congressional Budget Justification (CBJ) page in the full site (not in this copy), which uses appropriated-account-level figures rather than aggregated budgetary resources.</p>
+            <p class="src-link">USASpending field reference: <a href="https://api.usaspending.gov/api/v2/references/data_dictionary/" rel="noopener noreferrer">api.usaspending.gov/api/v2/references/data_dictionary/</a> &middot; Build code: <code>[internal script, not in this copy]</code></p>
+        </section>
+        <section id="fedscope" class="method">
+            <h2><span class="source-pill tier-a">Tier A</span>FedScope employment data</h2>
+            <p>Federal employment counts come from the Office of Personnel Management's FedScope cubes (cubes.opm.gov). Fiscal-year series use the September snapshot of each year. Change figures (the Federal Overview and Workforce Changes pages) measure from January 2025, OPM's monthly snapshot for that month, to the latest release.</p>
+            <p>Caveat: AGYSUB codes are agency-defined and occasionally collide with each other across departments. For DoD specifically, Navy, Army, and Air Force have known duplicate sub-agency codes that require manual disambiguation.</p>
+        </section>
+        <section id="workforce-change-measures" class="method">
+            <h2><span class="source-pill tier-a">Tier A</span>Three workforce-change numbers, and why they differ</h2>
+            <p>Across the site you will see three headline figures for how the federal workforce changed. All three are correct; they measure different things over different windows and coverage. They should not be expected to match.</p>
+            <ul>
+                <li><strong>494,619 separations (Workforce page).</strong> Total separations since January 20, 2025, through August 2026, governmentwide, from OPM Workforce Changes. With 230,590 accessions over the same window, the implied net personnel-action flow is &minus;264,029. This is a <em>flow over about 19 months</em>, not a headcount level.</li>
+                <li><strong>&minus;274,167 positions reduced, &minus;12.1% (Federal Overview).</strong> Headcount snapshot delta: 2,274,914 (January 2025) to 2,000,747 (August 2026), across the 24 CFO Act agencies and select independent agencies (six agencies outside the CFO Act, shown together as &ldquo;Other agencies&rdquo;), from OPM FedScope. This is the <em>level change over about 19 months</em>.</li>
+                <li><strong>&minus;279,753, &minus;12.1% (governmentwide callout, Workforce page).</strong> Same snapshot and same window as the 274,167, but all federal agencies rather than the 30 on the Federal Overview: January 2025 (2,304,585) to August 2026 (2,024,832), OPM FedScope.</li>
+            </ul>
+            <p>All three cover about 19 months from January 2025. The gaps come from two axes: the measure (personnel-action flow vs headcount level) and the coverage (the 30 agencies on the Federal Overview vs all agencies). Nothing is inconsistent; the numbers answer different questions.</p>
+        </section>
+        <section id="calculations" class="method">
+            <h2><span class="source-pill tier-c">Tier C</span>Derived calculations (overview)</h2>
+            <p>Where FORM computes a number from primary data (rather than displaying a primary number directly) that calculation is rendered with a Tier C badge. The badge panel links here.</p>
+            <p>Two calculations dominate: the <a href="#hhi">Herfindahl-Hirschman index</a> (HHI) for market concentration, and <a href="#shannon-entropy">Shannon entropy</a> for contractor diversity. Both operate on shares (each contractor's portion of an agency's total spend), not raw dollar amounts, so they're scale-invariant.</p>
+            <p>All derived calculations are pure functions of the input data file at the time of fetch. We do not adjust, smooth, or fill in missing values; if a contractor doesn't appear in the source, it doesn't appear in our calculations.</p>
+        </section>
+        <section id="hhi" class="method">
+            <h2><span class="source-pill tier-c">Tier C</span>Herfindahl-Hirschman Index (HHI)</h2>
+            <p>HHI measures market concentration. For an agency with N contractors, where contractor <em>i</em> receives share <em>s<sub>i</sub></em> of total spending:</p>
+            <pre>HHI = Σ s_i² &nbsp; (i = 1..N)</pre>
+            <p>Shares are expressed as fractions in [0, 1], so HHI is in [0, 1] as well. By the DOJ Antitrust Division's standard convention HHI is sometimes scaled by 10,000 (so a monopoly is 10,000); FORM uses the unscaled fractional form unless stated otherwise.</p>
+            <p>Interpretation: HHI close to 0 means highly competitive (many small contractors, no concentration). HHI close to 1 means a monopoly (one contractor takes essentially all spend).</p>
+            <p class="src-link">Where used: <code>[page not in this copy]</code> agency detail view (HHI rendered as "HHI: 0.184" alongside effective contractor count when an agency is selected).</p>
+        </section>
+        <section id="shannon-entropy" class="method">
+            <h2><span class="source-pill tier-c">Tier C</span>Shannon entropy</h2>
+            <p>Entropy measures the diversity of contractor allocation. For shares <em>p<sub>i</sub></em> as above:</p>
+            <pre>H = − Σ p_i · log(p_i) &nbsp; (i = 1..N)</pre>
+            <p>Using the natural log gives entropy in nats; FORM uses log<sub>2</sub> so the units are bits. Higher entropy means a more even distribution of dollars across contractors; lower entropy means concentration on a few large recipients.</p>
+            <p>Entropy is the complement of HHI as a concentration view: HHI emphasises the largest few contributors; entropy weights all contributors equally and is more sensitive to the long tail.</p>
+            <p class="src-link">Where used: feeds the "Effective contractor count" metric on <code>[page not in this copy]</code> via 2<sup>H</sup>.</p>
+        </section>
+        <section id="hybrid-sources" class="method">
+            <h2><span class="source-pill tier-c">Tier C</span>Hybrid sources</h2>
+            <p>"Hybrid" badges (HYBRID source-type) mark visualizations whose underlying claim depends on data joined from two or more primary sources; for example, "average per-employee contract spend by agency," which requires both USASpending (numerator) and FedScope (denominator).</p>
+            <p>For hybrid views, the badge cites the primary sources combined and links here. The temporal-integration risk (different fiscal years between numerator and denominator) is handled by <a href="#temporal-integration">the temporal integration policy</a>.</p>
+            <p>We do not currently fuse data across sources at row-level (no record linkage for individual contractors across USASpending and SAM.gov, for example). Hybrid views are aggregate-only.</p>
+        </section>
+        <section id="conflict-resolution" class="method">
+            <h2><span class="source-pill tier-b">Tier B</span>Conflict resolution between sources</h2>
+            <p>When two sources report a different value for the same metric (e.g., USASpending says agency X obligated $66.3B in FY2025, while the agency's own Congressional Budget Justification claims $63.1B), FORM's conflict detector flags the variance and presents both alongside the badge.</p>
+            <p>The detector compares values pairwise and reports a conflict when both:</p>
+            <ul>
+                <li>the relative variance exceeds a threshold (default: 10% of the larger value), and</li>
+                <li>the absolute variance exceeds a significance floor (default: $1M).</li>
+            </ul>
+            <p>Severity is bucketed by relative variance: &lt;10% none, 10-25% medium, 25-50% high, &gt;50% critical. When a third independent source is available, the detector triangulates: whichever of the two competing values is closer to the third is reported as "supported by triangulation," but neither is silently dropped.</p>
+            <p class="src-link">Code: <code>js/components/conflict-detection.js</code></p>
+        </section>
+        <section id="temporal-integration" class="method">
+            <h2><span class="source-pill tier-c">Tier C</span>Temporal integration</h2>
+            <p>Different sources have different update cadences. USASpending refreshes daily; FedScope publishes annually in September; CBJ documents land once per fiscal year cycle.</p>
+            <p>When a FORM view combines data with mismatched fiscal years (e.g., FY2025 spending vs FY2024 headcount because the FY2025 FedScope snapshot has not been released yet), the badge's temporal-health indicator switches to <em>caution</em> and the panel notes the year mismatch explicitly.</p>
+            <p>Default temporal-health buckets are based on age since collection: ≤90 days <em>high</em>, ≤365 days <em>medium</em>, ≤540 days <em>caution</em>, otherwise <em>warning</em>. Per-source overrides can be passed via the badge's <code>temporalHealth</code> config when an annual-cadence source is being measured against a different rule (FedScope at 350 days is fresh by its own standards).</p>
+            <p class="src-link">Code: <code>js/components/provenance-badge.js</code> (calculateTemporalHealth)</p>
+        </section>
+        </section>
+
+    </main>
+
+    <script src="js/components/provenance-badge.js?v=20260507e"></script>
+    <script src="js/components/provenance-vault.js?v=20260507a"></script>
+    <script src="js/components/conflict-detection.js?v=20260507a"></script>
+    <script src="js/components/citation-manager.js?v=20260507a"></script>
+    <script src="js/external-sources-app.js?v=20260507a"></script>
+    <script src="js/mobile-nav.js?v=20260809"></script>
+    <footer class="site-footer"></footer>
+    <script src="/js/components/site-footer.js"></script>
+</body>
+</html>

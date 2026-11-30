@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>How Contract Spending Has Changed | FORM</title>
+    <meta name="description" content="Federal contract spending across major agencies from USASpending.gov, FY2024 and FY2025, with October to June of FY2025 and FY2026"/>
+
+    <link rel="stylesheet" href="/css/tailwind.min.css">
+
+    <script src="/js/vendor/chart.umd.min.js"></script>
+    <script src="/js/chart-defaults.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css?v=20260719h"/>
+    <link rel="stylesheet" href="css/covid-theme.css"/>
+    <link rel="stylesheet" href="css/bulletin-system.css?v=20260809d"/>
+    <link rel="stylesheet" href="css/provenance.css"/>
+    <link rel="stylesheet" href="css/nsf-theme.css"/>
+    <link rel="stylesheet" href="css/spending-ledger.css"/>
+    <link rel="stylesheet" href="css/provenance-badges.css"/>
+    <link rel="stylesheet" href="/css/glossary.css?v=20260807"/>
+
+    <script src="/js/site-config.js"></script>
+</head>
+<body class="covid-theme">
+    <a href="#main-content" class="absolute -top-full left-4 z-[100] rounded bg-nsf-navy px-4 py-2 text-white transition-all focus:top-4 focus:outline-none focus:ring-2 focus:ring-blue-500" aria-label="Skip to main content">
+        Skip to content
+    </a>
+
+    <header class="site-header"></header>
+    <script src="/js/components/site-header.js"></script>
+
+    <section class="hero">
+        <div class="container">
+            <h1>How Contract Spending Has Changed</h1>
+            <p>The data on this page covers federal contract data across major government agencies for FY24 and FY25, with October to June of FY25 and FY26 in the Contract Value Changes table where available, and allows a viewer to see changes in scope to vendors who receive federal contracts. The data on this page was sourced from <a href="https://www.usaspending.gov/" style="color: inherit;">USASpending.gov</a>.</p>
+        </div>
+    </section>
+
+
+    <main id="main-content">
+        <div class="container">
+
+
+
+
+
+            <section class="content-section" id="contract-section" style="margin-top: 32px;">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                    <h3 class="section-title" style="margin-bottom: 0;" id="contract-section-title">Contract Spending (FY2025)</h3>
+                    <div style="display: flex; gap: 4px; background: #f3f4f6; border-radius: 6px; padding: 2px;">
+                        <button class="contract-toggle" data-view="fy2025">FY2025</button>
+                        <button class="contract-toggle" data-view="changes">Contract Value Changes</button>
+                    </div>
+                </div>
+                <div style="margin-bottom: 16px;">
+                    <label for="contract-agency-select" style="font-size: 13px; color: #6b7280; margin-right: 8px;">Agency:</label>
+                    <select id="contract-agency-select"
+                            style="padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; background: white; cursor: pointer;">
+                        <option value="">Select agency...</option>
+                    </select>
+
+                    <div id="comparison-controls" style="margin-top: 12px; display: none;">
+                        <label style="font-size: 13px; color: #6b7280; margin-right: 8px;">Compare with:</label>
+                        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px;" id="comparison-checkboxes">
+                        </div>
+                        <div style="margin-top: 12px;">
+                            <label style="font-size: 13px; color: #6b7280; margin-right: 8px;">View:</label>
+                            <select id="comparison-metric" style="padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 4px; font-size: 13px;">
+                                <option value="total_spending">Total Contract Spending</option>
+                                <option value="top_categories">Top 5 Categories</option>
+                                <option value="contractor_overlap">Shared Contractors</option>
+                                <option value="timeline">Spending Timeline</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="chart-grid" id="single-agency-view" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+                    <div style="background: white; border-radius: 8px; padding: 16px;">
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 4px;">Top Contract Categories</h4>
+                        <div id="category-dim-toggle" class="view-mode-toggle" role="tablist" aria-label="Category coding" style="margin: 0 0 8px;">
+                            <button type="button" class="view-tab active" data-category-dim="psc" role="tab" aria-selected="true">PSC (what was bought)</button>
+                            <button type="button" class="view-tab" data-category-dim="naics" role="tab" aria-selected="false">NAICS (vendor industry)</button>
+                        </div>
+                        <p style="font-size: 11px; color: #6b7280; margin: 0 0 12px;">Click a category to filter the contractor table below.</p>
+                        <p style="font-size: 11px; color: #6b7280; margin: 0 0 12px; line-height: 1.5;">PSC (Product or Service Code) classifies what the government bought, the item or service; NAICS (North American Industry Classification System) classifies the vendor's industry. They are two independent codings, not levels of one hierarchy: a contract's PSC does not determine its NAICS, and one NAICS sector spans many PSCs. The category chart offers both codings as separate views; FY2024 to FY2025 category changes are shown for PSC only.</p>
+                        <div style="height: 350px;"><canvas id="contract-categories-chart"></canvas></div>
+                        <p class="bulletin-source-note">Source: <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USAspending.gov</a>.</p>
+                    </div>
+                    <div style="background: white; border-radius: 8px; padding: 16px;">
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 4px;">Contract Value by Subagency</h4>
+                        <p style="font-size: 11px; color: #6b7280; margin: 0 0 12px;">Click a subagency to filter the contractor table below.</p>
+                        <div style="height: 350px;"><canvas id="subagency-spending-chart"></canvas></div>
+                        <p class="bulletin-source-note">Source: <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USAspending.gov</a>.</p>
+                    </div>
+                </div>
+
+                <div id="multi-agency-view" style="display: none;">
+                    <div style="background: white; border-radius: 8px; padding: 20px; margin-bottom: 24px;">
+                        <h4 style="font-size: 16px; font-weight: 600; color: #374151; margin-bottom: 16px;" id="comparison-title">Agency Comparison</h4>
+                        <div style="height: 400px;"><canvas id="comparison-chart"></canvas></div>
+                        <p class="bulletin-source-note">Source: <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USAspending.gov</a>.</p>
+                    </div>
+
+                    <div class="chart-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+                        <div style="background: white; border-radius: 8px; padding: 16px;">
+                            <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Timeline Analysis</h4>
+                            <div style="height: 300px;"><canvas id="timeline-chart"></canvas></div>
+                            <p class="bulletin-source-note">Source: <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USAspending.gov</a>.</p>
+                        </div>
+                        <div style="background: white; border-radius: 8px; padding: 16px;">
+                            <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Shared Contractors</h4>
+                            <div style="height: 300px; overflow-y: auto;" id="shared-contractors-table">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p style="font-size: 11px; color: #6b7280; margin: 16px 0 4px;">Contractor names link to their USASpending.gov recipient profile (resolved by UEI where available).</p>
+                <p id="top-contractors-coverage" class="coverage-note" hidden style="font-size: 12px; color: #92400e; margin: 4px 0;"></p>
+                <p id="contract-period-note" hidden style="font-size: 12px; color: #4b5563; margin: 8px 0 4px; line-height: 1.5;"></p>
+                <div id="top-contractors-container" style="margin-top: 4px;"></div>
+
+                <div id="enhanced-trends-container" style="margin-top: 16px; display: none;">
+                </div>
+
+                <p class="bulletin-source-note">
+                    Source: <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USAspending.gov</a> (FY2025). PSC (Product or Service Code) classifies what the government bought, the item or service; NAICS (North American Industry Classification System) classifies the vendor's industry. They are two independent codings, not levels of one hierarchy: a contract's PSC does not determine its NAICS, and one NAICS sector spans many PSCs. The category chart offers both codings as separate views; FY2024 to FY2025 category changes are shown for PSC only.
+                </p>
+                <div id="fy-scatter-outer"></div>
+                <p class="bulletin-source-note">
+                    All spending data from <a href="https://www.usaspending.gov/" target="_blank" rel="noopener">USASpending.gov</a>,
+                    the official source for federal spending data maintained by the U.S. Department of the Treasury.
+                </p>
+                <p class="bulletin-source-note">
+                    Budget authority and obligation figures cover FY2017 through FY2025 for major tracked agencies; the partial FY2026 snapshot is not charted.
+                </p>
+            </section>
+
+
+            <div id="page-references-section" class="references-container">
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="site-footer"></footer>
+    <script src="/js/components/site-footer.js"></script>
+
+
+    <script src="js/components/provenance-badge.js"></script>
+    <script src="js/components/provenance-ontology.js"></script>
+    <script src="js/examples/provenance-integration.js"></script>
+    <script src="js/contractor-trends.js"></script>
+    <script src="js/contractor-trends-integration.js"></script>
+    <script src="js/access-control.js"></script>
+    <script src="js/contractor-api-client.js"></script>
+    <script src="js/spending-display.js"></script>
+    <script src="/js/shared/cfo-act.js"></script>
+    <script src="/js/components/coverage-note.js"></script>
+    <script src="js/contract-display.js?v=20260808"></script>
+    <script src="js/agency-comparison.js"></script>
+    <script src="js/account-contracts.js"></script>
+
+    <script>
+    (async function() {
+        try {
+            const resp = await fetch('data/usaspending_summary.json');
+            if (!resp.ok) return;
+            const data = await resp.json();
+            const agencies = data.agencies || {};
+
+            let totalBudget = 0, totalObligations = 0;
+            let prevBudget = 0;
+
+            Object.values(agencies).forEach(a => {
+                const fy = a.fiscal_years || {};
+                const fy25 = fy['2025'];
+                const fy24 = fy['2024'];
+                if (fy25) {
+                    totalBudget += fy25.budget || 0;
+                    totalObligations += fy25.obligated || 0;
+                }
+                if (fy24) {
+                    prevBudget += fy24.budget || 0;
+                }
+            });
+
+            function fmt(v) {
+                if (v >= 1e12) return '$' + (v / 1e12).toFixed(2) + 'T';
+                if (v >= 1e9) return '$' + (v / 1e9).toFixed(1) + 'B';
+                if (v >= 1e6) return '$' + (v / 1e6).toFixed(0) + 'M';
+                return '$' + v.toLocaleString();
+            }
+
+            document.getElementById('stat-total-budget').textContent = fmt(totalBudget);
+            document.getElementById('stat-total-obligations').textContent = fmt(totalObligations);
+
+            if (prevBudget > 0) {
+                const yoy = ((totalBudget - prevBudget) / prevBudget * 100).toFixed(1);
+                const el = document.getElementById('stat-yoy-change');
+                el.textContent = (yoy > 0 ? '+' : '') + yoy + '%';
+                el.classList.add(yoy >= 0 ? 'positive' : 'negative');
+            }
+        } catch (e) {
+            console.warn('Could not compute spending stats:', e);
+        }
+    })();
+    </script>
+
+    <script>
+        // Initialize provenance tracking for spending page
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.TSCProvenance && window.ProvenanceOntology) {
+                // Setup comprehensive provenance for contractor spending page
+                TSCProvenance.integrateSpendingPageProvenance();
+                console.log('Spending page provenance system activated');
+            } else {
+                console.warn('Provenance system not fully loaded');
+            }
+        });
+    </script>
+
+    <script src="/js/components/glossary.js?v=20260807" defer></script>
+    <script src="js/mobile-nav.js?v=20260809"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "agency": "ag",
+  "agency_name": "Department of Agriculture",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "TYSON FOODS INC.",
+      "recipient_id": null,
+      "amount": 238450869.51,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PERIMETER SOLUTIONS LP",
+      "recipient_id": null,
+      "amount": 188629701.87,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DAWSON'S REALTY & MORTGAGES, INC.",
+      "recipient_id": null,
+      "amount": 118881779.43,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BONGARDS CREAMERIES",
+      "recipient_id": null,
+      "amount": 112384511.43,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "STUTZ PACKING COMPANY",
+      "recipient_id": null,
+      "amount": 104916738.79,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ACCENTURE FEDERAL SERVICES LLC",
+      "recipient_id": null,
+      "amount": 102733978.23,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ARCHER-DANIELS-MIDLAND COMPANY",
+      "recipient_id": null,
+      "amount": 99335985.61,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CHS INC.",
+      "recipient_id": null,
+      "amount": 97333901.15,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CARAHSOFT TECHNOLOGY CORP",
+      "recipient_id": null,
+      "amount": 96687565.75,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DIDION, INC.",
+      "recipient_id": null,
+      "amount": 96572027.68,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:50:59.706190",
+  "cached": false
+}

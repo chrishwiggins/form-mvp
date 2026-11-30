@@ -1,0 +1,7301 @@
+{
+  "version": "1.0.0",
+  "created": "2026-07-19T07:27:42.412874",
+  "source": "OPM FedScope Accessions record-level cube (202404 to 202503), one row per accession, aggregated over all 12 months, by the ACC (accession type) field. File: 'March_2025_Accessions.txt'. Regenerate: uv run python3 [internal script, not in this copy]",
+  "period": "202404 to 202503",
+  "months": [
+    "202404",
+    "202405",
+    "202406",
+    "202407",
+    "202408",
+    "202409",
+    "202410",
+    "202411",
+    "202412",
+    "202501",
+    "202502",
+    "202503"
+  ],
+  "note": "Categories are OPM's native ACC accession-type field: competitive, excepted, and SES are the three new-hire types (the verbatim's 'where they are hiring'); transfer-in is shown separately because a transfer is not a new hire. Built from the record-level cube on the ACC field (0 redacted rows), so every accession is attributed to a real agency/subagency. (The TOA appointment-type field carries the same service names but is REDACTED for 37% of rows, so it was not used.) Window Apr 2024 - Mar 2025 is OPM's newest accessions release.",
+  "category_order": [
+    "competitive",
+    "excepted",
+    "ses",
+    "transfer"
+  ],
+  "category_labels": {
+    "competitive": "Competitive Service (new hire)",
+    "excepted": "Excepted Service (new hire)",
+    "ses": "Senior Executive Service (new hire)",
+    "transfer": "Transfer In"
+  },
+  "grand_totals": {
+    "competitive": 132645,
+    "excepted": 96794,
+    "ses": 701,
+    "transfer": 13423
+  },
+  "grand_total": 243563,
+  "masked_small_cells": {
+    "totals": {
+      "competitive": 0,
+      "excepted": 0,
+      "ses": 0,
+      "transfer": 0
+    },
+    "total": 0
+  },
+  "agency_count": 121,
+  "agencies": [
+    {
+      "agency_code": "VA",
+      "name": "DEPARTMENT OF VETERANS AFFAIRS",
+      "totals": {
+        "competitive": 6223,
+        "excepted": 22621,
+        "ses": 22,
+        "transfer": 606
+      },
+      "total": 29472,
+      "subagencies": [
+        {
+          "subagency_code": "VATA",
+          "name": "VETERANS HEALTH ADMINISTRATION",
+          "totals": {
+            "competitive": 4305,
+            "excepted": 21392,
+            "ses": 2,
+            "transfer": 227
+          },
+          "total": 25926
+        },
+        {
+          "subagency_code": "VALA",
+          "name": "VETERANS BENEFITS ADMINISTRATION",
+          "totals": {
+            "competitive": 1237,
+            "excepted": 845,
+            "ses": 2,
+            "transfer": 160
+          },
+          "total": 2244
+        },
+        {
+          "subagency_code": "VAPA",
+          "name": "NATIONAL CEMETERY ADMINISTRATION",
+          "totals": {
+            "competitive": 308,
+            "excepted": 31,
+            "ses": 0,
+            "transfer": 15
+          },
+          "total": 354
+        },
+        {
+          "subagency_code": "VADG",
+          "name": "EXECUTIVE DIRECTOR, OFFICE OF ACQUISITION AND LOGISTICS",
+          "totals": {
+            "competitive": 115,
+            "excepted": 26,
+            "ses": 0,
+            "transfer": 39
+          },
+          "total": 180
+        },
+        {
+          "subagency_code": "VAAD",
+          "name": "BOARD OF VETERANS APPEALS",
+          "totals": {
+            "competitive": 3,
+            "excepted": 142,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 147
+        },
+        {
+          "subagency_code": "VAEB",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR INFORMATION AND TECHNOLOGY",
+          "totals": {
+            "competitive": 63,
+            "excepted": 17,
+            "ses": 0,
+            "transfer": 34
+          },
+          "total": 114
+        },
+        {
+          "subagency_code": "VADD",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR FINANCE",
+          "totals": {
+            "competitive": 58,
+            "excepted": 26,
+            "ses": 0,
+            "transfer": 15
+          },
+          "total": 99
+        },
+        {
+          "subagency_code": "VAAA",
+          "name": "OFFICE OF THE SECRETARY",
+          "totals": {
+            "competitive": 40,
+            "excepted": 35,
+            "ses": 8,
+            "transfer": 13
+          },
+          "total": 96
+        },
+        {
+          "subagency_code": "VAAF",
+          "name": "INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 28,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 45
+          },
+          "total": 83
+        },
+        {
+          "subagency_code": "VAAE",
+          "name": "GENERAL COUNSEL",
+          "totals": {
+            "competitive": 4,
+            "excepted": 46,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 52
+        },
+        {
+          "subagency_code": "VABC",
+          "name": "CHIEF HUMAN CAPITAL OFFICER",
+          "totals": {
+            "competitive": 7,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 24
+        },
+        {
+          "subagency_code": "VAAI",
+          "name": "ELECTRONIC HEALTH RECORD MODERNIZATION",
+          "totals": {
+            "competitive": 14,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 23
+        },
+        {
+          "subagency_code": "VAHG",
+          "name": "VET CUSTOMER EXPER (VCE)",
+          "totals": {
+            "competitive": 7,
+            "excepted": 6,
+            "ses": 1,
+            "transfer": 7
+          },
+          "total": 21
+        },
+        {
+          "subagency_code": "VAGB",
+          "name": "EXECUTIVE DIRECTOR FOR SECURITY AND LAW ENFORCEMENT",
+          "totals": {
+            "competitive": 5,
+            "excepted": 13,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 20
+        },
+        {
+          "subagency_code": "VAHA",
+          "name": "OFFICE OF ENTERPRISE INTEGRATION",
+          "totals": {
+            "competitive": 7,
+            "excepted": 7,
+            "ses": 2,
+            "transfer": 4
+          },
+          "total": 20
+        },
+        {
+          "subagency_code": "VAAJ",
+          "name": "OFFICE OF ACCOUNTABILITY AND WHISTLEBLOWER PROTECTION",
+          "totals": {
+            "competitive": 4,
+            "excepted": 4,
+            "ses": 1,
+            "transfer": 6
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "VADA",
+          "name": "IMMEDIATE OFFICE OF THE ASSISTANT SECRETARY FOR MANAGEMENT",
+          "totals": {
+            "competitive": 5,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 13
+        },
+        {
+          "subagency_code": "VABF",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR OFFICE OF RESOLUTION MANAGEMENT",
+          "totals": {
+            "competitive": 6,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 13
+        },
+        {
+          "subagency_code": "VAKA",
+          "name": "IMMEDIATE OFFICE OF THE ASSISTANT SECRETARY FOR CONGRESSIONAL AND LEGISLATIVE AFFAIRS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 4,
+            "ses": 1,
+            "transfer": 0
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "VAGA",
+          "name": "IMMEDIATE OFFICE OF THE ASSISTANT SECRETARY FOR OPERATIONS, SECURITY, AND PREPAREDNESS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "VAKB",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR CONGRESSIONAL AFFAIRS",
+          "totals": {
+            "competitive": 2,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "VAJA",
+          "name": "OFFICE OF THE ASSISTANT SECRETARY FOR PUBLIC AND INTERGOVERNMENTAL AFFAIRS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "VABE",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR ADMINISTRATION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "VAJB",
+          "name": "DEPUTY ASSISTANCE SECRETARY FOR INTERGOVERNMENTAL AFFAIRS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 2,
+            "transfer": 0
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "VAJC",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR PUBLIC AFFAIRS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 1,
+            "transfer": 0
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "VADE",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR FMBTS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 1
+        },
+        {
+          "subagency_code": "VADC",
+          "name": "DEPUTY ASSISTANT SECRETARY FOR BUDGET",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "HS",
+      "name": "DEPARTMENT OF HOMELAND SECURITY",
+      "totals": {
+        "competitive": 8030,
+        "excepted": 17560,
+        "ses": 56,
+        "transfer": 1013
+      },
+      "total": 26659,
+      "subagencies": [
+        {
+          "subagency_code": "HSBC",
+          "name": "TRANSPORTATION SECURITY ADMINISTRATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 9881,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 9881
+        },
+        {
+          "subagency_code": "HSCB",
+          "name": "FEDERAL EMERGENCY MANAGEMENT AGENCY",
+          "totals": {
+            "competitive": 297,
+            "excepted": 4738,
+            "ses": 5,
+            "transfer": 131
+          },
+          "total": 5171
+        },
+        {
+          "subagency_code": "HSBD",
+          "name": "CUSTOMS AND BORDER PROTECTION",
+          "totals": {
+            "competitive": 3615,
+            "excepted": 679,
+            "ses": 5,
+            "transfer": 216
+          },
+          "total": 4515
+        },
+        {
+          "subagency_code": "HSAB",
+          "name": "CITIZENSHIP AND IMMIGRATION SERVICES",
+          "totals": {
+            "competitive": 1926,
+            "excepted": 286,
+            "ses": 3,
+            "transfer": 173
+          },
+          "total": 2388
+        },
+        {
+          "subagency_code": "HSBB",
+          "name": "IMMIGRATION AND CUSTOMS ENFORCEMENT",
+          "totals": {
+            "competitive": 808,
+            "excepted": 480,
+            "ses": 7,
+            "transfer": 122
+          },
+          "total": 1417
+        },
+        {
+          "subagency_code": "HSAD",
+          "name": "U.S. SECRET SERVICE",
+          "totals": {
+            "competitive": 158,
+            "excepted": 757,
+            "ses": 1,
+            "transfer": 72
+          },
+          "total": 988
+        },
+        {
+          "subagency_code": "HSAC",
+          "name": "U.S. COAST GUARD",
+          "totals": {
+            "competitive": 662,
+            "excepted": 105,
+            "ses": 2,
+            "transfer": 131
+          },
+          "total": 900
+        },
+        {
+          "subagency_code": "HSAA",
+          "name": "DHS HEADQUARTERS",
+          "totals": {
+            "competitive": 236,
+            "excepted": 414,
+            "ses": 31,
+            "transfer": 82
+          },
+          "total": 763
+        },
+        {
+          "subagency_code": "HSCA",
+          "name": "CYBERSECURITY AND INFRASTRUCTURE SECURITY AGENCY",
+          "totals": {
+            "competitive": 193,
+            "excepted": 120,
+            "ses": 1,
+            "transfer": 24
+          },
+          "total": 338
+        },
+        {
+          "subagency_code": "HSBE",
+          "name": "FEDERAL LAW ENFORCEMENT TRAINING CENTERS",
+          "totals": {
+            "competitive": 90,
+            "excepted": 66,
+            "ses": 0,
+            "transfer": 18
+          },
+          "total": 174
+        },
+        {
+          "subagency_code": "HSAE",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 27,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 29
+          },
+          "total": 64
+        },
+        {
+          "subagency_code": "HSFA",
+          "name": "SCIENCE AND TECHNOLOGY DIRECTORATE",
+          "totals": {
+            "competitive": 12,
+            "excepted": 15,
+            "ses": 1,
+            "transfer": 6
+          },
+          "total": 34
+        },
+        {
+          "subagency_code": "HSDA",
+          "name": "DOMESTIC NUCLEAR DETECTION OFFICE",
+          "totals": {
+            "competitive": 6,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 26
+        }
+      ]
+    },
+    {
+      "agency_code": "AR",
+      "name": "DEPARTMENT OF THE ARMY",
+      "totals": {
+        "competitive": 14650,
+        "excepted": 7722,
+        "ses": 15,
+        "transfer": 2058
+      },
+      "total": 24445,
+      "subagencies": [
+        {
+          "subagency_code": "ARNG",
+          "name": "ARMY NATIONAL GUARD UNITS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 4585,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 4588
+        },
+        {
+          "subagency_code": "ARCE",
+          "name": "U.S. ARMY CORPS OF ENGINEERS",
+          "totals": {
+            "competitive": 3559,
+            "excepted": 320,
+            "ses": 2,
+            "transfer": 238
+          },
+          "total": 4119
+        },
+        {
+          "subagency_code": "ARXA",
+          "name": "UNITED STATES ARMY INSTALLATION MANAGEMENT COMMAND",
+          "totals": {
+            "competitive": 2243,
+            "excepted": 458,
+            "ses": 0,
+            "transfer": 323
+          },
+          "total": 3024
+        },
+        {
+          "subagency_code": "ARAF",
+          "name": "UNITED STATES ARMY FUTURES COMMAND",
+          "totals": {
+            "competitive": 977,
+            "excepted": 55,
+            "ses": 1,
+            "transfer": 27
+          },
+          "total": 1060
+        },
+        {
+          "subagency_code": "ARTC",
+          "name": "U.S. ARMY TRAINING AND DOCTRINE COMMAND",
+          "totals": {
+            "competitive": 631,
+            "excepted": 292,
+            "ses": 0,
+            "transfer": 92
+          },
+          "total": 1015
+        },
+        {
+          "subagency_code": "ARX7",
+          "name": "U.S. ARMY TANK-AUTOMOTIVE AND ARMAMENT COMMAND (TACOM)",
+          "totals": {
+            "competitive": 796,
+            "excepted": 66,
+            "ses": 0,
+            "transfer": 26
+          },
+          "total": 888
+        },
+        {
+          "subagency_code": "ARJA",
+          "name": "JOINT ACTIVITIES",
+          "totals": {
+            "competitive": 208,
+            "excepted": 141,
+            "ses": 1,
+            "transfer": 436
+          },
+          "total": 786
+        },
+        {
+          "subagency_code": "ARCH",
+          "name": "US ARMY CIVILIAN HUMAN RESOURCES AGENCY",
+          "totals": {
+            "competitive": 493,
+            "excepted": 89,
+            "ses": 0,
+            "transfer": 149
+          },
+          "total": 731
+        },
+        {
+          "subagency_code": "ARHR",
+          "name": "U.S. ARMY RESERVE COMMAND",
+          "totals": {
+            "competitive": 471,
+            "excepted": 191,
+            "ses": 0,
+            "transfer": 25
+          },
+          "total": 687
+        },
+        {
+          "subagency_code": "ARMC",
+          "name": "U.S. ARMY MEDICAL COMMAND",
+          "totals": {
+            "competitive": 424,
+            "excepted": 17,
+            "ses": 0,
+            "transfer": 84
+          },
+          "total": 525
+        },
+        {
+          "subagency_code": "ARAP",
+          "name": "U. S. MILITARY ENTRANCE PROCESSING COMMAND",
+          "totals": {
+            "competitive": 453,
+            "excepted": 35,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 493
+        },
+        {
+          "subagency_code": "ARXQ",
+          "name": "U.S. ARMY JOINT MUNITIONS COMMAND",
+          "totals": {
+            "competitive": 415,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 421
+        },
+        {
+          "subagency_code": "ARX6",
+          "name": "U.S. ARMY AVIATION AND MISSILE COMMAND",
+          "totals": {
+            "competitive": 364,
+            "excepted": 32,
+            "ses": 0,
+            "transfer": 20
+          },
+          "total": 416
+        },
+        {
+          "subagency_code": "ARAS",
+          "name": "U.S. ARMY INTELLIGENCE AND SECURITY COMMAND",
+          "totals": {
+            "competitive": 0,
+            "excepted": 412,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 412
+        },
+        {
+          "subagency_code": "ARXD",
+          "name": "U. S. ARMY CONTRACTING COMMAND",
+          "totals": {
+            "competitive": 285,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 110
+          },
+          "total": 406
+        },
+        {
+          "subagency_code": "ARXC",
+          "name": "U.S. ARMY SUSTAINMENT COMMAND",
+          "totals": {
+            "competitive": 330,
+            "excepted": 27,
+            "ses": 1,
+            "transfer": 39
+          },
+          "total": 397
+        },
+        {
+          "subagency_code": "ARX8",
+          "name": "U.S. ARMY COMMUNICATIONS ELECTRONICS COMMAND",
+          "totals": {
+            "competitive": 321,
+            "excepted": 48,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 376
+        },
+        {
+          "subagency_code": "ARCB",
+          "name": "U.S. ARMY CRIMINAL INVESTIGATION COMMAND",
+          "totals": {
+            "competitive": 251,
+            "excepted": 53,
+            "ses": 0,
+            "transfer": 33
+          },
+          "total": 337
+        },
+        {
+          "subagency_code": "AR2A",
+          "name": "UNITED STATES ARMY CYBER COMMAND",
+          "totals": {
+            "competitive": 10,
+            "excepted": 302,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 312
+        },
+        {
+          "subagency_code": "ARAE",
+          "name": "U.S. ARMY ACQUISITION SUPPORT CENTER",
+          "totals": {
+            "competitive": 276,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 20
+          },
+          "total": 307
+        },
+        {
+          "subagency_code": "ARTA",
+          "name": "U.S. ARMY RECRUITING COMMAND AND U.S. ARMY CADET COMMAND",
+          "totals": {
+            "competitive": 238,
+            "excepted": 16,
+            "ses": 0,
+            "transfer": 24
+          },
+          "total": 278
+        },
+        {
+          "subagency_code": "ARFC",
+          "name": "U.S. ARMY FORCES COMMAND",
+          "totals": {
+            "competitive": 207,
+            "excepted": 31,
+            "ses": 0,
+            "transfer": 23
+          },
+          "total": 261
+        },
+        {
+          "subagency_code": "ARSE",
+          "name": "HQDA FIELD OPERATING AGENCIES AND STAFF SUPPORT AGENCIES AND STAFF SUPPORT AGENCIES",
+          "totals": {
+            "competitive": 112,
+            "excepted": 125,
+            "ses": 0,
+            "transfer": 18
+          },
+          "total": 255
+        },
+        {
+          "subagency_code": "ARAT",
+          "name": "U.S. ARMY TEST AND EVALUATION COMMAND",
+          "totals": {
+            "competitive": 191,
+            "excepted": 14,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 208
+        },
+        {
+          "subagency_code": "ARSP",
+          "name": "U.S. SPECIAL OPERATIONS COMMAND (ARMY)",
+          "totals": {
+            "competitive": 137,
+            "excepted": 35,
+            "ses": 0,
+            "transfer": 19
+          },
+          "total": 191
+        },
+        {
+          "subagency_code": "ARP1",
+          "name": "U.S. ARMY, PACIFIC",
+          "totals": {
+            "competitive": 107,
+            "excepted": 35,
+            "ses": 0,
+            "transfer": 38
+          },
+          "total": 180
+        },
+        {
+          "subagency_code": "ARSA",
+          "name": "OFFICE OF THE SECRETARY OF THE ARMY",
+          "totals": {
+            "competitive": 70,
+            "excepted": 54,
+            "ses": 4,
+            "transfer": 31
+          },
+          "total": 159
+        },
+        {
+          "subagency_code": "ARXF",
+          "name": "UNITED STATES ARMY FINANCIAL MANAGEMENT COMMAND",
+          "totals": {
+            "competitive": 121,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 23
+          },
+          "total": 144
+        },
+        {
+          "subagency_code": "ARCS",
+          "name": "IMMEDIATE OFFICE OF THE CHIEF OF STAFF OF THE ARMY",
+          "totals": {
+            "competitive": 65,
+            "excepted": 40,
+            "ses": 2,
+            "transfer": 30
+          },
+          "total": 137
+        },
+        {
+          "subagency_code": "ARXT",
+          "name": "U.S. ARMY MILITARY SURFACE DEPLOYMENT AND DISTRIBUTION COMMAND",
+          "totals": {
+            "competitive": 102,
+            "excepted": 5,
+            "ses": 1,
+            "transfer": 28
+          },
+          "total": 136
+        },
+        {
+          "subagency_code": "ARSB",
+          "name": "FIELD OPERATING OFFICES OF THE OFFICE OF THE SECRETARY OF THE ARMY",
+          "totals": {
+            "competitive": 99,
+            "excepted": 13,
+            "ses": 0,
+            "transfer": 18
+          },
+          "total": 130
+        },
+        {
+          "subagency_code": "ARGB",
+          "name": "OFFICE OF THE CHIEF OF THE NATIONAL GUARD BUREAU",
+          "totals": {
+            "competitive": 80,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 18
+          },
+          "total": 107
+        },
+        {
+          "subagency_code": "ARE1",
+          "name": "IMMEDIATE OFFICE OF THE COMMANDER-IN-CHIEF OF THE U.S. ARMY EUROPE AND SEVENTH ARMY",
+          "totals": {
+            "competitive": 54,
+            "excepted": 15,
+            "ses": 1,
+            "transfer": 30
+          },
+          "total": 100
+        },
+        {
+          "subagency_code": "ARHC",
+          "name": "US ARMY HUMAN RESOURCES COMMAND (DRU)",
+          "totals": {
+            "competitive": 65,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 10
+          },
+          "total": 82
+        },
+        {
+          "subagency_code": "ARE2",
+          "name": "21ST THEATER SUSTAINMENT COMMAND (TSC)",
+          "totals": {
+            "competitive": 60,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 79
+        },
+        {
+          "subagency_code": "ARSC",
+          "name": "U. S. ARMY SPACE AND MISSILE DEFENSE COMMAND/U. S. ARMY FORCES STRATEGIC COMMAND",
+          "totals": {
+            "competitive": 61,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 78
+        },
+        {
+          "subagency_code": "ARMA",
+          "name": "U.S. MILITARY ACADEMY",
+          "totals": {
+            "competitive": 27,
+            "excepted": 42,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 71
+        },
+        {
+          "subagency_code": "AREN",
+          "name": "SEVENTH ARMY TRAINING COMMAND",
+          "totals": {
+            "competitive": 32,
+            "excepted": 31,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 65
+        },
+        {
+          "subagency_code": "ARX9",
+          "name": "UNITED STATES ARMY MEDICAL LOGISTICS COMMAND",
+          "totals": {
+            "competitive": 54,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 64
+        },
+        {
+          "subagency_code": "AR3A",
+          "name": "U.S. ARMY CENTRAL",
+          "totals": {
+            "competitive": 35,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 14
+          },
+          "total": 55
+        },
+        {
+          "subagency_code": "ARMW",
+          "name": "U.S. ARMY MILITARY DISTRICT OF WASHINGTON",
+          "totals": {
+            "competitive": 28,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 12
+          },
+          "total": 50
+        },
+        {
+          "subagency_code": "ARX2",
+          "name": "HEADQUARTERS, AMC",
+          "totals": {
+            "competitive": 29,
+            "excepted": 1,
+            "ses": 1,
+            "transfer": 11
+          },
+          "total": 42
+        },
+        {
+          "subagency_code": "ARTW",
+          "name": "U.S. ARMY WAR COLLEGE",
+          "totals": {
+            "competitive": 18,
+            "excepted": 18,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 41
+        },
+        {
+          "subagency_code": "AR5A",
+          "name": "U.S. ARMY NORTH",
+          "totals": {
+            "competitive": 27,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 36
+        },
+        {
+          "subagency_code": "ARJ1",
+          "name": "U.S. ARMY ELEMENT SHAPE",
+          "totals": {
+            "competitive": 14,
+            "excepted": 11,
+            "ses": 1,
+            "transfer": 7
+          },
+          "total": 33
+        },
+        {
+          "subagency_code": "ARE3",
+          "name": "UNITED STATES ARMY EUROPE AND AFRICA",
+          "totals": {
+            "competitive": 21,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 29
+        },
+        {
+          "subagency_code": "ARXP",
+          "name": "U.S. ARMY SECURITY ASSISTANCE COMMAND",
+          "totals": {
+            "competitive": 14,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 24
+        },
+        {
+          "subagency_code": "ARAN",
+          "name": "U.S. ARMY NATIONAL MILITARY CEMETERIES",
+          "totals": {
+            "competitive": 15,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 18
+        },
+        {
+          "subagency_code": "ARSO",
+          "name": "U.S. ARMY SOUTH",
+          "totals": {
+            "competitive": 14,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 17
+        },
+        {
+          "subagency_code": "ARXX",
+          "name": "MATERIEL READINESS ACTIVITIES",
+          "totals": {
+            "competitive": 11,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "ARXB",
+          "name": "U.S. ARMY CHEMICAL MATERIALS ACTIVITY",
+          "totals": {
+            "competitive": 10,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "ARSJ",
+          "name": "JOINT SERVICES AND ACTIVITIES SUPPORTED BY THE OFFICE, SECRETARY OF THE ARMY",
+          "totals": {
+            "competitive": 2,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 12
+        },
+        {
+          "subagency_code": "ARE5",
+          "name": "U.S. ARMY V CORPS",
+          "totals": {
+            "competitive": 10,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 11
+        },
+        {
+          "subagency_code": "ARXG",
+          "name": "UNITED STATES ARMY PRINT AND MEDIA DISTRIBUTION CENTER",
+          "totals": {
+            "competitive": 9,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 10
+        },
+        {
+          "subagency_code": "ARXK",
+          "name": "MATERIEL ACQUISITION ACTIVITIES",
+          "totals": {
+            "competitive": 2,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 9
+        },
+        {
+          "subagency_code": "ARCP",
+          "name": "Civilian Protection Center Of Excellence (CP CoE)",
+          "totals": {
+            "competitive": 2,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 3
+        }
+      ]
+    },
+    {
+      "agency_code": "AF",
+      "name": "DEPARTMENT OF THE AIR FORCE",
+      "totals": {
+        "competitive": 14728,
+        "excepted": 6700,
+        "ses": 9,
+        "transfer": 824
+      },
+      "total": 22261,
+      "subagencies": [
+        {
+          "subagency_code": "AF1M",
+          "name": "AIR FORCE MATERIEL COMMAND",
+          "totals": {
+            "competitive": 5253,
+            "excepted": 300,
+            "ses": 2,
+            "transfer": 194
+          },
+          "total": 5749
+        },
+        {
+          "subagency_code": "AFNG",
+          "name": "AIR NATIONAL GUARD UNITS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 3928,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 3935
+        },
+        {
+          "subagency_code": "AF0J",
+          "name": "AIR EDUCATION AND TRAINING COMMAND",
+          "totals": {
+            "competitive": 1756,
+            "excepted": 469,
+            "ses": 0,
+            "transfer": 98
+          },
+          "total": 2323
+        },
+        {
+          "subagency_code": "AF1C",
+          "name": "AIR COMBAT COMMAND",
+          "totals": {
+            "competitive": 1231,
+            "excepted": 360,
+            "ses": 0,
+            "transfer": 56
+          },
+          "total": 1647
+        },
+        {
+          "subagency_code": "AF0M",
+          "name": "HEADQUARTERS, AIR FORCE RESERVE COMMAND",
+          "totals": {
+            "competitive": 1072,
+            "excepted": 70,
+            "ses": 0,
+            "transfer": 46
+          },
+          "total": 1188
+        },
+        {
+          "subagency_code": "AF1L",
+          "name": "AIR MOBILITY COMMAND",
+          "totals": {
+            "competitive": 871,
+            "excepted": 160,
+            "ses": 0,
+            "transfer": 53
+          },
+          "total": 1084
+        },
+        {
+          "subagency_code": "AF1Y",
+          "name": "AIR FORCE CIVILIAN CAREER TRAINING",
+          "totals": {
+            "competitive": 935,
+            "excepted": 53,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 988
+        },
+        {
+          "subagency_code": "AF0R",
+          "name": "PACIFIC AIR FORCES",
+          "totals": {
+            "competitive": 552,
+            "excepted": 267,
+            "ses": 0,
+            "transfer": 56
+          },
+          "total": 875
+        },
+        {
+          "subagency_code": "AFGS",
+          "name": "AIR FORCE GLOBAL STRIKE COMMAND",
+          "totals": {
+            "competitive": 467,
+            "excepted": 63,
+            "ses": 0,
+            "transfer": 10
+          },
+          "total": 540
+        },
+        {
+          "subagency_code": "AF0D",
+          "name": "U.S. AIR FORCES, EUROPE",
+          "totals": {
+            "competitive": 171,
+            "excepted": 253,
+            "ses": 0,
+            "transfer": 63
+          },
+          "total": 487
+        },
+        {
+          "subagency_code": "AF4G",
+          "name": "UNITED STATES SPACE FORCE",
+          "totals": {
+            "competitive": 303,
+            "excepted": 19,
+            "ses": 0,
+            "transfer": 15
+          },
+          "total": 337
+        },
+        {
+          "subagency_code": "AF13",
+          "name": "HQ USAF AND SUPPORT ELEMENTS",
+          "totals": {
+            "competitive": 189,
+            "excepted": 87,
+            "ses": 4,
+            "transfer": 57
+          },
+          "total": 337
+        },
+        {
+          "subagency_code": "AF6S",
+          "name": "SPACE SYSTEMS COMMAND",
+          "totals": {
+            "competitive": 301,
+            "excepted": 13,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 317
+        },
+        {
+          "subagency_code": "AF0B",
+          "name": "U.S. AIR FORCE ACADEMY",
+          "totals": {
+            "competitive": 128,
+            "excepted": 141,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 277
+        },
+        {
+          "subagency_code": "AF6F",
+          "name": "UNITED STATES SPACE FORCE FORCES",
+          "totals": {
+            "competitive": 148,
+            "excepted": 53,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 205
+        },
+        {
+          "subagency_code": "AF4W",
+          "name": "AIR FORCE DISTRICT OF WASHINGTON",
+          "totals": {
+            "competitive": 152,
+            "excepted": 33,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 194
+        },
+        {
+          "subagency_code": "AF0V",
+          "name": "AIR FORCE SPECIAL OPERATIONS COMMAND",
+          "totals": {
+            "competitive": 143,
+            "excepted": 18,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 168
+        },
+        {
+          "subagency_code": "AF4S",
+          "name": "AFELM US SPACE COMMAND",
+          "totals": {
+            "competitive": 137,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 148
+        },
+        {
+          "subagency_code": "AF3Q",
+          "name": "AIR FORCE ELEMENTS, U.S. STRATEGIC COMMAND",
+          "totals": {
+            "competitive": 116,
+            "excepted": 22,
+            "ses": 1,
+            "transfer": 3
+          },
+          "total": 142
+        },
+        {
+          "subagency_code": "AF09",
+          "name": "AIR FORCE PERSONNEL CENTER",
+          "totals": {
+            "competitive": 91,
+            "excepted": 25,
+            "ses": 0,
+            "transfer": 26
+          },
+          "total": 142
+        },
+        {
+          "subagency_code": "AF07",
+          "name": "AIR FORCE OFFICE OF SPECIAL INVESTIGATIONS",
+          "totals": {
+            "competitive": 41,
+            "excepted": 82,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 130
+        },
+        {
+          "subagency_code": "AF4V",
+          "name": "NON-DOD AND OTHER SUPPORT",
+          "totals": {
+            "competitive": 69,
+            "excepted": 51,
+            "ses": 1,
+            "transfer": 7
+          },
+          "total": 128
+        },
+        {
+          "subagency_code": "AF3T",
+          "name": "AIR FORCE ELEMENTS, U.S. TRANSPORTATION COMMAND",
+          "totals": {
+            "competitive": 90,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 22
+          },
+          "total": 114
+        },
+        {
+          "subagency_code": "AF4D",
+          "name": "U.S. NORTHERN COMMAND",
+          "totals": {
+            "competitive": 75,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 11
+          },
+          "total": 95
+        },
+        {
+          "subagency_code": "AF2I",
+          "name": "AIR NATIONAL GUARD SUPPORT CENTER",
+          "totals": {
+            "competitive": 69,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 14
+          },
+          "total": 94
+        },
+        {
+          "subagency_code": "AF3D",
+          "name": "AIR FORCE ELEMENTS, U.S. SPECIAL OPERATIONS COMMAND",
+          "totals": {
+            "competitive": 66,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 12
+          },
+          "total": 87
+        },
+        {
+          "subagency_code": "AF40",
+          "name": "NATIONAL AIR AND SPACE INTELLIGENCE CENTER",
+          "totals": {
+            "competitive": 0,
+            "excepted": 66,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 66
+        },
+        {
+          "subagency_code": "AF6T",
+          "name": "SPACE TRAINING AND READINESS COMMAND",
+          "totals": {
+            "competitive": 58,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 60
+        },
+        {
+          "subagency_code": "AF3C",
+          "name": "AIR FORCE ELEMENTS, U.S. CENTRAL COMMAND",
+          "totals": {
+            "competitive": 45,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 51
+        },
+        {
+          "subagency_code": "AF4F",
+          "name": "HQ US SPACE FORCE",
+          "totals": {
+            "competitive": 38,
+            "excepted": 5,
+            "ses": 1,
+            "transfer": 3
+          },
+          "total": 47
+        },
+        {
+          "subagency_code": "AFZG",
+          "name": "U.S. SPECIAL OPERATIONS COMMAND (ANG)",
+          "totals": {
+            "competitive": 0,
+            "excepted": 42,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 42
+        },
+        {
+          "subagency_code": "AF6D",
+          "name": "SPACE DEVELOPMENT AGENCY",
+          "totals": {
+            "competitive": 36,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 37
+        },
+        {
+          "subagency_code": "AF03",
+          "name": "AIR FORCE OPERATIONAL TEST AND EVALUATION CENTER",
+          "totals": {
+            "competitive": 24,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 29
+        },
+        {
+          "subagency_code": "AF2E",
+          "name": "AIR FORCE LEGAL OPERATIONS AGENCY",
+          "totals": {
+            "competitive": 5,
+            "excepted": 15,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 23
+        },
+        {
+          "subagency_code": "AF06",
+          "name": "AIR FORCE AUDIT AGENCY",
+          "totals": {
+            "competitive": 22,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 22
+        },
+        {
+          "subagency_code": "AF3V",
+          "name": "AIR FORCE ELEMENTS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 21,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 21
+        },
+        {
+          "subagency_code": "AF2Z",
+          "name": "AIR FORCE MEDICAL",
+          "totals": {
+            "competitive": 11,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 17
+        },
+        {
+          "subagency_code": "AF2L",
+          "name": "AIR FORCE TECHNICAL APPLICATIONS CENTER",
+          "totals": {
+            "competitive": 0,
+            "excepted": 16,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 16
+        },
+        {
+          "subagency_code": "AF5D",
+          "name": "DEFENSE CYBER CRIME CENTER",
+          "totals": {
+            "competitive": 11,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "AF2S",
+          "name": "AIR FORCE ELEMENTS NORAD",
+          "totals": {
+            "competitive": 13,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 14
+        },
+        {
+          "subagency_code": "AF2M",
+          "name": "AIR FORCE REVIEW BOARDS AGENCY",
+          "totals": {
+            "competitive": 6,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 9
+        },
+        {
+          "subagency_code": "AF1B",
+          "name": "AIR FORCE MANPOWER ANALYSIS AGENCY",
+          "totals": {
+            "competitive": 7,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 9
+        },
+        {
+          "subagency_code": "AF38",
+          "name": "AFELM JCS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "AF4C",
+          "name": "AFELM US CYBER COMMAND",
+          "totals": {
+            "competitive": 0,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "AF12",
+          "name": "AIR FORCE PUBLIC AFFAIRS AGENCY",
+          "totals": {
+            "competitive": 5,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "AF2K",
+          "name": "AIR FORCE HISTORICAL RESEARCH AGENCY",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "AF6K",
+          "name": "United States Space Force Components",
+          "totals": {
+            "competitive": 4,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "AF2H",
+          "name": "AIR FORCE OPERATIONS GROUP",
+          "totals": {
+            "competitive": 4,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "AF2T",
+          "name": "AIR FORCE SAFETY CENTER",
+          "totals": {
+            "competitive": 2,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "AF1Q",
+          "name": "HQ AF FLIGHT STANDARDS AGENCY",
+          "totals": {
+            "competitive": 3,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "AF16",
+          "name": "AIR FORCE MORTUARY AFFAIRS OPERATIONS",
+          "totals": {
+            "competitive": 2,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 3
+        },
+        {
+          "subagency_code": "AF20",
+          "name": "AIR FORCE AGENCY FOR MODELING/SIMULATION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "AF02",
+          "name": "AIR FORCE INSPECTION AGENCY (FO)",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "AF2A",
+          "name": "AIR FORCE COST ANALYSIS AGENCY",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "NV",
+      "name": "DEPARTMENT OF THE NAVY",
+      "totals": {
+        "competitive": 17081,
+        "excepted": 3738,
+        "ses": 12,
+        "transfer": 1192
+      },
+      "total": 22023,
+      "subagencies": [
+        {
+          "subagency_code": "NV60",
+          "name": "UNITED STATES FLEET FORCES COMMAND",
+          "totals": {
+            "competitive": 2134,
+            "excepted": 1436,
+            "ses": 0,
+            "transfer": 73
+          },
+          "total": 3643
+        },
+        {
+          "subagency_code": "NV24",
+          "name": "NAVAL SEA SYSTEMS COMMAND",
+          "totals": {
+            "competitive": 2713,
+            "excepted": 86,
+            "ses": 1,
+            "transfer": 145
+          },
+          "total": 2945
+        },
+        {
+          "subagency_code": "NV27",
+          "name": "U.S. MARINE CORPS",
+          "totals": {
+            "competitive": 1613,
+            "excepted": 491,
+            "ses": 0,
+            "transfer": 169
+          },
+          "total": 2273
+        },
+        {
+          "subagency_code": "NV19",
+          "name": "NAVAL AIR SYSTEMS COMMAND",
+          "totals": {
+            "competitive": 1958,
+            "excepted": 98,
+            "ses": 0,
+            "transfer": 65
+          },
+          "total": 2121
+        },
+        {
+          "subagency_code": "NV70",
+          "name": "U.S. PACIFIC FLEET, COMMANDER IN CHIEF",
+          "totals": {
+            "competitive": 1780,
+            "excepted": 86,
+            "ses": 0,
+            "transfer": 68
+          },
+          "total": 1934
+        },
+        {
+          "subagency_code": "NV25",
+          "name": "NAVAL FACILITIES ENGINEERING COMMAND",
+          "totals": {
+            "competitive": 1546,
+            "excepted": 61,
+            "ses": 1,
+            "transfer": 168
+          },
+          "total": 1776
+        },
+        {
+          "subagency_code": "NV52",
+          "name": "COMMANDER, NAVY INSTALLATIONS",
+          "totals": {
+            "competitive": 1382,
+            "excepted": 152,
+            "ses": 0,
+            "transfer": 145
+          },
+          "total": 1679
+        },
+        {
+          "subagency_code": "NV76",
+          "name": "NAVAL EDUCATION AND TRAINING COMMAND",
+          "totals": {
+            "competitive": 912,
+            "excepted": 43,
+            "ses": 0,
+            "transfer": 37
+          },
+          "total": 992
+        },
+        {
+          "subagency_code": "NV12",
+          "name": "DIRECTORATE FOR ADMINISTRATIONS, LOGISTICS, AND OPERATIONS (DALO)",
+          "totals": {
+            "competitive": 306,
+            "excepted": 591,
+            "ses": 7,
+            "transfer": 55
+          },
+          "total": 959
+        },
+        {
+          "subagency_code": "NV23",
+          "name": "NAVAL SUPPLY SYSTEMS COMMAND",
+          "totals": {
+            "competitive": 614,
+            "excepted": 98,
+            "ses": 0,
+            "transfer": 88
+          },
+          "total": 800
+        },
+        {
+          "subagency_code": "NV39",
+          "name": "COMMANDER, NAVAL INFORMATION WARFARE SYSTEMS COMMAND (NAVWARSYSCOM)",
+          "totals": {
+            "competitive": 752,
+            "excepted": 22,
+            "ses": 1,
+            "transfer": 16
+          },
+          "total": 791
+        },
+        {
+          "subagency_code": "NV22",
+          "name": "BUREAU OF NAVAL PERSONNEL",
+          "totals": {
+            "competitive": 298,
+            "excepted": 136,
+            "ses": 0,
+            "transfer": 27
+          },
+          "total": 461
+        },
+        {
+          "subagency_code": "NV11",
+          "name": "IMMEDIATE OFFICE OF THE CHIEF OF NAVAL OPERATIONS",
+          "totals": {
+            "competitive": 275,
+            "excepted": 64,
+            "ses": 1,
+            "transfer": 52
+          },
+          "total": 392
+        },
+        {
+          "subagency_code": "NV14",
+          "name": "OFFICE OF NAVAL RESEARCH",
+          "totals": {
+            "competitive": 255,
+            "excepted": 32,
+            "ses": 1,
+            "transfer": 9
+          },
+          "total": 297
+        },
+        {
+          "subagency_code": "NV18",
+          "name": "NAVAL MEDICAL COMMAND",
+          "totals": {
+            "competitive": 202,
+            "excepted": 21,
+            "ses": 0,
+            "transfer": 44
+          },
+          "total": 267
+        },
+        {
+          "subagency_code": "NV30",
+          "name": "STRATEGIC SYSTEMS PROGRAMS (SSP)",
+          "totals": {
+            "competitive": 206,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 15
+          },
+          "total": 224
+        },
+        {
+          "subagency_code": "NV41",
+          "name": "NAVY SYSTEMS MANAGEMENT ACTIVITY",
+          "totals": {
+            "competitive": 0,
+            "excepted": 219,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 221
+        },
+        {
+          "subagency_code": "NV74",
+          "name": "NAVAL SPECIAL WARFARE COMMAND",
+          "totals": {
+            "competitive": 83,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 95
+        },
+        {
+          "subagency_code": "NV72",
+          "name": "NAVY RESERVE FORCE",
+          "totals": {
+            "competitive": 52,
+            "excepted": 17,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 78
+        },
+        {
+          "subagency_code": "NV15",
+          "name": "NAVAL INTELLIGENCE COMMAND",
+          "totals": {
+            "competitive": 0,
+            "excepted": 75,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 75
+        }
+      ]
+    },
+    {
+      "agency_code": "DD",
+      "name": "DEPARTMENT OF DEFENSE",
+      "totals": {
+        "competitive": 12368,
+        "excepted": 6642,
+        "ses": 55,
+        "transfer": 2683
+      },
+      "total": 21748,
+      "subagencies": [
+        {
+          "subagency_code": "DD83",
+          "name": "MILITARY TREATMENT FACILITIES UNDER DHA",
+          "totals": {
+            "competitive": 4754,
+            "excepted": 71,
+            "ses": 0,
+            "transfer": 263
+          },
+          "total": 5088
+        },
+        {
+          "subagency_code": "DD16",
+          "name": "DEPARTMENT OF DEFENSE EDUCATION ACTIVITY",
+          "totals": {
+            "competitive": 233,
+            "excepted": 3427,
+            "ses": 0,
+            "transfer": 54
+          },
+          "total": 3714
+        },
+        {
+          "subagency_code": "DD07",
+          "name": "DEFENSE LOGISTICS AGENCY",
+          "totals": {
+            "competitive": 2115,
+            "excepted": 197,
+            "ses": 1,
+            "transfer": 307
+          },
+          "total": 2620
+        },
+        {
+          "subagency_code": "DD34",
+          "name": "DEFENSE COMMISSARY AGENCY",
+          "totals": {
+            "competitive": 2114,
+            "excepted": 191,
+            "ses": 0,
+            "transfer": 44
+          },
+          "total": 2349
+        },
+        {
+          "subagency_code": "DD60",
+          "name": "DEFENSE HEALTH AGENCY",
+          "totals": {
+            "competitive": 197,
+            "excepted": 80,
+            "ses": 0,
+            "transfer": 1426
+          },
+          "total": 1703
+        },
+        {
+          "subagency_code": "DD35",
+          "name": "DEFENSE FINANCE AND ACCOUNTING SERVICE",
+          "totals": {
+            "competitive": 948,
+            "excepted": 94,
+            "ses": 0,
+            "transfer": 16
+          },
+          "total": 1058
+        },
+        {
+          "subagency_code": "DD12",
+          "name": "DEFENSE COUNTERINTELLIGENCE AND SECURITY AGENCY",
+          "totals": {
+            "competitive": 1,
+            "excepted": 717,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 718
+        },
+        {
+          "subagency_code": "DD04",
+          "name": "DEFENSE INFORMATION SYSTEMS AGENCY",
+          "totals": {
+            "competitive": 91,
+            "excepted": 578,
+            "ses": 0,
+            "transfer": 26
+          },
+          "total": 695
+        },
+        {
+          "subagency_code": "DD01",
+          "name": "OFFICE OF THE SECRETARY OF DEFENSE",
+          "totals": {
+            "competitive": 151,
+            "excepted": 272,
+            "ses": 46,
+            "transfer": 86
+          },
+          "total": 555
+        },
+        {
+          "subagency_code": "DD63",
+          "name": "DEFENSE CONTRACT MANAGEMENT AGENCY",
+          "totals": {
+            "competitive": 393,
+            "excepted": 29,
+            "ses": 0,
+            "transfer": 52
+          },
+          "total": 474
+        },
+        {
+          "subagency_code": "DD27",
+          "name": "MISSILE DEFENSE AGENCY",
+          "totals": {
+            "competitive": 296,
+            "excepted": 32,
+            "ses": 0,
+            "transfer": 14
+          },
+          "total": 342
+        },
+        {
+          "subagency_code": "DD48",
+          "name": "DEFENSE HUMAN RESOURCES ACTIVITY",
+          "totals": {
+            "competitive": 89,
+            "excepted": 180,
+            "ses": 0,
+            "transfer": 50
+          },
+          "total": 319
+        },
+        {
+          "subagency_code": "DD06",
+          "name": "DEFENSE SECURITY COOPERATION AGENCY",
+          "totals": {
+            "competitive": 94,
+            "excepted": 84,
+            "ses": 0,
+            "transfer": 121
+          },
+          "total": 299
+        },
+        {
+          "subagency_code": "DD21",
+          "name": "WASHINGTON HEADQUARTERS SERVICES",
+          "totals": {
+            "competitive": 154,
+            "excepted": 77,
+            "ses": 2,
+            "transfer": 51
+          },
+          "total": 284
+        },
+        {
+          "subagency_code": "DD10",
+          "name": "DEFENSE CONTRACT AUDIT AGENCY",
+          "totals": {
+            "competitive": 221,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 27
+          },
+          "total": 257
+        },
+        {
+          "subagency_code": "DD82",
+          "name": "NATIONAL RECONNAISSANCE OFFICE",
+          "totals": {
+            "competitive": 0,
+            "excepted": 215,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 215
+        },
+        {
+          "subagency_code": "DD26",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 84,
+            "excepted": 53,
+            "ses": 1,
+            "transfer": 26
+          },
+          "total": 164
+        },
+        {
+          "subagency_code": "DD15",
+          "name": "UNIFORMED SERVICES UNIVERSITY OF THE HEALTH SCIENCES",
+          "totals": {
+            "competitive": 28,
+            "excepted": 88,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 124
+        },
+        {
+          "subagency_code": "DD02",
+          "name": "ORGANIZATION OF THE JOINT CHIEFS OF STAFF",
+          "totals": {
+            "competitive": 73,
+            "excepted": 17,
+            "ses": 3,
+            "transfer": 25
+          },
+          "total": 118
+        },
+        {
+          "subagency_code": "DD65",
+          "name": "PENTAGON FORCE PROTECTION AGENCY",
+          "totals": {
+            "competitive": 96,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 16
+          },
+          "total": 114
+        },
+        {
+          "subagency_code": "DD61",
+          "name": "DEFENSE THREAT REDUCTION AGENCY",
+          "totals": {
+            "competitive": 75,
+            "excepted": 18,
+            "ses": 0,
+            "transfer": 20
+          },
+          "total": 113
+        },
+        {
+          "subagency_code": "DD69",
+          "name": "NATIONAL DEFENSE UNIVERSITY",
+          "totals": {
+            "competitive": 33,
+            "excepted": 45,
+            "ses": 0,
+            "transfer": 14
+          },
+          "total": 92
+        },
+        {
+          "subagency_code": "DD80",
+          "name": "DEFENSE MEDIA ACTIVITY",
+          "totals": {
+            "competitive": 39,
+            "excepted": 16,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 59
+        },
+        {
+          "subagency_code": "DD13",
+          "name": "DEFENSE ADVANCED RESEARCH PROJECTS AGENCY",
+          "totals": {
+            "competitive": 5,
+            "excepted": 47,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 56
+        },
+        {
+          "subagency_code": "DD81",
+          "name": "DEFENSE ACQUISITION UNIVERSITY",
+          "totals": {
+            "competitive": 5,
+            "excepted": 48,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 56
+        },
+        {
+          "subagency_code": "DD25",
+          "name": "DEFENSE LEGAL SERVICES AGENCY",
+          "totals": {
+            "competitive": 8,
+            "excepted": 42,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 52
+        },
+        {
+          "subagency_code": "DD53",
+          "name": "DEFENSE POW/MIA ACCOUNTING AGENCY",
+          "totals": {
+            "competitive": 33,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 11
+          },
+          "total": 45
+        },
+        {
+          "subagency_code": "DD74",
+          "name": "DEFENSE TECHNICAL INFORMATION CENTER",
+          "totals": {
+            "competitive": 17,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 20
+        },
+        {
+          "subagency_code": "DD29",
+          "name": "DEFENSE TECHNOLOGY SECURITY ADMINISTRATION",
+          "totals": {
+            "competitive": 9,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 17
+        },
+        {
+          "subagency_code": "DD71",
+          "name": "DEFENSE MICROELECTRONICS ACTIVITY",
+          "totals": {
+            "competitive": 11,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 13
+        },
+        {
+          "subagency_code": "DD08",
+          "name": "U.S. COURT OF APPEALS FOR THE ARMED FORCES",
+          "totals": {
+            "competitive": 0,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 10
+        },
+        {
+          "subagency_code": "DD23",
+          "name": "OFFICE OF ECONOMIC ADJUSTMENT",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "DD68",
+          "name": "DEPARTMENT OF DEFENSE TEST RESOURCE MANAGEMENT CENTER",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 1,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "TR",
+      "name": "DEPARTMENT OF TREASURY",
+      "totals": {
+        "competitive": 16667,
+        "excepted": 1122,
+        "ses": 19,
+        "transfer": 494
+      },
+      "total": 18302,
+      "subagencies": [
+        {
+          "subagency_code": "TR93",
+          "name": "INTERNAL REVENUE SERVICE",
+          "totals": {
+            "competitive": 16074,
+            "excepted": 599,
+            "ses": 4,
+            "transfer": 306
+          },
+          "total": 16983
+        },
+        {
+          "subagency_code": "TR91",
+          "name": "DEPARTMENTAL OFFICES",
+          "totals": {
+            "competitive": 196,
+            "excepted": 198,
+            "ses": 13,
+            "transfer": 45
+          },
+          "total": 452
+        },
+        {
+          "subagency_code": "TRAJ",
+          "name": "OFFICE OF THE COMPTROLLER OF THE CURRENCY",
+          "totals": {
+            "competitive": 16,
+            "excepted": 158,
+            "ses": 0,
+            "transfer": 29
+          },
+          "total": 203
+        },
+        {
+          "subagency_code": "TRFD",
+          "name": "BUREAU OF THE FISCAL SERVICE",
+          "totals": {
+            "competitive": 111,
+            "excepted": 65,
+            "ses": 1,
+            "transfer": 13
+          },
+          "total": 190
+        },
+        {
+          "subagency_code": "TRAI",
+          "name": "BUREAU OF ENGRAVING AND PRINTING",
+          "totals": {
+            "competitive": 117,
+            "excepted": 32,
+            "ses": 0,
+            "transfer": 31
+          },
+          "total": 180
+        },
+        {
+          "subagency_code": "TRAD",
+          "name": "U.S. MINT",
+          "totals": {
+            "competitive": 76,
+            "excepted": 18,
+            "ses": 0,
+            "transfer": 21
+          },
+          "total": 115
+        },
+        {
+          "subagency_code": "TRTG",
+          "name": "OFFICE OF THE INSPECTOR GENERAL FOR TAX ADMINISTRATION",
+          "totals": {
+            "competitive": 20,
+            "excepted": 34,
+            "ses": 1,
+            "transfer": 29
+          },
+          "total": 84
+        },
+        {
+          "subagency_code": "TRAF",
+          "name": "FINANCIAL CRIMES ENFORCEMENT NETWORK",
+          "totals": {
+            "competitive": 46,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 52
+        },
+        {
+          "subagency_code": "TR40",
+          "name": "ALCOHOL AND TOBACCO TAX AND TRADE BUREAU",
+          "totals": {
+            "competitive": 10,
+            "excepted": 12,
+            "ses": 0,
+            "transfer": 19
+          },
+          "total": 41
+        },
+        {
+          "subagency_code": "TR95",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "AG",
+      "name": "DEPARTMENT OF AGRICULTURE",
+      "totals": {
+        "competitive": 10809,
+        "excepted": 3502,
+        "ses": 31,
+        "transfer": 324
+      },
+      "total": 14666,
+      "subagencies": [
+        {
+          "subagency_code": "AG11",
+          "name": "FOREST SERVICE",
+          "totals": {
+            "competitive": 7371,
+            "excepted": 620,
+            "ses": 0,
+            "transfer": 40
+          },
+          "total": 8031
+        },
+        {
+          "subagency_code": "AG16",
+          "name": "NATURAL RESOURCES CONSERVATION SERVICE",
+          "totals": {
+            "competitive": 1077,
+            "excepted": 416,
+            "ses": 0,
+            "transfer": 41
+          },
+          "total": 1534
+        },
+        {
+          "subagency_code": "AG03",
+          "name": "AGRICULTURAL RESEARCH SERVICE",
+          "totals": {
+            "competitive": 415,
+            "excepted": 804,
+            "ses": 0,
+            "transfer": 25
+          },
+          "total": 1244
+        },
+        {
+          "subagency_code": "AG34",
+          "name": "ANIMAL AND PLANT HEALTH INSPECTION SERVICE",
+          "totals": {
+            "competitive": 358,
+            "excepted": 597,
+            "ses": 1,
+            "transfer": 31
+          },
+          "total": 987
+        },
+        {
+          "subagency_code": "AG07",
+          "name": "RURAL DEVELOPMENT",
+          "totals": {
+            "competitive": 534,
+            "excepted": 94,
+            "ses": 2,
+            "transfer": 37
+          },
+          "total": 667
+        },
+        {
+          "subagency_code": "AG02",
+          "name": "AGRICULTURAL MARKETING SERVICE",
+          "totals": {
+            "competitive": 139,
+            "excepted": 449,
+            "ses": 0,
+            "transfer": 13
+          },
+          "total": 601
+        },
+        {
+          "subagency_code": "AG37",
+          "name": "FOOD SAFETY AND INSPECTION SERVICE",
+          "totals": {
+            "competitive": 385,
+            "excepted": 40,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 432
+        },
+        {
+          "subagency_code": "AGFA",
+          "name": "FARM SERVICE AGENCY",
+          "totals": {
+            "competitive": 252,
+            "excepted": 164,
+            "ses": 1,
+            "transfer": 2
+          },
+          "total": 419
+        },
+        {
+          "subagency_code": "AG30",
+          "name": "FOOD AND NUTRITION SERVICE",
+          "totals": {
+            "competitive": 72,
+            "excepted": 68,
+            "ses": 4,
+            "transfer": 18
+          },
+          "total": 162
+        },
+        {
+          "subagency_code": "AG99",
+          "name": "FPAC BUSINESS CENTER",
+          "totals": {
+            "competitive": 40,
+            "excepted": 16,
+            "ses": 0,
+            "transfer": 30
+          },
+          "total": 86
+        },
+        {
+          "subagency_code": "AGIT",
+          "name": "OFFICE OF THE CHIEF INFORMATION OFFICER",
+          "totals": {
+            "competitive": 36,
+            "excepted": 14,
+            "ses": 0,
+            "transfer": 19
+          },
+          "total": 69
+        },
+        {
+          "subagency_code": "AG90",
+          "name": "OFFICE OF THE CHIEF FINANCIAL OFFICER",
+          "totals": {
+            "competitive": 38,
+            "excepted": 15,
+            "ses": 0,
+            "transfer": 12
+          },
+          "total": 65
+        },
+        {
+          "subagency_code": "AG01",
+          "name": "OFFICE OF THE SECRETARY OF AGRICULTURE",
+          "totals": {
+            "competitive": 8,
+            "excepted": 42,
+            "ses": 12,
+            "transfer": 2
+          },
+          "total": 64
+        },
+        {
+          "subagency_code": "AG10",
+          "name": "FOREIGN AGRICULTURAL SERVICE",
+          "totals": {
+            "competitive": 18,
+            "excepted": 29,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 53
+        },
+        {
+          "subagency_code": "AG22",
+          "name": "NATIONAL INSTITUTE OF FOOD AND AGRICULTURE",
+          "totals": {
+            "competitive": 4,
+            "excepted": 45,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 52
+        },
+        {
+          "subagency_code": "AGDA",
+          "name": "DEPARTMENTAL ADMINISTRATION",
+          "totals": {
+            "competitive": 7,
+            "excepted": 20,
+            "ses": 1,
+            "transfer": 9
+          },
+          "total": 37
+        },
+        {
+          "subagency_code": "AG23",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 9,
+            "excepted": 3,
+            "ses": 3,
+            "transfer": 15
+          },
+          "total": 30
+        },
+        {
+          "subagency_code": "AG20",
+          "name": "NATIONAL AGRICULTURAL STATISTICS SERVICE",
+          "totals": {
+            "competitive": 5,
+            "excepted": 23,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 29
+        },
+        {
+          "subagency_code": "AG18",
+          "name": "ECONOMIC RESEARCH SERVICE",
+          "totals": {
+            "competitive": 11,
+            "excepted": 14,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 26
+        },
+        {
+          "subagency_code": "AG08",
+          "name": "RISK MANAGEMENT AGENCY",
+          "totals": {
+            "competitive": 14,
+            "excepted": 3,
+            "ses": 1,
+            "transfer": 2
+          },
+          "total": 20
+        },
+        {
+          "subagency_code": "AG14",
+          "name": "OFFICE OF THE GENERAL COUNSEL",
+          "totals": {
+            "competitive": 1,
+            "excepted": 9,
+            "ses": 4,
+            "transfer": 1
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "AG13",
+          "name": "OFFICE OF COMMUNICATIONS",
+          "totals": {
+            "competitive": 2,
+            "excepted": 10,
+            "ses": 1,
+            "transfer": 0
+          },
+          "total": 13
+        },
+        {
+          "subagency_code": "AGHL",
+          "name": "HOMELAND SECURITY STAFF",
+          "totals": {
+            "competitive": 3,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 10
+        },
+        {
+          "subagency_code": "AGCR",
+          "name": "CIVIL RIGHTS",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "AG38",
+          "name": "OFFICE OF THE CHIEF ECONOMIST",
+          "totals": {
+            "competitive": 3,
+            "excepted": 0,
+            "ses": 1,
+            "transfer": 2
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "AGAO",
+          "name": "OFFICE OF PARTNERSHIPS AND PUBLIC ENGAGEMENT",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "AGNA",
+          "name": "NATIONAL APPEALS DIVISION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "AG42",
+          "name": "OFFICE OF BUDGET AND PROGRAM ANALYSIS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "IN",
+      "name": "DEPARTMENT OF INTERIOR",
+      "totals": {
+        "competitive": 10829,
+        "excepted": 2397,
+        "ses": 22,
+        "transfer": 690
+      },
+      "total": 13938,
+      "subagencies": [
+        {
+          "subagency_code": "IN10",
+          "name": "NATIONAL PARK SERVICE",
+          "totals": {
+            "competitive": 6624,
+            "excepted": 594,
+            "ses": 1,
+            "transfer": 151
+          },
+          "total": 7370
+        },
+        {
+          "subagency_code": "IN05",
+          "name": "BUREAU OF LAND MANAGEMENT",
+          "totals": {
+            "competitive": 2030,
+            "excepted": 304,
+            "ses": 2,
+            "transfer": 177
+          },
+          "total": 2513
+        },
+        {
+          "subagency_code": "IN15",
+          "name": "U.S. FISH AND WILDLIFE SERVICE",
+          "totals": {
+            "competitive": 843,
+            "excepted": 178,
+            "ses": 3,
+            "transfer": 43
+          },
+          "total": 1067
+        },
+        {
+          "subagency_code": "IN08",
+          "name": "GEOLOGICAL SURVEY",
+          "totals": {
+            "competitive": 411,
+            "excepted": 506,
+            "ses": 0,
+            "transfer": 53
+          },
+          "total": 970
+        },
+        {
+          "subagency_code": "IN07",
+          "name": "BUREAU OF RECLAMATION",
+          "totals": {
+            "competitive": 488,
+            "excepted": 165,
+            "ses": 0,
+            "transfer": 90
+          },
+          "total": 743
+        },
+        {
+          "subagency_code": "IN06",
+          "name": "INDIAN AFFAIRS",
+          "totals": {
+            "competitive": 154,
+            "excepted": 187,
+            "ses": 1,
+            "transfer": 50
+          },
+          "total": 392
+        },
+        {
+          "subagency_code": "IN01",
+          "name": "OFFICE OF THE SECRETARY OF THE INTERIOR",
+          "totals": {
+            "competitive": 122,
+            "excepted": 127,
+            "ses": 15,
+            "transfer": 66
+          },
+          "total": 330
+        },
+        {
+          "subagency_code": "IN28",
+          "name": "BUREAU OF INDIAN EDUCATION",
+          "totals": {
+            "competitive": 24,
+            "excepted": 250,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 279
+        },
+        {
+          "subagency_code": "IN26",
+          "name": "BUREAU OF SAFETY AND ENVIRONMENTAL ENFORCEMENT",
+          "totals": {
+            "competitive": 60,
+            "excepted": 32,
+            "ses": 0,
+            "transfer": 15
+          },
+          "total": 107
+        },
+        {
+          "subagency_code": "IN27",
+          "name": "BUREAU OF OCEAN ENERGY MANAGEMENT",
+          "totals": {
+            "competitive": 32,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 13
+          },
+          "total": 48
+        },
+        {
+          "subagency_code": "IN22",
+          "name": "OFFICE OF SURFACE MINING, RECLAMATION AND ENFORCEMENT",
+          "totals": {
+            "competitive": 26,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 12
+          },
+          "total": 43
+        },
+        {
+          "subagency_code": "IN21",
+          "name": "OFFICE OF THE SOLICITOR",
+          "totals": {
+            "competitive": 6,
+            "excepted": 35,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 43
+        },
+        {
+          "subagency_code": "IN24",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 9,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 13
+          },
+          "total": 32
+        },
+        {
+          "subagency_code": "IN29",
+          "name": "BUREAU OF TRUST FUNDS ADMINISTRATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "DJ",
+      "name": "DEPARTMENT OF JUSTICE",
+      "totals": {
+        "competitive": 4669,
+        "excepted": 3789,
+        "ses": 49,
+        "transfer": 273
+      },
+      "total": 8780,
+      "subagencies": [
+        {
+          "subagency_code": "DJ03",
+          "name": "BUREAU OF PRISONS/FEDERAL PRISON SYSTEM",
+          "totals": {
+            "competitive": 3772,
+            "excepted": 185,
+            "ses": 2,
+            "transfer": 8
+          },
+          "total": 3967
+        },
+        {
+          "subagency_code": "DJ02",
+          "name": "FEDERAL BUREAU OF INVESTIGATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1788,
+            "ses": 8,
+            "transfer": 0
+          },
+          "total": 1796
+        },
+        {
+          "subagency_code": "DJ01",
+          "name": "OFFICES, BOARDS AND DIVISIONS",
+          "totals": {
+            "competitive": 186,
+            "excepted": 484,
+            "ses": 37,
+            "transfer": 77
+          },
+          "total": 784
+        },
+        {
+          "subagency_code": "DJ09",
+          "name": "EXECUTIVE OFFICE FOR U.S. ATTORNEYS AND THE OFFICES OF THE U.S. ATTORNEYS",
+          "totals": {
+            "competitive": 247,
+            "excepted": 330,
+            "ses": 0,
+            "transfer": 35
+          },
+          "total": 612
+        },
+        {
+          "subagency_code": "DJ06",
+          "name": "DRUG ENFORCEMENT ADMINISTRATION",
+          "totals": {
+            "competitive": 155,
+            "excepted": 368,
+            "ses": 0,
+            "transfer": 53
+          },
+          "total": 576
+        },
+        {
+          "subagency_code": "DJ08",
+          "name": "U.S. MARSHALS SERVICE",
+          "totals": {
+            "competitive": 59,
+            "excepted": 264,
+            "ses": 1,
+            "transfer": 25
+          },
+          "total": 349
+        },
+        {
+          "subagency_code": "DJ12",
+          "name": "EXECUTIVE OFFICE FOR IMMIGRATION REVIEW",
+          "totals": {
+            "competitive": 77,
+            "excepted": 185,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 265
+        },
+        {
+          "subagency_code": "DJ15",
+          "name": "BUREAU OF ALCOHOL, TOBACCO, FIREARMS, AND EXPLOSIVES",
+          "totals": {
+            "competitive": 52,
+            "excepted": 89,
+            "ses": 0,
+            "transfer": 37
+          },
+          "total": 178
+        },
+        {
+          "subagency_code": "DJ07",
+          "name": "OFFICE OF JUSTICE PROGRAMS",
+          "totals": {
+            "competitive": 99,
+            "excepted": 15,
+            "ses": 1,
+            "transfer": 17
+          },
+          "total": 132
+        },
+        {
+          "subagency_code": "DJ10",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 10,
+            "excepted": 34,
+            "ses": 0,
+            "transfer": 13
+          },
+          "total": 57
+        },
+        {
+          "subagency_code": "DJ11",
+          "name": "U.S. TRUSTEE PROGRAM",
+          "totals": {
+            "competitive": 4,
+            "excepted": 41,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 50
+        },
+        {
+          "subagency_code": "DJ14",
+          "name": "COMMUNITY RELATIONS SERVICE",
+          "totals": {
+            "competitive": 8,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 14
+        }
+      ]
+    },
+    {
+      "agency_code": "HE",
+      "name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+      "totals": {
+        "competitive": 3848,
+        "excepted": 3744,
+        "ses": 72,
+        "transfer": 720
+      },
+      "total": 8384,
+      "subagencies": [
+        {
+          "subagency_code": "HE38",
+          "name": "NATIONAL INSTITUTES OF HEALTH",
+          "totals": {
+            "competitive": 982,
+            "excepted": 1020,
+            "ses": 2,
+            "transfer": 168
+          },
+          "total": 2172
+        },
+        {
+          "subagency_code": "HE37",
+          "name": "INDIAN HEALTH SERVICE",
+          "totals": {
+            "competitive": 937,
+            "excepted": 839,
+            "ses": 0,
+            "transfer": 96
+          },
+          "total": 1872
+        },
+        {
+          "subagency_code": "HE36",
+          "name": "FOOD AND DRUG ADMINISTRATION",
+          "totals": {
+            "competitive": 711,
+            "excepted": 440,
+            "ses": 4,
+            "transfer": 83
+          },
+          "total": 1238
+        },
+        {
+          "subagency_code": "HE39",
+          "name": "CENTERS FOR DISEASE CONTROL AND PREVENTION",
+          "totals": {
+            "competitive": 377,
+            "excepted": 492,
+            "ses": 5,
+            "transfer": 98
+          },
+          "total": 972
+        },
+        {
+          "subagency_code": "HE70",
+          "name": "CENTERS FOR MEDICARE & MEDICAID SERVICES",
+          "totals": {
+            "competitive": 195,
+            "excepted": 277,
+            "ses": 10,
+            "transfer": 42
+          },
+          "total": 524
+        },
+        {
+          "subagency_code": "HE90",
+          "name": "ADMINISTRATION FOR CHILDREN AND FAMILIES",
+          "totals": {
+            "competitive": 300,
+            "excepted": 138,
+            "ses": 5,
+            "transfer": 75
+          },
+          "total": 518
+        },
+        {
+          "subagency_code": "HE10",
+          "name": "OFFICE OF THE SECRETARY OF HEALTH AND HUMAN SERVICES",
+          "totals": {
+            "competitive": 100,
+            "excepted": 205,
+            "ses": 35,
+            "transfer": 47
+          },
+          "total": 387
+        },
+        {
+          "subagency_code": "HE34",
+          "name": "HEALTH RESOURCES AND SERVICES ADMINISTRATION",
+          "totals": {
+            "competitive": 98,
+            "excepted": 141,
+            "ses": 3,
+            "transfer": 33
+          },
+          "total": 275
+        },
+        {
+          "subagency_code": "HE60",
+          "name": "ADMINISTRATION FOR STRATEGIC PREPAREDNESS AND RESPONSE",
+          "totals": {
+            "competitive": 36,
+            "excepted": 74,
+            "ses": 1,
+            "transfer": 20
+          },
+          "total": 131
+        },
+        {
+          "subagency_code": "HE32",
+          "name": "SUBSTANCE ABUSE AND MENTAL HEALTH SERVICES ADMINISTRATION",
+          "totals": {
+            "competitive": 52,
+            "excepted": 31,
+            "ses": 3,
+            "transfer": 16
+          },
+          "total": 102
+        },
+        {
+          "subagency_code": "HE13",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 12,
+            "excepted": 44,
+            "ses": 1,
+            "transfer": 22
+          },
+          "total": 79
+        },
+        {
+          "subagency_code": "HE11",
+          "name": "PROGRAM SUPPORT CENTER",
+          "totals": {
+            "competitive": 14,
+            "excepted": 17,
+            "ses": 2,
+            "transfer": 11
+          },
+          "total": 44
+        },
+        {
+          "subagency_code": "HE12",
+          "name": "ADMINISTRATION FOR COMMUNITY LIVING",
+          "totals": {
+            "competitive": 16,
+            "excepted": 9,
+            "ses": 1,
+            "transfer": 2
+          },
+          "total": 28
+        },
+        {
+          "subagency_code": "HE33",
+          "name": "AGENCY FOR HEALTHCARE RESEARCH AND QUALITY",
+          "totals": {
+            "competitive": 6,
+            "excepted": 12,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 21
+        },
+        {
+          "subagency_code": "HE35",
+          "name": "AGENCY FOR TOXIC SUBSTANCES AND DISEASE REGISTRY",
+          "totals": {
+            "competitive": 10,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 16
+        },
+        {
+          "subagency_code": "HE50",
+          "name": "OFFICE OF MEDICARE HEARINGS AND APPEALS",
+          "totals": {
+            "competitive": 2,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 5
+        }
+      ]
+    },
+    {
+      "agency_code": "CM",
+      "name": "DEPARTMENT OF COMMERCE",
+      "totals": {
+        "competitive": 2773,
+        "excepted": 3074,
+        "ses": 34,
+        "transfer": 398
+      },
+      "total": 6279,
+      "subagencies": [
+        {
+          "subagency_code": "CM63",
+          "name": "U.S. CENSUS BUREAU",
+          "totals": {
+            "competitive": 200,
+            "excepted": 2139,
+            "ses": 0,
+            "transfer": 39
+          },
+          "total": 2378
+        },
+        {
+          "subagency_code": "CM56",
+          "name": "PATENT AND TRADEMARK OFFICE",
+          "totals": {
+            "competitive": 1460,
+            "excepted": 230,
+            "ses": 2,
+            "transfer": 101
+          },
+          "total": 1793
+        },
+        {
+          "subagency_code": "CM54",
+          "name": "NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+          "totals": {
+            "competitive": 653,
+            "excepted": 347,
+            "ses": 7,
+            "transfer": 153
+          },
+          "total": 1160
+        },
+        {
+          "subagency_code": "CM57",
+          "name": "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY",
+          "totals": {
+            "competitive": 296,
+            "excepted": 116,
+            "ses": 1,
+            "transfer": 33
+          },
+          "total": 446
+        },
+        {
+          "subagency_code": "CM51",
+          "name": "OFFICE OF THE SECRETARY",
+          "totals": {
+            "competitive": 31,
+            "excepted": 106,
+            "ses": 12,
+            "transfer": 32
+          },
+          "total": 181
+        },
+        {
+          "subagency_code": "CM55",
+          "name": "INTERNATIONAL TRADE ADMINISTRATION",
+          "totals": {
+            "competitive": 34,
+            "excepted": 46,
+            "ses": 3,
+            "transfer": 9
+          },
+          "total": 92
+        },
+        {
+          "subagency_code": "CM67",
+          "name": "BUREAU OF INDUSTRY AND SECURITY",
+          "totals": {
+            "competitive": 57,
+            "excepted": 17,
+            "ses": 5,
+            "transfer": 4
+          },
+          "total": 83
+        },
+        {
+          "subagency_code": "CM61",
+          "name": "NATIONAL TELECOMMUNICATIONS AND INFORMATION ADMINISTRATION",
+          "totals": {
+            "competitive": 12,
+            "excepted": 52,
+            "ses": 3,
+            "transfer": 2
+          },
+          "total": 69
+        },
+        {
+          "subagency_code": "CM52",
+          "name": "ECONOMIC DEVELOPMENT ADMINISTRATION",
+          "totals": {
+            "competitive": 12,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 19
+        },
+        {
+          "subagency_code": "CM64",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 4,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 14
+          },
+          "total": 19
+        },
+        {
+          "subagency_code": "CM59",
+          "name": "MINORITY BUSINESS DEVELOPMENT AGENCY",
+          "totals": {
+            "competitive": 2,
+            "excepted": 8,
+            "ses": 1,
+            "transfer": 7
+          },
+          "total": 18
+        },
+        {
+          "subagency_code": "CM53",
+          "name": "BUREAU OF ECONOMIC ANALYSIS",
+          "totals": {
+            "competitive": 7,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 13
+        },
+        {
+          "subagency_code": "CM62",
+          "name": "NATIONAL TECHNICAL INFORMATION SERVICE",
+          "totals": {
+            "competitive": 5,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 8
+        }
+      ]
+    },
+    {
+      "agency_code": "TD",
+      "name": "DEPARTMENT OF TRANSPORTATION",
+      "totals": {
+        "competitive": 871,
+        "excepted": 4738,
+        "ses": 37,
+        "transfer": 110
+      },
+      "total": 5756,
+      "subagencies": [
+        {
+          "subagency_code": "TD03",
+          "name": "FEDERAL AVIATION ADMINISTRATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 4441,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4441
+        },
+        {
+          "subagency_code": "TD01",
+          "name": "OFFICE OF THE SECRETARY OF TRANSPORTATION",
+          "totals": {
+            "competitive": 158,
+            "excepted": 105,
+            "ses": 18,
+            "transfer": 28
+          },
+          "total": 309
+        },
+        {
+          "subagency_code": "TD04",
+          "name": "FEDERAL HIGHWAY ADMINISTRATION",
+          "totals": {
+            "competitive": 216,
+            "excepted": 68,
+            "ses": 4,
+            "transfer": 19
+          },
+          "total": 307
+        },
+        {
+          "subagency_code": "TD17",
+          "name": "FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
+          "totals": {
+            "competitive": 156,
+            "excepted": 12,
+            "ses": 4,
+            "transfer": 13
+          },
+          "total": 185
+        },
+        {
+          "subagency_code": "TD09",
+          "name": "FEDERAL TRANSIT ADMINISTRATION",
+          "totals": {
+            "competitive": 121,
+            "excepted": 21,
+            "ses": 2,
+            "transfer": 3
+          },
+          "total": 147
+        },
+        {
+          "subagency_code": "TD05",
+          "name": "FEDERAL RAILROAD ADMINISTRATION",
+          "totals": {
+            "competitive": 97,
+            "excepted": 7,
+            "ses": 1,
+            "transfer": 6
+          },
+          "total": 111
+        },
+        {
+          "subagency_code": "TD16",
+          "name": "PIPELINE AND HAZARDOUS MATERIALS SAFETY ADMINISTRATION",
+          "totals": {
+            "competitive": 45,
+            "excepted": 30,
+            "ses": 2,
+            "transfer": 5
+          },
+          "total": 82
+        },
+        {
+          "subagency_code": "TD13",
+          "name": "MARITIME ADMINISTRATION",
+          "totals": {
+            "competitive": 45,
+            "excepted": 13,
+            "ses": 3,
+            "transfer": 11
+          },
+          "total": 72
+        },
+        {
+          "subagency_code": "TD10",
+          "name": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+          "totals": {
+            "competitive": 28,
+            "excepted": 20,
+            "ses": 3,
+            "transfer": 6
+          },
+          "total": 57
+        },
+        {
+          "subagency_code": "TD12",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 3,
+            "excepted": 17,
+            "ses": 0,
+            "transfer": 18
+          },
+          "total": 38
+        },
+        {
+          "subagency_code": "TD06",
+          "name": "GREAT LAKES SAINT LAWRENCE SEAWAY DEVELOPMENT CORPORATION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 7
+        }
+      ]
+    },
+    {
+      "agency_code": "ST",
+      "name": "DEPARTMENT OF STATE",
+      "totals": {
+        "competitive": 830,
+        "excepted": 1322,
+        "ses": 14,
+        "transfer": 148
+      },
+      "total": 2314,
+      "subagencies": [
+        {
+          "subagency_code": "ST00",
+          "name": "DEPARTMENT OF STATE",
+          "totals": {
+            "competitive": 830,
+            "excepted": 1322,
+            "ses": 14,
+            "transfer": 148
+          },
+          "total": 2314
+        }
+      ]
+    },
+    {
+      "agency_code": "DN",
+      "name": "DEPARTMENT OF ENERGY",
+      "totals": {
+        "competitive": 1117,
+        "excepted": 693,
+        "ses": 38,
+        "transfer": 267
+      },
+      "total": 2115,
+      "subagencies": [
+        {
+          "subagency_code": "DN00",
+          "name": "DEPARTMENT OF ENERGY",
+          "totals": {
+            "competitive": 1039,
+            "excepted": 598,
+            "ses": 38,
+            "transfer": 258
+          },
+          "total": 1933
+        },
+        {
+          "subagency_code": "DNFE",
+          "name": "FEDERAL ENERGY REGULATORY COMMISSION",
+          "totals": {
+            "competitive": 78,
+            "excepted": 95,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 182
+        }
+      ]
+    },
+    {
+      "agency_code": "SB",
+      "name": "SMALL BUSINESS ADMINISTRATION",
+      "totals": {
+        "competitive": 579,
+        "excepted": 1188,
+        "ses": 14,
+        "transfer": 77
+      },
+      "total": 1858,
+      "subagencies": [
+        {
+          "subagency_code": "SB00",
+          "name": "SMALL BUSINESS ADMINISTRATION",
+          "totals": {
+            "competitive": 579,
+            "excepted": 1188,
+            "ses": 14,
+            "transfer": 77
+          },
+          "total": 1858
+        }
+      ]
+    },
+    {
+      "agency_code": "SZ",
+      "name": "SOCIAL SECURITY ADMINISTRATION",
+      "totals": {
+        "competitive": 1635,
+        "excepted": 117,
+        "ses": 7,
+        "transfer": 27
+      },
+      "total": 1786,
+      "subagencies": [
+        {
+          "subagency_code": "SZ00",
+          "name": "SOCIAL SECURITY ADMINISTRATION",
+          "totals": {
+            "competitive": 1635,
+            "excepted": 117,
+            "ses": 7,
+            "transfer": 27
+          },
+          "total": 1786
+        }
+      ]
+    },
+    {
+      "agency_code": "EP",
+      "name": "ENVIRONMENTAL PROTECTION AGENCY",
+      "totals": {
+        "competitive": 646,
+        "excepted": 964,
+        "ses": 26,
+        "transfer": 125
+      },
+      "total": 1761,
+      "subagencies": [
+        {
+          "subagency_code": "EP00",
+          "name": "ENVIRONMENTAL PROTECTION AGENCY",
+          "totals": {
+            "competitive": 646,
+            "excepted": 964,
+            "ses": 26,
+            "transfer": 125
+          },
+          "total": 1761
+        }
+      ]
+    },
+    {
+      "agency_code": "GS",
+      "name": "GENERAL SERVICES ADMINISTRATION",
+      "totals": {
+        "competitive": 484,
+        "excepted": 506,
+        "ses": 12,
+        "transfer": 297
+      },
+      "total": 1299,
+      "subagencies": [
+        {
+          "subagency_code": "GS30",
+          "name": "FEDERAL ACQUISITION SERVICE",
+          "totals": {
+            "competitive": 228,
+            "excepted": 191,
+            "ses": 2,
+            "transfer": 151
+          },
+          "total": 572
+        },
+        {
+          "subagency_code": "GS03",
+          "name": "PUBLIC BUILDINGS SERVICE",
+          "totals": {
+            "competitive": 182,
+            "excepted": 134,
+            "ses": 2,
+            "transfer": 52
+          },
+          "total": 370
+        },
+        {
+          "subagency_code": "GS14",
+          "name": "OFFICE OF THE HUMAN RESOURCES MANAGEMENT",
+          "totals": {
+            "competitive": 13,
+            "excepted": 82,
+            "ses": 1,
+            "transfer": 41
+          },
+          "total": 137
+        },
+        {
+          "subagency_code": "GS11",
+          "name": "OFFICE OF THE CHIEF FINANCIAL OFFICER",
+          "totals": {
+            "competitive": 10,
+            "excepted": 17,
+            "ses": 0,
+            "transfer": 18
+          },
+          "total": 45
+        },
+        {
+          "subagency_code": "GS28",
+          "name": "OFFICE OF GSA IT",
+          "totals": {
+            "competitive": 14,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 28
+        },
+        {
+          "subagency_code": "GS01",
+          "name": "IMMEDIATE OFFICE OF THE ADMINISTRATOR",
+          "totals": {
+            "competitive": 4,
+            "excepted": 22,
+            "ses": 2,
+            "transfer": 0
+          },
+          "total": 28
+        },
+        {
+          "subagency_code": "GS26",
+          "name": "OFFICE OF GOVERNMENTWIDE POLICY",
+          "totals": {
+            "competitive": 12,
+            "excepted": 5,
+            "ses": 2,
+            "transfer": 3
+          },
+          "total": 22
+        },
+        {
+          "subagency_code": "GS12",
+          "name": "OFFICE OF GENERAL COUNSEL",
+          "totals": {
+            "competitive": 0,
+            "excepted": 17,
+            "ses": 2,
+            "transfer": 2
+          },
+          "total": 21
+        },
+        {
+          "subagency_code": "GS15",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 8,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 20
+        },
+        {
+          "subagency_code": "GS32",
+          "name": "OFFICE OF STRATEGIC COMMUNICATION",
+          "totals": {
+            "competitive": 8,
+            "excepted": 5,
+            "ses": 1,
+            "transfer": 5
+          },
+          "total": 19
+        },
+        {
+          "subagency_code": "GS31",
+          "name": "OFFICE OF MISSION ASSURANCE",
+          "totals": {
+            "competitive": 2,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "GS13",
+          "name": "CIVILIAN BOARD OF CONTRACT APPEALS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "GS02",
+          "name": "OFFICE OF ADMINISTRATIVE SERVICES",
+          "totals": {
+            "competitive": 2,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "GS04",
+          "name": "OFFICE OF CIVIL RIGHTS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 3
+        },
+        {
+          "subagency_code": "GS22",
+          "name": "OFFICES OF THE REGIONAL ADMINISTRATORS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "GS10",
+          "name": "OFFICE OF SMALL BUSINESS UTILIZATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "GS20",
+          "name": "OFFICE OF CONGRESSIONAL AND INTERGOVERNMENTAL AFFAIRS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        },
+        {
+          "subagency_code": "GS33",
+          "name": "OFFICE OF THE CUSTOMER EXPERIENCE",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "NN",
+      "name": "NAT AERONAUTICS AND SPACE ADMINISTRATION",
+      "totals": {
+        "competitive": 808,
+        "excepted": 284,
+        "ses": 11,
+        "transfer": 21
+      },
+      "total": 1124,
+      "subagencies": [
+        {
+          "subagency_code": "NN72",
+          "name": "LYNDON B. JOHNSON SPACE CENTER",
+          "totals": {
+            "competitive": 198,
+            "excepted": 77,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 276
+        },
+        {
+          "subagency_code": "NN76",
+          "name": "JOHN F. KENNEDY SPACE CENTER",
+          "totals": {
+            "competitive": 122,
+            "excepted": 46,
+            "ses": 1,
+            "transfer": 3
+          },
+          "total": 172
+        },
+        {
+          "subagency_code": "NN10",
+          "name": "HEADQUARTERS, NASA",
+          "totals": {
+            "competitive": 102,
+            "excepted": 31,
+            "ses": 8,
+            "transfer": 10
+          },
+          "total": 151
+        },
+        {
+          "subagency_code": "NN62",
+          "name": "GEORGE C. MARSHALL SPACE FLIGHT CENTER",
+          "totals": {
+            "competitive": 109,
+            "excepted": 37,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 150
+        },
+        {
+          "subagency_code": "NN22",
+          "name": "JOHN GLENN RESEARCH CENTER AT LEWIS FIELD",
+          "totals": {
+            "competitive": 70,
+            "excepted": 15,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 85
+        },
+        {
+          "subagency_code": "NN23",
+          "name": "LANGLEY RESEARCH CENTER",
+          "totals": {
+            "competitive": 58,
+            "excepted": 19,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 78
+        },
+        {
+          "subagency_code": "NN51",
+          "name": "GODDARD SPACE FLIGHT CENTER",
+          "totals": {
+            "competitive": 54,
+            "excepted": 15,
+            "ses": 2,
+            "transfer": 1
+          },
+          "total": 72
+        },
+        {
+          "subagency_code": "NN21",
+          "name": "AMES RESEARCH CENTER",
+          "totals": {
+            "competitive": 52,
+            "excepted": 12,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 64
+        },
+        {
+          "subagency_code": "NN24",
+          "name": "NEIL A. ARMSTRONG FLIGHT RESEARCH CENTER",
+          "totals": {
+            "competitive": 25,
+            "excepted": 31,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 57
+        },
+        {
+          "subagency_code": "NN64",
+          "name": "JOHN C. STENNIS SPACE CENTER",
+          "totals": {
+            "competitive": 18,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 19
+        }
+      ]
+    },
+    {
+      "agency_code": "FD",
+      "name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+      "totals": {
+        "competitive": 232,
+        "excepted": 560,
+        "ses": 0,
+        "transfer": 128
+      },
+      "total": 920,
+      "subagencies": [
+        {
+          "subagency_code": "FD00",
+          "name": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+          "totals": {
+            "competitive": 232,
+            "excepted": 560,
+            "ses": 0,
+            "transfer": 128
+          },
+          "total": 920
+        }
+      ]
+    },
+    {
+      "agency_code": "DL",
+      "name": "DEPARTMENT OF LABOR",
+      "totals": {
+        "competitive": 491,
+        "excepted": 231,
+        "ses": 12,
+        "transfer": 82
+      },
+      "total": 816,
+      "subagencies": [
+        {
+          "subagency_code": "DLLS",
+          "name": "BUREAU OF LABOR STATISTICS",
+          "totals": {
+            "competitive": 111,
+            "excepted": 18,
+            "ses": 1,
+            "transfer": 5
+          },
+          "total": 135
+        },
+        {
+          "subagency_code": "DLMS",
+          "name": "MINE SAFETY AND HEALTH ADMINISTRATION",
+          "totals": {
+            "competitive": 123,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 130
+        },
+        {
+          "subagency_code": "DLAM",
+          "name": "OFFICE OF THE ASSISTANT SECRETARY FOR ADMINISTRATION AND MANAGEMENT",
+          "totals": {
+            "competitive": 76,
+            "excepted": 11,
+            "ses": 2,
+            "transfer": 33
+          },
+          "total": 122
+        },
+        {
+          "subagency_code": "DLET",
+          "name": "EMPLOYMENT AND TRAINING ADMINISTRATION",
+          "totals": {
+            "competitive": 48,
+            "excepted": 30,
+            "ses": 2,
+            "transfer": 9
+          },
+          "total": 89
+        },
+        {
+          "subagency_code": "DLOW",
+          "name": "OFFICE OF WORKERS' COMPENSATION PROGRAMS",
+          "totals": {
+            "competitive": 43,
+            "excepted": 15,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 61
+        },
+        {
+          "subagency_code": "DLWH",
+          "name": "WAGE AND HOUR DIVISION",
+          "totals": {
+            "competitive": 23,
+            "excepted": 24,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 52
+        },
+        {
+          "subagency_code": "DLAA",
+          "name": "OFFICE OF THE SECRETARY OF LABOR",
+          "totals": {
+            "competitive": 3,
+            "excepted": 44,
+            "ses": 2,
+            "transfer": 3
+          },
+          "total": 52
+        },
+        {
+          "subagency_code": "DLOF",
+          "name": "OFFICE OF FEDERAL CONTRACT COMPLIANCE PROGRAMS",
+          "totals": {
+            "competitive": 7,
+            "excepted": 12,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 24
+        },
+        {
+          "subagency_code": "DLPW",
+          "name": "EMPLOYEE BENEFITS SECURITY ADMINISTRATION",
+          "totals": {
+            "competitive": 12,
+            "excepted": 10,
+            "ses": 1,
+            "transfer": 0
+          },
+          "total": 23
+        },
+        {
+          "subagency_code": "DLSL",
+          "name": "OFFICE OF THE SOLICITOR",
+          "totals": {
+            "competitive": 0,
+            "excepted": 16,
+            "ses": 2,
+            "transfer": 1
+          },
+          "total": 19
+        },
+        {
+          "subagency_code": "DLSH",
+          "name": "OCCUPATIONAL SAFETY AND HEALTH ADMINISTRATION",
+          "totals": {
+            "competitive": 7,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 17
+        },
+        {
+          "subagency_code": "DLBL",
+          "name": "BUREAU OF INTERNATIONAL LABOR AFFAIRS",
+          "totals": {
+            "competitive": 12,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 17
+        },
+        {
+          "subagency_code": "DLPA",
+          "name": "OFFICE OF PUBLIC AFFAIRS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 10,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 13
+        },
+        {
+          "subagency_code": "DLOL",
+          "name": "OFFICE OF LABOR-MANAGEMENT STANDARDS",
+          "totals": {
+            "competitive": 6,
+            "excepted": 4,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 12
+        },
+        {
+          "subagency_code": "DLCA",
+          "name": "OFFICE OF CONGRESSIONAL AND INTERGOVERNMENTAL AFFAIRS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 11
+        },
+        {
+          "subagency_code": "DLEH",
+          "name": "OFFICE OF DISABILITY EMPLOYMENT POLICY",
+          "totals": {
+            "competitive": 2,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 9
+        },
+        {
+          "subagency_code": "DLWB",
+          "name": "WOMEN'S BUREAU",
+          "totals": {
+            "competitive": 5,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "DLIG",
+          "name": "OFFICE OF THE INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 4,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 7
+        },
+        {
+          "subagency_code": "DLPE",
+          "name": "OFFICE OF THE ASSISTANT SECRETARY FOR POLICY",
+          "totals": {
+            "competitive": 1,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "DLVE",
+          "name": "VETERANS EMPLOYMENT AND TRAINING SERVICES",
+          "totals": {
+            "competitive": 4,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "DLCF",
+          "name": "OFFICE OF THE CHIEF FINANCIAL OFFICER",
+          "totals": {
+            "competitive": 3,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 4
+        }
+      ]
+    },
+    {
+      "agency_code": "HU",
+      "name": "DEPARTMENT OF HOUSING AND URBAN DEVELOPM",
+      "totals": {
+        "competitive": 354,
+        "excepted": 230,
+        "ses": 24,
+        "transfer": 151
+      },
+      "total": 759,
+      "subagencies": [
+        {
+          "subagency_code": "HUCC",
+          "name": "OFFICE OF GENERAL COUNSEL",
+          "totals": {
+            "competitive": 38,
+            "excepted": 43,
+            "ses": 5,
+            "transfer": 14
+          },
+          "total": 100
+        },
+        {
+          "subagency_code": "HUBB",
+          "name": "OFFICE OF THE CHIEF HUMAN CAPITAL OFFICER",
+          "totals": {
+            "competitive": 39,
+            "excepted": 25,
+            "ses": 1,
+            "transfer": 31
+          },
+          "total": 96
+        },
+        {
+          "subagency_code": "HUGG",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 24,
+            "excepted": 18,
+            "ses": 2,
+            "transfer": 22
+          },
+          "total": 66
+        },
+        {
+          "subagency_code": "HUTT",
+          "name": "GOVERNMENT NATIONAL MORTGAGE ASSOCIATION (GINNIE MAE)",
+          "totals": {
+            "competitive": 47,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 16
+          },
+          "total": 65
+        },
+        {
+          "subagency_code": "HUPP",
+          "name": "ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING",
+          "totals": {
+            "competitive": 34,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 47
+        },
+        {
+          "subagency_code": "HUAA",
+          "name": "OFFICE OF THE SECRETARY OF HOUSING AND URBAN DEVELOPMENT",
+          "totals": {
+            "competitive": 16,
+            "excepted": 14,
+            "ses": 2,
+            "transfer": 13
+          },
+          "total": 45
+        },
+        {
+          "subagency_code": "HUDD",
+          "name": "ASSISTANT SECRETARY FOR COMMUNITY PLANNING AND DEVELOPMENT",
+          "totals": {
+            "competitive": 13,
+            "excepted": 20,
+            "ses": 2,
+            "transfer": 8
+          },
+          "total": 43
+        },
+        {
+          "subagency_code": "NA",
+          "name": "No Data Reported",
+          "totals": {
+            "competitive": 8,
+            "excepted": 24,
+            "ses": 6,
+            "transfer": 4
+          },
+          "total": 42
+        },
+        {
+          "subagency_code": "HUEE",
+          "name": "ASSISTANT SECRETARY FOR FAIR HOUSING AND EQUAL OPPORTUNITY",
+          "totals": {
+            "competitive": 16,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 29
+        },
+        {
+          "subagency_code": "HUNN",
+          "name": "OFFICE OF THE CHIEF PROCUREMENT OFFICER",
+          "totals": {
+            "competitive": 22,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 26
+        },
+        {
+          "subagency_code": "HUQQ",
+          "name": "OFFICE OF THE CHIEF INFORMATION OFFICER",
+          "totals": {
+            "competitive": 6,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 9
+          },
+          "total": 25
+        },
+        {
+          "subagency_code": "HUFF",
+          "name": "OFFICE OF THE CHIEF FINANCIAL OFFICER",
+          "totals": {
+            "competitive": 11,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 23
+        },
+        {
+          "subagency_code": "HUJJ",
+          "name": "ASSISTANT SECRETARY FOR CONGRESSIONAL AND INTERGOVERNMENTAL RELATIONS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 12,
+            "ses": 5,
+            "transfer": 0
+          },
+          "total": 18
+        },
+        {
+          "subagency_code": "HU04",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR SOUTHEAST/CARIBBEAN",
+          "totals": {
+            "competitive": 10,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 17
+        },
+        {
+          "subagency_code": "HU06",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR SOUTHWEST",
+          "totals": {
+            "competitive": 9,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "HU05",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR MIDWEST",
+          "totals": {
+            "competitive": 8,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "HU09",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR PACIFIC/HAWAII",
+          "totals": {
+            "competitive": 11,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 12
+        },
+        {
+          "subagency_code": "HU03",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR MID-ATLANTIC",
+          "totals": {
+            "competitive": 9,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 12
+        },
+        {
+          "subagency_code": "HU02",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR NEW YORK/NEW JERSEY",
+          "totals": {
+            "competitive": 7,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 10
+        },
+        {
+          "subagency_code": "HUMM",
+          "name": "ASSISTANT SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER",
+          "totals": {
+            "competitive": 6,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 9
+        },
+        {
+          "subagency_code": "HU**",
+          "name": "INVALID",
+          "totals": {
+            "competitive": 0,
+            "excepted": 5,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 7
+        },
+        {
+          "subagency_code": "HURR",
+          "name": "ASSISTANT SECRETARY FOR POLICY DEVELOPMENT AND RESEARCH",
+          "totals": {
+            "competitive": 2,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "HUII",
+          "name": "OFFICE OF DEPARTMENTAL OPERATIONS AND COORDINATION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "HUKK",
+          "name": "OFFICE OF FIELD POLICY AND MANAGEMENT",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "HU08",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR ROCKY MOUNTAINS",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        },
+        {
+          "subagency_code": "HU10",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR NORTHWEST/ALASKA",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "HU07",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR GREAT PLAINS",
+          "totals": {
+            "competitive": 2,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "HULL",
+          "name": "OFFICE OF HEALTHY HOMES AND LEAD HAZARD CONTROL",
+          "totals": {
+            "competitive": 2,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 3
+        },
+        {
+          "subagency_code": "HU01",
+          "name": "OFFICE OF THE SENIOR COORDINATOR FOR NEW ENGLAND",
+          "totals": {
+            "competitive": 1,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 3
+        },
+        {
+          "subagency_code": "HUWW",
+          "name": "ASSISTANT SECRETARY FOR PUBLIC AFFAIRS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "AM",
+      "name": "U.S. AGENCY FOR INTERNATIONAL DEV",
+      "totals": {
+        "competitive": 118,
+        "excepted": 578,
+        "ses": 4,
+        "transfer": 47
+      },
+      "total": 747,
+      "subagencies": [
+        {
+          "subagency_code": "AM00",
+          "name": "U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT",
+          "totals": {
+            "competitive": 118,
+            "excepted": 578,
+            "ses": 4,
+            "transfer": 47
+          },
+          "total": 747
+        }
+      ]
+    },
+    {
+      "agency_code": "SM",
+      "name": "SMITHSONIAN INSTITUTION",
+      "totals": {
+        "competitive": 389,
+        "excepted": 58,
+        "ses": 0,
+        "transfer": 41
+      },
+      "total": 488,
+      "subagencies": [
+        {
+          "subagency_code": "SM03",
+          "name": "SMITHSONIAN INSTITUTION (EXCEPT UNITS ADMINISTERED UNDER SEPARATE BOARDS OF TRUSTEES)",
+          "totals": {
+            "competitive": 310,
+            "excepted": 41,
+            "ses": 0,
+            "transfer": 32
+          },
+          "total": 383
+        },
+        {
+          "subagency_code": "SM01",
+          "name": "NATIONAL GALLERY OF ART",
+          "totals": {
+            "competitive": 75,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 88
+        },
+        {
+          "subagency_code": "SM02",
+          "name": "WOODROW WILSON INTERNATIONAL CENTER FOR SCHOLARS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 10
+        },
+        {
+          "subagency_code": "SM04",
+          "name": "JOHN F. KENNEDY CENTER FOR THE PERFORMING ARTS",
+          "totals": {
+            "competitive": 3,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 7
+        }
+      ]
+    },
+    {
+      "agency_code": "OM",
+      "name": "OFFICE OF PERSONNEL MANAGEMENT",
+      "totals": {
+        "competitive": 180,
+        "excepted": 171,
+        "ses": 14,
+        "transfer": 111
+      },
+      "total": 476,
+      "subagencies": [
+        {
+          "subagency_code": "OM00",
+          "name": "OFFICE OF PERSONNEL MANAGEMENT",
+          "totals": {
+            "competitive": 180,
+            "excepted": 171,
+            "ses": 14,
+            "transfer": 111
+          },
+          "total": 476
+        }
+      ]
+    },
+    {
+      "agency_code": "ED",
+      "name": "DEPARTMENT OF EDUCATION",
+      "totals": {
+        "competitive": 99,
+        "excepted": 203,
+        "ses": 20,
+        "transfer": 69
+      },
+      "total": 391,
+      "subagencies": [
+        {
+          "subagency_code": "EDEN",
+          "name": "FEDERAL STUDENT AID",
+          "totals": {
+            "competitive": 25,
+            "excepted": 64,
+            "ses": 0,
+            "transfer": 29
+          },
+          "total": 118
+        },
+        {
+          "subagency_code": "EDEC",
+          "name": "OFFICE FOR CIVIL RIGHTS",
+          "totals": {
+            "competitive": 5,
+            "excepted": 62,
+            "ses": 3,
+            "transfer": 3
+          },
+          "total": 73
+        },
+        {
+          "subagency_code": "EDEK",
+          "name": "OFFICE OF FINANCE AND OPERATIONS",
+          "totals": {
+            "competitive": 28,
+            "excepted": 5,
+            "ses": 2,
+            "transfer": 24
+          },
+          "total": 59
+        },
+        {
+          "subagency_code": "EDEA",
+          "name": "IMMEDIATE OFFICE OF THE SECRETARY OF EDUCATION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 20,
+            "ses": 5,
+            "transfer": 2
+          },
+          "total": 28
+        },
+        {
+          "subagency_code": "EDEH",
+          "name": "OFFICE OF SPECIAL EDUCATION AND REHABILITATIVE SERVICES",
+          "totals": {
+            "competitive": 10,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 18
+        },
+        {
+          "subagency_code": "EDEO",
+          "name": "OFFICE OF COMMUNICATIONS AND OUTREACH",
+          "totals": {
+            "competitive": 2,
+            "excepted": 12,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 16
+        },
+        {
+          "subagency_code": "EDER",
+          "name": "INSTITUTE OF EDUCATION SCIENCES",
+          "totals": {
+            "competitive": 15,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "EDEG",
+          "name": "OFFICE OF THE GENERAL COUNSEL",
+          "totals": {
+            "competitive": 0,
+            "excepted": 11,
+            "ses": 4,
+            "transfer": 0
+          },
+          "total": 15
+        },
+        {
+          "subagency_code": "EDEJ",
+          "name": "OFFICE OF LEGISLATION AND CONGRESSIONAL AFFAIRS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 6,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "EDEI",
+          "name": "OFFICE OF THE CHIEF INFORMATION OFFICER",
+          "totals": {
+            "competitive": 5,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "EDES",
+          "name": "OFFICE OF ELEMENTARY AND SECONDARY EDUCATION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 5,
+            "ses": 2,
+            "transfer": 0
+          },
+          "total": 8
+        },
+        {
+          "subagency_code": "EDEP",
+          "name": "OFFICE OF POSTSECONDARY EDUCATION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "EDEE",
+          "name": "OFFICE OF THE UNDER SECRETARY",
+          "totals": {
+            "competitive": 1,
+            "excepted": 3,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 6
+        },
+        {
+          "subagency_code": "EDED",
+          "name": "OFFICE OF PLANNING, EVALUATION AND POLICY DEVELOPMENT",
+          "totals": {
+            "competitive": 1,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "EDEB",
+          "name": "OFFICE OF THE DUTY SECRETARY OF EDUCATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "EDEF",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "EDEZ",
+          "name": "NATIONAL ASSESSMENT GOVERNING BOARD",
+          "totals": {
+            "competitive": 2,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        },
+        {
+          "subagency_code": "EDET",
+          "name": "OFFICE OF ENGLISH LANGUAGE ACQUISITION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "NU",
+      "name": "NUCLEAR REGULATORY COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 343,
+        "ses": 3,
+        "transfer": 1
+      },
+      "total": 347,
+      "subagencies": [
+        {
+          "subagency_code": "NU00",
+          "name": "NUCLEAR REGULATORY COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 343,
+            "ses": 3,
+            "transfer": 1
+          },
+          "total": 347
+        }
+      ]
+    },
+    {
+      "agency_code": "NQ",
+      "name": "NAT ARCHIVES AND RECORDS ADMINISTRATION",
+      "totals": {
+        "competitive": 251,
+        "excepted": 27,
+        "ses": 4,
+        "transfer": 50
+      },
+      "total": 332,
+      "subagencies": [
+        {
+          "subagency_code": "NQ00",
+          "name": "NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
+          "totals": {
+            "competitive": 251,
+            "excepted": 27,
+            "ses": 4,
+            "transfer": 50
+          },
+          "total": 332
+        }
+      ]
+    },
+    {
+      "agency_code": "NF",
+      "name": "NATIONAL SCIENCE FOUNDATION",
+      "totals": {
+        "competitive": 39,
+        "excepted": 177,
+        "ses": 6,
+        "transfer": 30
+      },
+      "total": 252,
+      "subagencies": [
+        {
+          "subagency_code": "NF00",
+          "name": "NATIONAL SCIENCE FOUNDATION",
+          "totals": {
+            "competitive": 39,
+            "excepted": 177,
+            "ses": 6,
+            "transfer": 30
+          },
+          "total": 252
+        }
+      ]
+    },
+    {
+      "agency_code": "PU",
+      "name": "PEACE CORPS",
+      "totals": {
+        "competitive": 0,
+        "excepted": 209,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 209,
+      "subagencies": [
+        {
+          "subagency_code": "PU00",
+          "name": "PEACE CORPS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 209,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 209
+        }
+      ]
+    },
+    {
+      "agency_code": "FR",
+      "name": "FEDERAL RESERVE SYSTEM",
+      "totals": {
+        "competitive": 37,
+        "excepted": 99,
+        "ses": 0,
+        "transfer": 22
+      },
+      "total": 158,
+      "subagencies": [
+        {
+          "subagency_code": "FRFT",
+          "name": "BUREAU OF CONSUMER FINANCIAL PROTECTION",
+          "totals": {
+            "competitive": 37,
+            "excepted": 99,
+            "ses": 0,
+            "transfer": 22
+          },
+          "total": 158
+        }
+      ]
+    },
+    {
+      "agency_code": "HF",
+      "name": "FEDERAL HOUSING FINANCE AGENCY",
+      "totals": {
+        "competitive": 47,
+        "excepted": 70,
+        "ses": 0,
+        "transfer": 37
+      },
+      "total": 154,
+      "subagencies": [
+        {
+          "subagency_code": "HFHA",
+          "name": "FEDERAL HOUSING FINANCE AGENCY",
+          "totals": {
+            "competitive": 42,
+            "excepted": 63,
+            "ses": 0,
+            "transfer": 25
+          },
+          "total": 130
+        },
+        {
+          "subagency_code": "HFHI",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 5,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 12
+          },
+          "total": 24
+        }
+      ]
+    },
+    {
+      "agency_code": "LP",
+      "name": "GOVERNMENT PRINTING OFFICE",
+      "totals": {
+        "competitive": 99,
+        "excepted": 42,
+        "ses": 0,
+        "transfer": 10
+      },
+      "total": 151,
+      "subagencies": [
+        {
+          "subagency_code": "LP00",
+          "name": "GOVERNMENT PRINTING OFFICE",
+          "totals": {
+            "competitive": 99,
+            "excepted": 42,
+            "ses": 0,
+            "transfer": 10
+          },
+          "total": 151
+        }
+      ]
+    },
+    {
+      "agency_code": "SE",
+      "name": "SECURITIES AND EXCHANGE COMMISSION",
+      "totals": {
+        "competitive": 6,
+        "excepted": 130,
+        "ses": 0,
+        "transfer": 3
+      },
+      "total": 139,
+      "subagencies": [
+        {
+          "subagency_code": "SE00",
+          "name": "SECURITIES AND EXCHANGE COMMISSION",
+          "totals": {
+            "competitive": 6,
+            "excepted": 130,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 139
+        }
+      ]
+    },
+    {
+      "agency_code": "GB",
+      "name": "DFC",
+      "totals": {
+        "competitive": 60,
+        "excepted": 48,
+        "ses": 0,
+        "transfer": 29
+      },
+      "total": 137,
+      "subagencies": [
+        {
+          "subagency_code": "GB00",
+          "name": "DEVELOPMENT FINANCE CORPORATION",
+          "totals": {
+            "competitive": 60,
+            "excepted": 48,
+            "ses": 0,
+            "transfer": 29
+          },
+          "total": 137
+        }
+      ]
+    },
+    {
+      "agency_code": "FT",
+      "name": "FEDERAL TRADE COMMISSION",
+      "totals": {
+        "competitive": 22,
+        "excepted": 98,
+        "ses": 8,
+        "transfer": 7
+      },
+      "total": 135,
+      "subagencies": [
+        {
+          "subagency_code": "FT00",
+          "name": "FEDERAL TRADE COMMISSION",
+          "totals": {
+            "competitive": 22,
+            "excepted": 98,
+            "ses": 8,
+            "transfer": 7
+          },
+          "total": 135
+        }
+      ]
+    },
+    {
+      "agency_code": "NL",
+      "name": "NATIONAL LABOR RELATIONS BOARD",
+      "totals": {
+        "competitive": 39,
+        "excepted": 78,
+        "ses": 2,
+        "transfer": 11
+      },
+      "total": 130,
+      "subagencies": [
+        {
+          "subagency_code": "NL00",
+          "name": "NATIONAL LABOR RELATIONS BOARD",
+          "totals": {
+            "competitive": 39,
+            "excepted": 78,
+            "ses": 2,
+            "transfer": 11
+          },
+          "total": 130
+        }
+      ]
+    },
+    {
+      "agency_code": "BO",
+      "name": "OFFICE OF MANAGEMENT AND BUDGET",
+      "totals": {
+        "competitive": 17,
+        "excepted": 62,
+        "ses": 26,
+        "transfer": 9
+      },
+      "total": 114,
+      "subagencies": [
+        {
+          "subagency_code": "BO00",
+          "name": "OFFICE OF MANAGEMENT AND BUDGET",
+          "totals": {
+            "competitive": 17,
+            "excepted": 62,
+            "ses": 26,
+            "transfer": 9
+          },
+          "total": 114
+        }
+      ]
+    },
+    {
+      "agency_code": "FQ",
+      "name": "COURT SERVICES AND OFFENDR SUPERVSN AGY",
+      "totals": {
+        "competitive": 73,
+        "excepted": 4,
+        "ses": 0,
+        "transfer": 15
+      },
+      "total": 92,
+      "subagencies": [
+        {
+          "subagency_code": "FQ01",
+          "name": "OFFICE OF THE DIRECTOR",
+          "totals": {
+            "competitive": 56,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 12
+          },
+          "total": 70
+        },
+        {
+          "subagency_code": "FQ02",
+          "name": "PRETRIAL SERVICES AGENCY",
+          "totals": {
+            "competitive": 17,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 3
+          },
+          "total": 22
+        }
+      ]
+    },
+    {
+      "agency_code": "FC",
+      "name": "FEDERAL COMMUNICATIONS COMMISSION",
+      "totals": {
+        "competitive": 29,
+        "excepted": 45,
+        "ses": 3,
+        "transfer": 13
+      },
+      "total": 90,
+      "subagencies": [
+        {
+          "subagency_code": "FC00",
+          "name": "FEDERAL COMMUNICATIONS COMMISSION",
+          "totals": {
+            "competitive": 29,
+            "excepted": 45,
+            "ses": 3,
+            "transfer": 13
+          },
+          "total": 90
+        }
+      ]
+    },
+    {
+      "agency_code": "AH",
+      "name": "NAT FOUNDATION ON ARTS AND HUMANITIES",
+      "totals": {
+        "competitive": 33,
+        "excepted": 48,
+        "ses": 2,
+        "transfer": 5
+      },
+      "total": 88,
+      "subagencies": [
+        {
+          "subagency_code": "AH02",
+          "name": "NATIONAL ENDOWMENT FOR THE HUMANITIES",
+          "totals": {
+            "competitive": 17,
+            "excepted": 31,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 50
+        },
+        {
+          "subagency_code": "AH01",
+          "name": "NATIONAL ENDOWMENT FOR THE ARTS",
+          "totals": {
+            "competitive": 11,
+            "excepted": 10,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 23
+        },
+        {
+          "subagency_code": "AH03",
+          "name": "INSTITUTE OF MUSEUM AND LIBRARY SERVICES",
+          "totals": {
+            "competitive": 5,
+            "excepted": 7,
+            "ses": 1,
+            "transfer": 2
+          },
+          "total": 15
+        }
+      ]
+    },
+    {
+      "agency_code": "EB",
+      "name": "EXPORT-IMPORT BANK OF THE UNITED STATES",
+      "totals": {
+        "competitive": 30,
+        "excepted": 33,
+        "ses": 0,
+        "transfer": 21
+      },
+      "total": 84,
+      "subagencies": [
+        {
+          "subagency_code": "EB00",
+          "name": "EXPORT-IMPORT BANK OF THE UNITED STATES",
+          "totals": {
+            "competitive": 30,
+            "excepted": 33,
+            "ses": 0,
+            "transfer": 21
+          },
+          "total": 84
+        }
+      ]
+    },
+    {
+      "agency_code": "KS",
+      "name": "CORP FOR NATIONAL AND COMMUNITY SERVICE",
+      "totals": {
+        "competitive": 0,
+        "excepted": 83,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 83,
+      "subagencies": [
+        {
+          "subagency_code": "KS00",
+          "name": "CORPORATION FOR NATIONAL AND COMMUNITY SERVICE",
+          "totals": {
+            "competitive": 0,
+            "excepted": 83,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 83
+        }
+      ]
+    },
+    {
+      "agency_code": "TC",
+      "name": "U.S. INTERNATIONAL TRADE COMMISSION",
+      "totals": {
+        "competitive": 21,
+        "excepted": 40,
+        "ses": 0,
+        "transfer": 20
+      },
+      "total": 81,
+      "subagencies": [
+        {
+          "subagency_code": "TC00",
+          "name": "U.S. INTERNATIONAL TRADE COMMISSION",
+          "totals": {
+            "competitive": 21,
+            "excepted": 40,
+            "ses": 0,
+            "transfer": 20
+          },
+          "total": 81
+        }
+      ]
+    },
+    {
+      "agency_code": "NS",
+      "name": "NATIONAL SECURITY COUNCIL",
+      "totals": {
+        "competitive": 0,
+        "excepted": 73,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 73,
+      "subagencies": [
+        {
+          "subagency_code": "NS00",
+          "name": "NATIONAL SECURITY COUNCIL",
+          "totals": {
+            "competitive": 0,
+            "excepted": 73,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 73
+        }
+      ]
+    },
+    {
+      "agency_code": "BG",
+      "name": "PENSION BENEFIT GUARANTY CORPORATION",
+      "totals": {
+        "competitive": 19,
+        "excepted": 34,
+        "ses": 0,
+        "transfer": 14
+      },
+      "total": 67,
+      "subagencies": [
+        {
+          "subagency_code": "BG00",
+          "name": "PENSION BENEFIT GUARANTY CORPORATION",
+          "totals": {
+            "competitive": 19,
+            "excepted": 34,
+            "ses": 0,
+            "transfer": 14
+          },
+          "total": 67
+        }
+      ]
+    },
+    {
+      "agency_code": "EC",
+      "name": "OFFICE OF ADMINISTRATION",
+      "totals": {
+        "competitive": 19,
+        "excepted": 23,
+        "ses": 0,
+        "transfer": 16
+      },
+      "total": 58,
+      "subagencies": [
+        {
+          "subagency_code": "EC00",
+          "name": "OFFICE OF ADMINISTRATION",
+          "totals": {
+            "competitive": 19,
+            "excepted": 23,
+            "ses": 0,
+            "transfer": 16
+          },
+          "total": 58
+        }
+      ]
+    },
+    {
+      "agency_code": "GJ",
+      "name": "PRESIDIO TRUST",
+      "totals": {
+        "competitive": 0,
+        "excepted": 56,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 56,
+      "subagencies": [
+        {
+          "subagency_code": "GJ00",
+          "name": "PRESIDIO TRUST",
+          "totals": {
+            "competitive": 0,
+            "excepted": 56,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 56
+        }
+      ]
+    },
+    {
+      "agency_code": "CU",
+      "name": "NATIONAL CREDIT UNION ADMINISTRATION",
+      "totals": {
+        "competitive": 30,
+        "excepted": 15,
+        "ses": 0,
+        "transfer": 7
+      },
+      "total": 52,
+      "subagencies": [
+        {
+          "subagency_code": "CU00",
+          "name": "NATIONAL CREDIT UNION ADMINISTRATION",
+          "totals": {
+            "competitive": 30,
+            "excepted": 15,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 52
+        }
+      ]
+    },
+    {
+      "agency_code": "RH",
+      "name": "ARMED FORCES RETIREMENT HOME",
+      "totals": {
+        "competitive": 44,
+        "excepted": 0,
+        "ses": 1,
+        "transfer": 4
+      },
+      "total": 49,
+      "subagencies": [
+        {
+          "subagency_code": "RH00",
+          "name": "ARMED FORCES RETIREMENT HOME",
+          "totals": {
+            "competitive": 44,
+            "excepted": 0,
+            "ses": 1,
+            "transfer": 4
+          },
+          "total": 49
+        }
+      ]
+    },
+    {
+      "agency_code": "MI",
+      "name": "MILLENNIUM CHALLENGE CORPORATION",
+      "totals": {
+        "competitive": 29,
+        "excepted": 11,
+        "ses": 0,
+        "transfer": 7
+      },
+      "total": 47,
+      "subagencies": [
+        {
+          "subagency_code": "MI00",
+          "name": "MILLENNIUM CHALLENGE CORPORATION",
+          "totals": {
+            "competitive": 29,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 47
+        }
+      ]
+    },
+    {
+      "agency_code": "FL",
+      "name": "FARM CREDIT ADMINISTRATION",
+      "totals": {
+        "competitive": 12,
+        "excepted": 29,
+        "ses": 0,
+        "transfer": 4
+      },
+      "total": 45,
+      "subagencies": [
+        {
+          "subagency_code": "FL00",
+          "name": "FARM CREDIT ADMINISTRATION",
+          "totals": {
+            "competitive": 12,
+            "excepted": 29,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 45
+        }
+      ]
+    },
+    {
+      "agency_code": "GW",
+      "name": "INTER BOUND AND WATER COMM U.S. SECTION",
+      "totals": {
+        "competitive": 34,
+        "excepted": 3,
+        "ses": 0,
+        "transfer": 8
+      },
+      "total": 45,
+      "subagencies": [
+        {
+          "subagency_code": "GW00",
+          "name": "INTERNATIONAL BOUNDARY AND WATER COMMISSION, U.S. SECTION",
+          "totals": {
+            "competitive": 34,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 8
+          },
+          "total": 45
+        }
+      ]
+    },
+    {
+      "agency_code": "JL",
+      "name": "JUDICIAL BRANCH",
+      "totals": {
+        "competitive": 0,
+        "excepted": 42,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 42,
+      "subagencies": [
+        {
+          "subagency_code": "JL03",
+          "name": "U.S. TAX COURT",
+          "totals": {
+            "competitive": 0,
+            "excepted": 42,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 42
+        }
+      ]
+    },
+    {
+      "agency_code": "TB",
+      "name": "NATIONAL TRANSPORTATION SAFETY BOARD",
+      "totals": {
+        "competitive": 19,
+        "excepted": 11,
+        "ses": 1,
+        "transfer": 7
+      },
+      "total": 38,
+      "subagencies": [
+        {
+          "subagency_code": "TB00",
+          "name": "NATIONAL TRANSPORTATION SAFETY BOARD",
+          "totals": {
+            "competitive": 19,
+            "excepted": 11,
+            "ses": 1,
+            "transfer": 7
+          },
+          "total": 38
+        }
+      ]
+    },
+    {
+      "agency_code": "CT",
+      "name": "COMMODITY FUTURES TRADING COMMISSION",
+      "totals": {
+        "competitive": 7,
+        "excepted": 29,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 37,
+      "subagencies": [
+        {
+          "subagency_code": "CT00",
+          "name": "COMMODITY FUTURES TRADING COMMISSION",
+          "totals": {
+            "competitive": 7,
+            "excepted": 29,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 37
+        }
+      ]
+    },
+    {
+      "agency_code": "IB",
+      "name": "U.S.AGENCY FOR GLOBAL MEDIA",
+      "totals": {
+        "competitive": 6,
+        "excepted": 16,
+        "ses": 3,
+        "transfer": 11
+      },
+      "total": 36,
+      "subagencies": [
+        {
+          "subagency_code": "IB00",
+          "name": "U.S. AGENCY FOR GLOBAL MEDIA",
+          "totals": {
+            "competitive": 6,
+            "excepted": 16,
+            "ses": 3,
+            "transfer": 11
+          },
+          "total": 36
+        }
+      ]
+    },
+    {
+      "agency_code": "TN",
+      "name": "OFFICE OF THE U.S. TRADE REPRESENTATIVE",
+      "totals": {
+        "competitive": 4,
+        "excepted": 21,
+        "ses": 4,
+        "transfer": 3
+      },
+      "total": 32,
+      "subagencies": [
+        {
+          "subagency_code": "TN00",
+          "name": "OFFICE OF THE U.S. TRADE REPRESENTATIVE",
+          "totals": {
+            "competitive": 4,
+            "excepted": 21,
+            "ses": 4,
+            "transfer": 3
+          },
+          "total": 32
+        }
+      ]
+    },
+    {
+      "agency_code": "RR",
+      "name": "RAILROAD RETIREMENT BOARD",
+      "totals": {
+        "competitive": 15,
+        "excepted": 7,
+        "ses": 1,
+        "transfer": 7
+      },
+      "total": 30,
+      "subagencies": [
+        {
+          "subagency_code": "RR00",
+          "name": "RAILROAD RETIREMENT BOARD",
+          "totals": {
+            "competitive": 15,
+            "excepted": 7,
+            "ses": 1,
+            "transfer": 7
+          },
+          "total": 30
+        }
+      ]
+    },
+    {
+      "agency_code": "SS",
+      "name": "SELECTIVE SERVICE SYSTEM",
+      "totals": {
+        "competitive": 9,
+        "excepted": 11,
+        "ses": 0,
+        "transfer": 7
+      },
+      "total": 27,
+      "subagencies": [
+        {
+          "subagency_code": "SS00",
+          "name": "SELECTIVE SERVICE SYSTEM",
+          "totals": {
+            "competitive": 9,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 27
+        }
+      ]
+    },
+    {
+      "agency_code": "RF",
+      "name": "FED RETIREMENT THRIFT INVESTMENT BOARD",
+      "totals": {
+        "competitive": 9,
+        "excepted": 11,
+        "ses": 1,
+        "transfer": 5
+      },
+      "total": 26,
+      "subagencies": [
+        {
+          "subagency_code": "RF00",
+          "name": "FEDERAL RETIREMENT THRIFT INVESTMENT BOARD",
+          "totals": {
+            "competitive": 9,
+            "excepted": 11,
+            "ses": 1,
+            "transfer": 5
+          },
+          "total": 26
+        }
+      ]
+    },
+    {
+      "agency_code": "CE",
+      "name": "COUNCIL OF ECONOMIC ADVISERS",
+      "totals": {
+        "competitive": 0,
+        "excepted": 22,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 23,
+      "subagencies": [
+        {
+          "subagency_code": "CE00",
+          "name": "COUNCIL OF ECONOMIC ADVISERS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 22,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 23
+        }
+      ]
+    },
+    {
+      "agency_code": "BD",
+      "name": "MERIT SYSTEMS PROTECTION BOARD",
+      "totals": {
+        "competitive": 6,
+        "excepted": 14,
+        "ses": 0,
+        "transfer": 2
+      },
+      "total": 22,
+      "subagencies": [
+        {
+          "subagency_code": "BD00",
+          "name": "MERIT SYSTEMS PROTECTION BOARD",
+          "totals": {
+            "competitive": 6,
+            "excepted": 14,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 22
+        }
+      ]
+    },
+    {
+      "agency_code": "FM",
+      "name": "FED MEDIATION AND CONCILIATION SERVICE",
+      "totals": {
+        "competitive": 2,
+        "excepted": 13,
+        "ses": 0,
+        "transfer": 7
+      },
+      "total": 22,
+      "subagencies": [
+        {
+          "subagency_code": "FM00",
+          "name": "FEDERAL MEDIATION AND CONCILIATION SERVICE",
+          "totals": {
+            "competitive": 2,
+            "excepted": 13,
+            "ses": 0,
+            "transfer": 7
+          },
+          "total": 22
+        }
+      ]
+    },
+    {
+      "agency_code": "DO",
+      "name": "OFC OF THE NAT CYBER DIR",
+      "totals": {
+        "competitive": 2,
+        "excepted": 13,
+        "ses": 0,
+        "transfer": 5
+      },
+      "total": 20,
+      "subagencies": [
+        {
+          "subagency_code": "DO00",
+          "name": "OFFICE OF THE CYBER DIRECTOR",
+          "totals": {
+            "competitive": 2,
+            "excepted": 13,
+            "ses": 0,
+            "transfer": 5
+          },
+          "total": 20
+        }
+      ]
+    },
+    {
+      "agency_code": "MC",
+      "name": "FEDERAL MARITIME COMMISSION",
+      "totals": {
+        "competitive": 7,
+        "excepted": 6,
+        "ses": 0,
+        "transfer": 4
+      },
+      "total": 17,
+      "subagencies": [
+        {
+          "subagency_code": "MC00",
+          "name": "FEDERAL MARITIME COMMISSION",
+          "totals": {
+            "competitive": 7,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 17
+        }
+      ]
+    },
+    {
+      "agency_code": "BF",
+      "name": "DEFENSE NUCLEAR FACILITIES SAFETY BOARD",
+      "totals": {
+        "competitive": 3,
+        "excepted": 7,
+        "ses": 1,
+        "transfer": 6
+      },
+      "total": 17,
+      "subagencies": [
+        {
+          "subagency_code": "BF00",
+          "name": "DEFENSE NUCLEAR FACILITIES SAFETY BOARD",
+          "totals": {
+            "competitive": 3,
+            "excepted": 7,
+            "ses": 1,
+            "transfer": 6
+          },
+          "total": 17
+        }
+      ]
+    },
+    {
+      "agency_code": "AB",
+      "name": "AMERICAN BATTLE MONUMENTS COMMISSION",
+      "totals": {
+        "competitive": 7,
+        "excepted": 0,
+        "ses": 1,
+        "transfer": 8
+      },
+      "total": 16,
+      "subagencies": [
+        {
+          "subagency_code": "AB00",
+          "name": "AMERICAN BATTLE MONUMENTS COMMISSION",
+          "totals": {
+            "competitive": 7,
+            "excepted": 0,
+            "ses": 1,
+            "transfer": 8
+          },
+          "total": 16
+        }
+      ]
+    },
+    {
+      "agency_code": "HP",
+      "name": "ADV COUNCIL ON HISTORIC PRESERVATION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 14,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 14,
+      "subagencies": [
+        {
+          "subagency_code": "HP00",
+          "name": "ADVISORY COUNCIL ON HISTORIC PRESERVATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 14,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 14
+        }
+      ]
+    },
+    {
+      "agency_code": "SK",
+      "name": "CONSUMER PRODUCT SAFETY COMMISSION",
+      "totals": {
+        "competitive": 2,
+        "excepted": 9,
+        "ses": 2,
+        "transfer": 1
+      },
+      "total": 14,
+      "subagencies": [
+        {
+          "subagency_code": "SK00",
+          "name": "CONSUMER PRODUCT SAFETY COMMISSION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 9,
+            "ses": 2,
+            "transfer": 1
+          },
+          "total": 14
+        }
+      ]
+    },
+    {
+      "agency_code": "TW",
+      "name": "SURFACE TRANSPORTATION BOARD",
+      "totals": {
+        "competitive": 9,
+        "excepted": 4,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 13,
+      "subagencies": [
+        {
+          "subagency_code": "TW00",
+          "name": "SURFACE TRANSPORTATION BOARD",
+          "totals": {
+            "competitive": 9,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 13
+        }
+      ]
+    },
+    {
+      "agency_code": "LF",
+      "name": "FEDERAL ELECTION COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 12,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 12,
+      "subagencies": [
+        {
+          "subagency_code": "LF00",
+          "name": "FEDERAL ELECTION COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 12,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 12
+        }
+      ]
+    },
+    {
+      "agency_code": "EW",
+      "name": "TRADE AND DEVELOPMENT AGENCY",
+      "totals": {
+        "competitive": 3,
+        "excepted": 8,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 12,
+      "subagencies": [
+        {
+          "subagency_code": "EW00",
+          "name": "TRADE AND DEVELOPMENT AGENCY",
+          "totals": {
+            "competitive": 3,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 12
+        }
+      ]
+    },
+    {
+      "agency_code": "FJ",
+      "name": "CHEMICAL SAFETY/HAZARD INVESTIGATION BD",
+      "totals": {
+        "competitive": 6,
+        "excepted": 4,
+        "ses": 0,
+        "transfer": 2
+      },
+      "total": 12,
+      "subagencies": [
+        {
+          "subagency_code": "FJ00",
+          "name": "CHEMICAL SAFETY AND HAZARD INVESTIGATION BOARD",
+          "totals": {
+            "competitive": 6,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 12
+        }
+      ]
+    },
+    {
+      "agency_code": "RO",
+      "name": "MEDICAID & CHIP PAYMENT & ACCESS COMM",
+      "totals": {
+        "competitive": 0,
+        "excepted": 11,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 11,
+      "subagencies": [
+        {
+          "subagency_code": "RO00",
+          "name": "MEDICAID AND CHIP PAYMENT AND ACCESS COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 11,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 11
+        }
+      ]
+    },
+    {
+      "agency_code": "EE",
+      "name": "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION",
+      "totals": {
+        "competitive": 1,
+        "excepted": 8,
+        "ses": 1,
+        "transfer": 1
+      },
+      "total": 11,
+      "subagencies": [
+        {
+          "subagency_code": "EE00",
+          "name": "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 8,
+            "ses": 1,
+            "transfer": 1
+          },
+          "total": 11
+        }
+      ]
+    },
+    {
+      "agency_code": "TS",
+      "name": "OFFICE OF SCIENCE AND TECHNOLOGY POLICY",
+      "totals": {
+        "competitive": 0,
+        "excepted": 10,
+        "ses": 1,
+        "transfer": 0
+      },
+      "total": 11,
+      "subagencies": [
+        {
+          "subagency_code": "TS00",
+          "name": "OFFICE OF SCIENCE AND TECHNOLOGY POLICY",
+          "totals": {
+            "competitive": 0,
+            "excepted": 10,
+            "ses": 1,
+            "transfer": 0
+          },
+          "total": 11
+        }
+      ]
+    },
+    {
+      "agency_code": "EQ",
+      "name": "COUNCIL ON ENVIR QUAL/OFC OF ENVIR QUAL",
+      "totals": {
+        "competitive": 0,
+        "excepted": 10,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 10,
+      "subagencies": [
+        {
+          "subagency_code": "EQ00",
+          "name": "COUNCIL ON ENVIRONMENTAL QUALITY/OFFICE OF ENVIRONMENTAL QUALITY",
+          "totals": {
+            "competitive": 0,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 10
+        }
+      ]
+    },
+    {
+      "agency_code": "GQ",
+      "name": "ELECTION ASSISTANCE COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 10,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 10,
+      "subagencies": [
+        {
+          "subagency_code": "GQ00",
+          "name": "ELECTION ASSISTANCE COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 10,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 10
+        }
+      ]
+    },
+    {
+      "agency_code": "AU",
+      "name": "FEDERAL LABOR RELATIONS AUTHORITY",
+      "totals": {
+        "competitive": 0,
+        "excepted": 9,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 10,
+      "subagencies": [
+        {
+          "subagency_code": "AU00",
+          "name": "FEDERAL LABOR RELATIONS AUTHORITY",
+          "totals": {
+            "competitive": 0,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 10
+        }
+      ]
+    },
+    {
+      "agency_code": "OP",
+      "name": "Office of Pandemic Preparedness",
+      "totals": {
+        "competitive": 0,
+        "excepted": 9,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "OP00",
+          "name": "Office of Pandemic Preparedness and Response Policy",
+          "totals": {
+            "competitive": 0,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "NM",
+      "name": "NATIONAL MEDIATION BOARD",
+      "totals": {
+        "competitive": 6,
+        "excepted": 2,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "NM00",
+          "name": "NATIONAL MEDIATION BOARD",
+          "totals": {
+            "competitive": 6,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "VD",
+      "name": "PRIVACY AND CIVIL LIBERTIES OVERSIGHT",
+      "totals": {
+        "competitive": 0,
+        "excepted": 9,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "VD00",
+          "name": "PRIVACY AND CIVIL LIBERTIES OVERSIGHT BOARD",
+          "totals": {
+            "competitive": 0,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "ZS",
+      "name": "U.S.-CHINA ECONOMIC & SECURITY REV CMSN",
+      "totals": {
+        "competitive": 0,
+        "excepted": 9,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "ZS00",
+          "name": "UNITED STATES-CHINA ECONOMIC AND SECURITY REVIEW COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 9,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "IG",
+      "name": "COUNCIL OF INSP. GEN. ON INTEG.& EFFIC.",
+      "totals": {
+        "competitive": 1,
+        "excepted": 4,
+        "ses": 0,
+        "transfer": 4
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "IG00",
+          "name": "COUNCIL OF THE INSPECTORS GENERAL ON INTEGRITY AND EFFICIENCY",
+          "totals": {
+            "competitive": 1,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 4
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "WK",
+      "name": "FEDERAL PERMITTING IMPROVEMENT STEER",
+      "totals": {
+        "competitive": 3,
+        "excepted": 0,
+        "ses": 0,
+        "transfer": 6
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "WK00",
+          "name": "FEDERAL PERMITTING IMPROVEMENT STEERING COUNCIL",
+          "totals": {
+            "competitive": 3,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 6
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "BW",
+      "name": "NUCLEAR WASTE TECHNICAL REVIEW BOARD",
+      "totals": {
+        "competitive": 0,
+        "excepted": 7,
+        "ses": 0,
+        "transfer": 2
+      },
+      "total": 9,
+      "subagencies": [
+        {
+          "subagency_code": "BW00",
+          "name": "NUCLEAR WASTE TECHNICAL REVIEW BOARD",
+          "totals": {
+            "competitive": 0,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 9
+        }
+      ]
+    },
+    {
+      "agency_code": "RJ",
+      "name": "CIVIL RIGHTS COLD CASE REVIEW BOARD",
+      "totals": {
+        "competitive": 0,
+        "excepted": 8,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 8,
+      "subagencies": [
+        {
+          "subagency_code": "RJ00",
+          "name": "CIVIL RIGHTS COLD CASE REVIEW BOARD (CRCCRB)",
+          "totals": {
+            "competitive": 0,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 8
+        }
+      ]
+    },
+    {
+      "agency_code": "QQ",
+      "name": "OFFICE OF NATIONAL DRUG CONTROL POLICY",
+      "totals": {
+        "competitive": 4,
+        "excepted": 1,
+        "ses": 1,
+        "transfer": 2
+      },
+      "total": 8,
+      "subagencies": [
+        {
+          "subagency_code": "QQ00",
+          "name": "OFFICE OF NATIONAL DRUG CONTROL POLICY",
+          "totals": {
+            "competitive": 4,
+            "excepted": 1,
+            "ses": 1,
+            "transfer": 2
+          },
+          "total": 8
+        }
+      ]
+    },
+    {
+      "agency_code": "EO",
+      "name": "MORRIS K. UDALL & STEWART L. UDALL FOUND",
+      "totals": {
+        "competitive": 0,
+        "excepted": 8,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 8,
+      "subagencies": [
+        {
+          "subagency_code": "EO00",
+          "name": "MORRIS K. UDALL AND STEWART L. UDALL FOUNDATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 8,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 8
+        }
+      ]
+    },
+    {
+      "agency_code": "GG",
+      "name": "OFFICE OF GOVERNMENT ETHICS",
+      "totals": {
+        "competitive": 2,
+        "excepted": 5,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 8,
+      "subagencies": [
+        {
+          "subagency_code": "GG00",
+          "name": "OFFICE OF GOVERNMENT ETHICS",
+          "totals": {
+            "competitive": 2,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 8
+        }
+      ]
+    },
+    {
+      "agency_code": "GX",
+      "name": "INTERNAT BOUNDARY CMSN: U.S. AND CANADA",
+      "totals": {
+        "competitive": 1,
+        "excepted": 6,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 7,
+      "subagencies": [
+        {
+          "subagency_code": "GX00",
+          "name": "INTERNATIONAL BOUNDARY COMMISSION:  UNITED STATES AND CANADA",
+          "totals": {
+            "competitive": 1,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 7
+        }
+      ]
+    },
+    {
+      "agency_code": "FW",
+      "name": "OFFICE OF SPECIAL COUNSEL",
+      "totals": {
+        "competitive": 0,
+        "excepted": 7,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 7,
+      "subagencies": [
+        {
+          "subagency_code": "FW00",
+          "name": "OFFICE OF SPECIAL COUNSEL",
+          "totals": {
+            "competitive": 0,
+            "excepted": 7,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 7
+        }
+      ]
+    },
+    {
+      "agency_code": "RS",
+      "name": "FED MINE SAFETY AND HEALTH REVIEW CMSN",
+      "totals": {
+        "competitive": 0,
+        "excepted": 6,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 6,
+      "subagencies": [
+        {
+          "subagency_code": "RS00",
+          "name": "FEDERAL MINE SAFETY AND HEALTH REVIEW COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 6,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 6
+        }
+      ]
+    },
+    {
+      "agency_code": "MA",
+      "name": "MARINE MAMMAL COMMISSION",
+      "totals": {
+        "competitive": 2,
+        "excepted": 3,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 5,
+      "subagencies": [
+        {
+          "subagency_code": "MA00",
+          "name": "MARINE MAMMAL COMMISSION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 5
+        }
+      ]
+    },
+    {
+      "agency_code": "NP",
+      "name": "NATIONAL CAPITAL PLANNING COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 5,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 5,
+      "subagencies": [
+        {
+          "subagency_code": "NP00",
+          "name": "NATIONAL CAPITAL PLANNING COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 5,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 5
+        }
+      ]
+    },
+    {
+      "agency_code": "BT",
+      "name": "ARCHITECTL & TRANS BARRIER COMPLIANCE BD",
+      "totals": {
+        "competitive": 0,
+        "excepted": 3,
+        "ses": 0,
+        "transfer": 2
+      },
+      "total": 5,
+      "subagencies": [
+        {
+          "subagency_code": "BT00",
+          "name": "ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD",
+          "totals": {
+            "competitive": 0,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 2
+          },
+          "total": 5
+        }
+      ]
+    },
+    {
+      "agency_code": "AN",
+      "name": "AFRICAN DEVELOPMENT FOUNDATION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 4,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 5,
+      "subagencies": [
+        {
+          "subagency_code": "AN00",
+          "name": "AFRICAN DEVELOPMENT FOUNDATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 5
+        }
+      ]
+    },
+    {
+      "agency_code": "HB",
+      "name": "CMTE FOR PURCH FRM PPLE BLIND OR SEV DIS",
+      "totals": {
+        "competitive": 0,
+        "excepted": 3,
+        "ses": 0,
+        "transfer": 2
+      },
+      "total": 5,
+      "subagencies": [
+        {
+          "subagency_code": "HB02",
+          "name": "OFFICE OF INSPECTOR GENERAL",
+          "totals": {
+            "competitive": 0,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 4
+        },
+        {
+          "subagency_code": "HB01",
+          "name": "OFFICE OF THE COMMITTEE FOR PURCHASE FROM PEOPLE WHO A RE BLIND OR SEVERELY DISABLED",
+          "totals": {
+            "competitive": 0,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "OS",
+      "name": "OCCUPATIONAL SAFETY & HEALTH REVIEW CMSN",
+      "totals": {
+        "competitive": 2,
+        "excepted": 2,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 4,
+      "subagencies": [
+        {
+          "subagency_code": "OS00",
+          "name": "OCCUPATIONAL SAFETY AND HEALTH REVIEW COMMISSION",
+          "totals": {
+            "competitive": 2,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4
+        }
+      ]
+    },
+    {
+      "agency_code": "ZP",
+      "name": "U.S. CMSN ON INTERNATL RELIGIOUS FREEDOM",
+      "totals": {
+        "competitive": 0,
+        "excepted": 4,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 4,
+      "subagencies": [
+        {
+          "subagency_code": "ZP00",
+          "name": "U.S. COMMISSION ON INTERNATIONAL RELIGIOUS FREEDOM",
+          "totals": {
+            "competitive": 0,
+            "excepted": 4,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 4
+        }
+      ]
+    },
+    {
+      "agency_code": "FI",
+      "name": "FEDERAL FINANCIAL INST. EXAM. COUNCIL",
+      "totals": {
+        "competitive": 1,
+        "excepted": 2,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 4,
+      "subagencies": [
+        {
+          "subagency_code": "FI00",
+          "name": "FEDERAL FINANCIAL INSTITUTIONS EXAMINATION COUNCIL",
+          "totals": {
+            "competitive": 1,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 4
+        }
+      ]
+    },
+    {
+      "agency_code": "DB",
+      "name": "PUBLIC INTEREST DECLASSIFICATION BOARD",
+      "totals": {
+        "competitive": 0,
+        "excepted": 3,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 3,
+      "subagencies": [
+        {
+          "subagency_code": "DB00",
+          "name": "PUBLIC INTEREST DECLASSIFICATION BOARD",
+          "totals": {
+            "competitive": 0,
+            "excepted": 3,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 3
+        }
+      ]
+    },
+    {
+      "agency_code": "AA",
+      "name": "ADMIN CONFERENCE OF THE UNITED STATES",
+      "totals": {
+        "competitive": 0,
+        "excepted": 2,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 3,
+      "subagencies": [
+        {
+          "subagency_code": "AA00",
+          "name": "ADMINISTRATIVE CONFERENCE OF THE UNITED STATES",
+          "totals": {
+            "competitive": 0,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 3
+        }
+      ]
+    },
+    {
+      "agency_code": "GY",
+      "name": "INTERNATIONAL JOINT CMSN: U.S. & CANADA",
+      "totals": {
+        "competitive": 2,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 3,
+      "subagencies": [
+        {
+          "subagency_code": "GY00",
+          "name": "INTERNATIONAL JOINT COMMISSION:  UNITED STATES AND CANADA",
+          "totals": {
+            "competitive": 2,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 3
+        }
+      ]
+    },
+    {
+      "agency_code": "HD",
+      "name": "U.S. HOLOCAUST MEMORIAL MUSEUM",
+      "totals": {
+        "competitive": 3,
+        "excepted": 0,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 3,
+      "subagencies": [
+        {
+          "subagency_code": "HD00",
+          "name": "U.S. HOLOCAUST MEMORIAL MUSEUM",
+          "totals": {
+            "competitive": 3,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 3
+        }
+      ]
+    },
+    {
+      "agency_code": "NK",
+      "name": "NATIONAL COUNCIL ON DISABILITY",
+      "totals": {
+        "competitive": 0,
+        "excepted": 2,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 2,
+      "subagencies": [
+        {
+          "subagency_code": "NK00",
+          "name": "NATIONAL COUNCIL ON DISABILITY",
+          "totals": {
+            "competitive": 0,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "DQ",
+      "name": "DENALI COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 2,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 2,
+      "subagencies": [
+        {
+          "subagency_code": "DQ00",
+          "name": "DENALI COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 2,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "UJ",
+      "name": "JAPAN-UNITED STATES FRIENDSHIP CMSN",
+      "totals": {
+        "competitive": 1,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 2,
+      "subagencies": [
+        {
+          "subagency_code": "UJ00",
+          "name": "JAPAN-UNITED STATES FRIENDSHIP COMMISSION",
+          "totals": {
+            "competitive": 1,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "CC",
+      "name": "COMMISSION ON CIVIL RIGHTS",
+      "totals": {
+        "competitive": 1,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 2,
+      "subagencies": [
+        {
+          "subagency_code": "CC00",
+          "name": "COMMISSION ON CIVIL RIGHTS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "IF",
+      "name": "INTER-AMERICAN FOUNDATION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 1
+      },
+      "total": 2,
+      "subagencies": [
+        {
+          "subagency_code": "IF00",
+          "name": "INTER-AMERICAN FOUNDATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 1
+          },
+          "total": 2
+        }
+      ]
+    },
+    {
+      "agency_code": "AP",
+      "name": "APPALACHIAN REGIONAL COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "AP00",
+          "name": "APPALACHIAN REGIONAL COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "WU",
+      "name": "SOUTHWEST BORDER REGIONAL COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "WU00",
+          "name": "SOUTHWEST BORDER REGIONAL COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "GE",
+      "name": "BARRY GOLDWATER SCHOL & EXCEL IN ED FOUN",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "GE00",
+          "name": "BARRY GOLDWATER SCHOLARSHIP AND EXCELLENCE IN EDUCATION FOUNDATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "CF",
+      "name": "COMMISSION OF FINE ARTS",
+      "totals": {
+        "competitive": 1,
+        "excepted": 0,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "CF00",
+          "name": "COMMISSION OF FINE ARTS",
+          "totals": {
+            "competitive": 1,
+            "excepted": 0,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "BK",
+      "name": "JAMES MADISON MEMORIAL FELLOWSHIP FOUND",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "BK00",
+          "name": "JAMES MADISON MEMORIAL FELLOWSHIP FOUNDATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "HT",
+      "name": "HARRY S. TRUMAN SCHOLARSHIP FOUNDATION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "HT00",
+          "name": "HARRY S. TRUMAN SCHOLARSHIP FOUNDATION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "HW",
+      "name": "U.S. INTERAGENCY COUNCIL ON HOMELESSNESS",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "HW00",
+          "name": "U.S. INTERAGENCY COUNCIL ON HOMELESSNESS",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "DA",
+      "name": "DELTA REGIONAL AUTHORITY",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "DA00",
+          "name": "DELTA REGIONAL AUTHORITY",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    },
+    {
+      "agency_code": "GU",
+      "name": "THE US SEMIQUINCENTENNIAL COMMISSION",
+      "totals": {
+        "competitive": 0,
+        "excepted": 1,
+        "ses": 0,
+        "transfer": 0
+      },
+      "total": 1,
+      "subagencies": [
+        {
+          "subagency_code": "GU00",
+          "name": "THE US SEMIQUINCENTENNIAL COMMISSION",
+          "totals": {
+            "competitive": 0,
+            "excepted": 1,
+            "ses": 0,
+            "transfer": 0
+          },
+          "total": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+/**
+ * Provenance System Styles
+ * Clean, unobtrusive design that doesn't interfere with charts
+ */
+
+/* Provenance Badge - Small, corner indicator */
+.provenance-badge {
+    background: rgba(34, 197, 94, 0.95); /* Green background to match verified status */
+    border: 2px solid #22c55e;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(34, 197, 94, 0.3);
+    transition: all 0.2s ease;
+    min-width: 40px;
+    text-align: center;
+}
+
+.provenance-badge:hover {
+    background: #22c55e;
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.5);
+    transform: translateY(-2px) scale(1.05);
+    border-color: #16a34a;
+}
+
+.provenance-badge-content {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Confidence Indicators */
+.confidence-indicator {
+    font-weight: bold;
+}
+
+.confidence-indicator.verified {
+    color: #22c55e;
+}
+
+.confidence-indicator.reliable {
+    color: #f59e0b;
+}
+
+.confidence-indicator.questionable {
+    color: #ef4444;
+}
+
+.confidence-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.confidence-dot.confidence-verified {
+    background-color: #22c55e;
+}
+
+.confidence-dot.confidence-reliable {
+    background-color: #f59e0b;
+}
+
+.confidence-dot.confidence-questionable {
+    background-color: #ef4444;
+}
+
+.source-count {
+    color: #666;
+    font-size: 11px;
+}
+
+/* Modal Overlay */
+.provenance-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 10000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.provenance-modal-content {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+.provenance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 16px;
+}
+
+.provenance-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.close-modal {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    line-height: 1;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-modal:hover {
+    color: #333;
+}
+
+/* Fact Claim */
+.fact-claim {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    font-style: italic;
+}
+
+/* Confidence Section */
+.confidence-section {
+    margin-bottom: 20px;
+}
+
+.confidence-level {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.confidence-level.verified {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.confidence-level.reliable {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.confidence-level.questionable {
+    background: #fecaca;
+    color: #991b1b;
+}
+
+/* Sources Section */
+.sources-section {
+    margin-bottom: 20px;
+}
+
+.sources-section h4 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.source-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.source-item {
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    background: #fafafa;
+}
+
+.source-item strong {
+    color: #1f2937;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.source-link {
+    color: #3b82f6;
+    text-decoration: none;
+    margin-left: 8px;
+}
+
+.source-link:hover {
+    color: #1d4ed8;
+}
+
+.source-meta {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 4px;
+    line-height: 1.4;
+}
+
+/* Derivation Section */
+.derivation-section {
+    margin-bottom: 20px;
+}
+
+.derivation-section h4 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.calculation {
+    background: #f1f5f9;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.derivation-chain ul {
+    list-style: none;
+    padding-left: 16px;
+    margin: 8px 0;
+}
+
+.derivation-chain li {
+    padding: 4px 0;
+    color: #4b5563;
+    position: relative;
+}
+
+.derivation-chain li::before {
+    content: '→';
+    position: absolute;
+    left: -16px;
+    color: #9ca3af;
+}
+
+/* References Section */
+.references-section {
+    background: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 24px 0;
+}
+
+.references-section h3 {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.references-list {
+    space-y: 12px;
+}
+
+.reference-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.reference-number {
+    font-weight: 600;
+    color: #3b82f6;
+    min-width: 24px;
+}
+
+.reference-content {
+    flex: 1;
+    color: #374151;
+}
+
+.reference-content a {
+    color: #3b82f6;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+.reference-content a:hover {
+    text-decoration: underline;
+}
+
+/* Narrative Style References */
+.references-section.narrative p {
+    margin: 12px 0;
+    line-height: 1.6;
+    color: #374151;
+}
+
+.references-section.narrative strong {
+    color: #1f2937;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .provenance-modal-content {
+        margin: 10px;
+        padding: 16px;
+        max-height: 90vh;
+    }
+
+    .provenance-badge {
+        padding: 3px 6px;
+        font-size: 11px;
+    }
+
+    .references-section {
+        padding: 16px;
+        margin: 16px 0;
+    }
+}
+
+/* Integration with existing chart containers */
+.chart-container {
+    position: relative; /* Ensure badges can be positioned */
+}
+
+/* Ensure badges don't interfere with chart interactions */
+.provenance-badge {
+    pointer-events: auto; /* Badge is clickable */
+}
+
+.provenance-badge + canvas {
+    pointer-events: auto; /* Chart remains interactive */
+}

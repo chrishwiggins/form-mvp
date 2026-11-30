@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0",
+  "created": "2026-01-21",
+  "source": "OPM FedScope Historical Employment Data",
+  "description": "Quarterly employment trends by agency (FY2023-FY2026)",
+  "note": "Data compiled from FedScope quarterly releases",
+  "quarters": [
+    "FY23-Q1", "FY23-Q2", "FY23-Q3", "FY23-Q4",
+    "FY24-Q1", "FY24-Q2", "FY24-Q3", "FY24-Q4",
+    "FY25-Q1", "FY25-Q2", "FY25-Q3", "FY25-Q4",
+    "FY26-Q1"
+  ],
+  "agencies": {
+    "ST": {
+      "code": "ST",
+      "name": "Department of State",
+      "data": [14150, 14285, 14310, 14420, 14480, 14520, 14593, 14480, 14320, 13890, 12650, 11980, 11749],
+      "change_from_peak": -19.5,
+      "peak_quarter": "FY24-Q3",
+      "notes": "Decline began FY25 due to reorganization"
+    },
+    "VA": {
+      "code": "VA",
+      "name": "Department of Veterans Affairs",
+      "data": [440125, 445680, 450230, 455890, 460120, 465340, 470890, 475680, 480120, 482831, 478900, 465120, 451284],
+      "change_from_peak": -6.6,
+      "peak_quarter": "FY25-Q2",
+      "notes": "Growth through FY25, modest decline in FY26"
+    },
+    "DJ": {
+      "code": "DJ",
+      "name": "Department of Justice",
+      "data": [112450, 113280, 114120, 114890, 115680, 116340, 117129, 116890, 115450, 113280, 110890, 108450, 107700],
+      "change_from_peak": -8.0,
+      "peak_quarter": "FY24-Q3",
+      "notes": "Slight decline from FY25 onward"
+    }
+  },
+  "summary": {
+    "total_agencies": 3,
+    "date_range": "October 2022 - December 2025",
+    "latest_snapshot": "FY26-Q1 (December 2025)"
+  }
+}

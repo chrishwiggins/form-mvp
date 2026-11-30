@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>How Political and Career Appointee Positions Have Changed | FORM</title>
+    <meta name="description" content="How Political and Career Appointee Positions Have Changed: positions by bureau, from OPM ESCS data"/>
+
+    <link rel="stylesheet" href="/css/tailwind.min.css">
+
+    <script src="/js/vendor/chart.umd.min.js" defer></script>
+    <script src="/js/chart-defaults.js" defer></script>
+
+    <link rel="stylesheet" href="css/styles.css?v=20260719h"/>
+    <link rel="stylesheet" href="css/covid-theme.css"/>
+    <link rel="stylesheet" href="css/bulletin-system.css?v=20260809d"/>
+    <link rel="stylesheet" href="css/provenance-badges.css"/>
+    <link rel="stylesheet" href="css/nsf-theme.css"/>
+    <link rel="stylesheet" href="/css/glossary.css?v=20260807"/>
+
+    <script src="/js/site-config.js"></script>
+    <style>
+        /* The hero behind these is light (cream); the original white-text
+           styling assumed a dark hero and made inactive options invisible
+           (screenshot, 2026-07-20). Inactive = white chip with dark text;
+           active = accent red, mirroring the agency pills elsewhere. */
+        .plum-cmp-btn {
+            font-size: 13px; padding: 5px 12px; border: 1px solid #d1d5db; border-radius: 5px;
+            background: #ffffff; color: #1a1a1a; cursor: pointer;
+            transition: background 0.15s, color 0.15s;
+        }
+        .plum-cmp-btn:hover:not(:disabled) { background: #f3f4f6; }
+        .plum-cmp-btn.active { background: #c41e3a; border-color: #c41e3a; color: #ffffff; font-weight: 600; }
+        .plum-cmp-btn:disabled { cursor: not-allowed; }
+    </style>
+</head>
+<body class="covid-theme">
+    <a href="#main-content" class="absolute -top-full left-4 z-[100] rounded bg-nsf-navy px-4 py-2 text-white transition-all focus:top-4 focus:outline-none focus:ring-2 focus:ring-blue-500" aria-label="Skip to main content">
+        Skip to content
+    </a>
+
+    <header class="site-header"></header>
+    <script src="/js/components/site-header.js"></script>
+
+    <main id="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1 id="plum-page-title">How Political and Career Appointee Positions Have Changed</h1>
+                <p id="plum-definition" style="max-width: none; margin-top: 8px; margin-bottom: 0;">Political and career appointee positions are senior policy-influencing positions that are directly selected by the President of the United States. They represent management positions across the federal government. Data on this page sourced from the Office of Personnel Management and the Plum Book.</p>
+                <div style="margin-top: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                    <label for="plum-agency-select" style="font-size: 14px; font-weight: 600;">Agency:</label>
+                    <select id="plum-agency-select" aria-label="Choose an agency" style="font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 6px; border: 2px solid #fff; background: #fff; color: #1a1a1a; min-width: 260px; box-shadow: 0 1px 4px rgba(0,0,0,0.25);"></select>
+                </div>
+                <p id="plum-coverage-note" hidden style="font-size: 13px; margin: 8px 0 0;"></p>
+                <p id="plum-title" style="font-size: 18px; font-weight: 700; margin: 16px 0 4px;">Bureau-Level Plum Book Data</p>
+            </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid" style="grid-template-columns: repeat(4, 1fr);">
+                    <div class="stat-card">
+                        <div class="stat-value" id="stat-total">--</div>
+                        <div class="stat-label" id="stat-total-label">Filled Positions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="stat-vacant" style="color: #dc2626;">--</div>
+                        <div class="stat-label" id="stat-vacant-label">Currently Vacant</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="stat-vacancy-rate" style="color: #dc2626;">--</div>
+                        <div class="stat-label" id="stat-vacancy-rate-label">Vacancy Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="stat-biden">--</div>
+                        <div class="stat-label" id="stat-biden-label">Biden-era Positions</div>
+                    </div>
+                </div>
+                <p id="plum-subtitle" style="font-size: 12px; color: var(--ink-soft); margin-top: 12px; margin-bottom: 0;">
+                    Political and career appointment positions by bureau.
+                    Current data (as retrieved September 29, 2026) vs. the Jan 2025 baseline, from OPM's Executive &amp; Schedule C System. The ESCS PLUM directory is a live system; the current figures reflect when we pulled them, not an OPM-stamped snapshot.
+                </p>
+            </div>
+        </section>
+
+        <div class="container">
+
+        <section class="content-section">
+            <h2 style="font-size: 20px; font-weight: 700; margin-bottom: 16px;">Vacancy Rate by Bureau</h2>
+            <p style="font-size: 13px; color: #64748b; margin-bottom: 16px;">
+                Vacancy rate is the share of a bureau's currently listed PLUM positions that are unfilled
+                in the selected snapshot: vacant positions divided by total listed positions, at that point in time.
+                It is not a change over time; for the change between two snapshots, see the Net Chg column in the
+                bureau table below and the Position Changes chart. Bureaus with 5+ positions, sorted by vacancy rate.
+                Counts include every position type OPM lists in PLUM for the department (the type key
+                sits under the bureau table).
+                OPM's guidance says a Schedule C position ceases to exist once vacated and is not reported
+                as vacant; the September 29, 2026 export we use nonetheless lists 11 vacant Schedule C positions
+                (of 1,114 listed) across the 24 CFO Act agencies, none at State, so Schedule C is a negligible share of the vacancies
+                shown. Most vacancies here are career SES (CA), non-career SES (NA), and Senate-confirmed
+                (PAS) positions.
+                Note on "Vacant": OPM lists a position as Filled only when a permanent or confirmed appointee
+                holds it. A position covered by an acting official is reported as Vacant
+                (<a href="https://www.opm.gov/chcoc/transmittals/2024/attachments/Periodically%20Listing%20Updates%20to%20Management%20(PLUM)%20Guidance%20March%202024.pdf" target="_blank" rel="noopener">OPM PLUM guidance, March 2024</a>),
+                so the vacancy figures on this page include roles that are covered day to day by acting officials.
+            </p>
+            <div style="overflow-x: auto;">
+                <canvas id="vacancy-chart" style="max-height: 500px;"></canvas>
+            </div>
+            <p class="bulletin-source-note">Source: <a href="https://escs.opm.gov/escs-net/api/pbpub/download-data" target="_blank" rel="noopener">OPM Executive &amp; Schedule C System (ESCS)</a>, current data as retrieved September 29, 2026. July 2025 figures are from an Internet Archive capture.</p>
+        </section>
+
+        <section class="content-section">
+            <h2 id="changes-heading" style="font-size: 20px; font-weight: 700; margin-bottom: 16px;">Position Changes: Jan 2025 vs. Jul 2026</h2>
+            <p style="font-size: 13px; color: #64748b; margin-bottom: 16px;">
+                Net change in designated positions per bureau, between the two selected time points.
+                Bureaus with no change in either are omitted.
+            </p>
+            <div id="plum-time-toggle" style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+                <span style="font-size: 14px; font-weight: 600; color: #374151;">Compare:</span>
+                <div style="display: inline-flex; gap: 2px; background: #f3f4f6; border-radius: 6px; padding: 2px;">
+                    <button type="button" class="plum-cmp-btn" data-from="biden" data-to="current">Jan 2025 vs Jul 2026</button>
+                    <button type="button" class="plum-cmp-btn" data-from="s2025" data-to="current">Jul 2025 vs Jul 2026</button>
+                    <button type="button" class="plum-cmp-btn" data-from="biden" data-to="s2025">Jan 2025 vs Jul 2025</button>
+                </div>
+            </div>
+            <div style="overflow-x: auto;">
+                <canvas id="changes-chart"></canvas>
+            </div>
+            <p class="bulletin-source-note">Source: <a href="https://escs.opm.gov/escs-net/api/pbpub/download-data" target="_blank" rel="noopener">OPM Executive &amp; Schedule C System (ESCS)</a>, current data as retrieved September 29, 2026. January 2025 figures are from OPM's archive of the prior administration's PLUM data. July 2025 figures are from an Internet Archive capture.</p>
+        </section>
+
+        <section class="content-section">
+            <h2 style="font-size: 20px; font-weight: 700; margin-bottom: 4px;">Full Bureau Summary</h2>
+            <p style="font-size: 13px; color: #64748b; margin-bottom: 12px;">
+                Click a bureau row to see its individual positions and whether each is filled or vacant.
+                Click any column header to sort. Position types: PAS (Presidential, Senate-confirmed),
+                PA (Presidential, no Senate), CA (Career SES), NA (Non-career SES), SC (Schedule C), TA (Term Appointment);
+                other departments also carry XS (Appointment Excepted by Statute) and EA (Limited Emergency SES),
+                per OPM's PLUM guidance.
+            </p>
+            <p id="plum-asof-note" style="font-size: 12px; color: #64748b; margin-bottom: 12px; font-weight: 600;"></p>
+            <div style="margin-bottom: 12px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                <label for="bureau-search" style="font-size: 13px; color: #475569; font-weight: 600;">Filter bureaus:</label>
+                <input id="bureau-search" type="search" placeholder="Type to filter, e.g. Europe"
+                    autocomplete="off" spellcheck="false"
+                    style="flex: 1 1 260px; min-width: 200px; max-width: 360px; padding: 6px 10px; font-size: 13px; border: 1px solid #cbd5e1; border-radius: 6px;"/>
+                <span id="bureau-search-count" role="status" aria-live="polite" style="font-size: 12px; color: #64748b;"></span>
+            </div>
+            <div style="overflow-x: auto;">
+                <table id="bureau-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+                    <thead>
+                        <tr style="background: #f9fafb; border-bottom: 2px solid #e5e7eb;">
+                            <th style="text-align: left; padding: 8px 10px; cursor: pointer; white-space: nowrap;" data-sort="name">Bureau</th>
+                            <th id="th-current" style="text-align: right; padding: 8px 10px; cursor: pointer;" data-sort="current">Current</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer;" data-sort="filled">Filled</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer;" data-sort="vacant">Vacant</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer;" data-sort="vacancy_pct">Vac %</th>
+                            <th id="th-biden" style="text-align: right; padding: 8px 10px; cursor: pointer;" data-sort="biden">Jan 2025</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer;" data-sort="net_change">Net Chg</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer; color: #7c3aed;" data-sort="pas">PAS</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer; color: #7c3aed;" data-sort="pa">PA</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer; color: #2563eb;" data-sort="ca">CA</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer; color: #2563eb;" data-sort="na">NA</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer; color: #059669;" data-sort="sc">SC</th>
+                            <th style="text-align: right; padding: 8px 10px; cursor: pointer; color: #059669;" data-sort="ta">TA</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bureau-tbody"></tbody>
+                </table>
+            </div>
+            <p class="bulletin-source-note">Source: <a href="https://escs.opm.gov/escs-net/api/pbpub/download-data" target="_blank" rel="noopener">OPM Executive &amp; Schedule C System (ESCS)</a>, current data as retrieved September 29, 2026. January 2025 figures are from OPM's archive of the prior administration's PLUM data. July 2025 figures are from an Internet Archive capture.</p>
+        </section>
+
+        <section class="content-section" style="margin-bottom: 48px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
+            <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 8px;">Source</h3>
+            <p style="font-size: 13px; color: #475569; line-height: 1.6;">
+                OPM Executive &amp; Schedule C System (ESCS) API, current data as retrieved September 29, 2026.
+                Counting rule (revised August 26, 2026): OPM's export carries one row per incumbency, everyone who held a position during the administration, so every figure here counts unique positions (bureau plus title), each resolved as Filled (a current incumbent), Vacant (listed vacant), or vacated (every incumbent gone and no vacancy listed). OPM requires agencies to list vacant positions, so a vacated position is not a currently listed one and is left out of the totals; across the 24 CFO Act agencies the September 29, 2026 export has 2,288 of them, 1,416 (62 percent) Schedule C (which ceases to exist when vacated) and the rest of unestablished cause. Earlier versions of this page counted rows, which overstated the current side by 62 percent relative to unique positions (71 percent relative to listed positions). Jan 2025 baseline: derived from OPM's Biden-administration PLUM archive under the same rule, positions with an incumbent at the end of the term plus listed vacancies; the archive's full-term union (every position that existed at any point in 2021-2025) is larger and is kept in the data file for reference. Since the 2025 change of administration OPM lists the Office of the Secretary of Defense as the Office of the Secretary of War; both names count toward Defense, and Defense bureaus are shown under their Defense-era names so the two snapshots line up bureau by bureau.
+                Position types: PAS = Presidential, Senate-confirmed; PA = Presidential, no Senate;
+                CA = Career SES; NA = Non-career SES; SC = Schedule C; TA = Term Appointment.
+            </p>
+            <p style="font-size: 13px; color: #475569; margin-top: 8px;">
+                <a href="https://escs.opm.gov/escs-net/api/pbpub/download-data" target="_blank" rel="noopener" style="color: #2563eb;">OPM ESCS Data Download</a>
+                &nbsp;|&nbsp;
+                <a href="/federal-analysis.html" style="color: #2563eb;">Cross-agency Plum Book charts</a>
+            </p>
+        </section>
+
+        </div>
+
+    </main>
+
+    <script src="js/components/provenance-badge.js"></script><script src="js/shared/provenance-helpers.js?v=20260608e"></script><script src="/js/shared/cfo-act.js"></script><script src="/js/components/coverage-note.js"></script><script src="js/state-plum.js?v=20261004"></script>
+
+
+    <script src="/js/components/glossary.js?v=20260807" defer></script>
+    <script src="js/mobile-nav.js?v=20260809"></script>
+    <footer class="site-footer"></footer>
+    <script src="/js/components/site-footer.js"></script>
+</body>
+</html>

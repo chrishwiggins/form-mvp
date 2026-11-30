@@ -1,0 +1,581 @@
+{
+  "agencies": [
+    {
+      "id": "us-agency-for-international-development",
+      "department": "U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT",
+      "jan_2025": 4969,
+      "current": 229,
+      "change": -4740,
+      "percent_change": -95.39,
+      "category": "Foreign Policy & Development",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "usaid"
+    },
+    {
+      "id": "department-of-education",
+      "department": "DEPARTMENT OF EDUCATION",
+      "jan_2025": 4111,
+      "current": 2294,
+      "change": -1817,
+      "percent_change": -44.2,
+      "category": "Domestic Social Services",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "education"
+    },
+    {
+      "id": "small-business-administration",
+      "department": "SMALL BUSINESS ADMINISTRATION",
+      "jan_2025": 8562,
+      "current": 5032,
+      "change": -3530,
+      "percent_change": -41.23,
+      "category": "Economic & Financial Regulation",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "sba"
+    },
+    {
+      "id": "general-services-administration",
+      "department": "GENERAL SERVICES ADMINISTRATION",
+      "jan_2025": 13367,
+      "current": 8236,
+      "change": -5131,
+      "percent_change": -38.39,
+      "category": "Government Operations",
+      "severity": ">30% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "gsa"
+    },
+    {
+      "id": "national-science-foundation",
+      "department": "NATIONAL SCIENCE FOUNDATION",
+      "jan_2025": 1699,
+      "current": 1119,
+      "change": -580,
+      "percent_change": -34.14,
+      "category": "Environment & Natural Resources",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "nsf"
+    },
+    {
+      "id": "office-of-personnel-management",
+      "department": "OFFICE OF PERSONNEL MANAGEMENT",
+      "jan_2025": 3055,
+      "current": 2017,
+      "change": -1038,
+      "percent_change": -33.98,
+      "category": "Government Operations",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "opm"
+    },
+    {
+      "id": "department-of-housing-and-urban-development",
+      "department": "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT",
+      "jan_2025": 8791,
+      "current": 5841,
+      "change": -2950,
+      "percent_change": -33.56,
+      "category": "Domestic Social Services",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "hud"
+    },
+    {
+      "id": "us-agency-for-global-media",
+      "department": "U.S. AGENCY FOR GLOBAL MEDIA",
+      "jan_2025": 1186,
+      "current": 797,
+      "change": -389,
+      "percent_change": -32.8,
+      "category": "Foreign Policy & Development",
+      "severity": ">30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": null
+    },
+    {
+      "id": "department-of-treasury",
+      "department": "DEPARTMENT OF TREASURY",
+      "jan_2025": 116709,
+      "current": 83321,
+      "change": -33388,
+      "percent_change": -28.61,
+      "category": "Economic & Financial Regulation",
+      "severity": "20-30% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "treasury"
+    },
+    {
+      "id": "environmental-protection-agency",
+      "department": "ENVIRONMENTAL PROTECTION AGENCY",
+      "jan_2025": 16931,
+      "current": 12397,
+      "change": -4534,
+      "percent_change": -26.78,
+      "category": "Environment & Natural Resources",
+      "severity": "20-30% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "epa"
+    },
+    {
+      "id": "federal-deposit-insurance-corporation",
+      "department": "FEDERAL DEPOSIT INSURANCE CORPORATION",
+      "jan_2025": 6548,
+      "current": 4959,
+      "change": -1589,
+      "percent_change": -24.27,
+      "category": "Economic & Financial Regulation",
+      "severity": "20-30% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": null
+    },
+    {
+      "id": "department-of-energy",
+      "department": "DEPARTMENT OF ENERGY",
+      "jan_2025": 17592,
+      "current": 13413,
+      "change": -4179,
+      "percent_change": -23.76,
+      "category": "Environment & Natural Resources",
+      "severity": "20-30% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "energy"
+    },
+    {
+      "id": "department-of-state",
+      "department": "DEPARTMENT OF STATE",
+      "jan_2025": 14478,
+      "current": 11252,
+      "change": -3226,
+      "percent_change": -22.28,
+      "category": "Foreign Policy & Development",
+      "severity": "20-30% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "state"
+    },
+    {
+      "id": "department-of-health-and-human-services",
+      "department": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+      "jan_2025": 93397,
+      "current": 72783,
+      "change": -20614,
+      "percent_change": -22.07,
+      "category": "Domestic Social Services",
+      "severity": "20-30% Decrease",
+      "size": "Very Large (50-100k)",
+      "cfo_act_key": "hhs"
+    },
+    {
+      "id": "department-of-labor",
+      "department": "DEPARTMENT OF LABOR",
+      "jan_2025": 14237,
+      "current": 11112,
+      "change": -3125,
+      "percent_change": -21.95,
+      "category": "Labor & Workforce",
+      "severity": "20-30% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "labor"
+    },
+    {
+      "id": "national-archives-and-records-administration",
+      "department": "NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
+      "jan_2025": 2888,
+      "current": 2339,
+      "change": -549,
+      "percent_change": -19.01,
+      "category": "Government Operations",
+      "severity": "10-20% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": null
+    },
+    {
+      "id": "securities-and-exchange-commission",
+      "department": "SECURITIES AND EXCHANGE COMMISSION",
+      "jan_2025": 4812,
+      "current": 3909,
+      "change": -903,
+      "percent_change": -18.77,
+      "category": "Economic & Financial Regulation",
+      "severity": "10-20% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": null
+    },
+    {
+      "id": "department-of-the-army",
+      "department": "DEPARTMENT OF THE ARMY",
+      "jan_2025": 221195,
+      "current": 184828,
+      "change": -36367,
+      "percent_change": -16.44,
+      "category": "National Security & Defense",
+      "severity": "10-20% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "defense"
+    },
+    {
+      "id": "nuclear-regulatory-commission",
+      "department": "NUCLEAR REGULATORY COMMISSION",
+      "jan_2025": 2926,
+      "current": 2451,
+      "change": -475,
+      "percent_change": -16.23,
+      "category": "Environment & Natural Resources",
+      "severity": "10-20% Decrease",
+      "size": "Medium (1-10k)",
+      "cfo_act_key": "nrc"
+    },
+    {
+      "id": "department-of-commerce",
+      "department": "DEPARTMENT OF COMMERCE",
+      "jan_2025": 48803,
+      "current": 41256,
+      "change": -7547,
+      "percent_change": -15.46,
+      "category": "Commerce & Trade",
+      "severity": "10-20% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "commerce"
+    },
+    {
+      "id": "national-aeronautics-and-space-administration",
+      "department": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+      "jan_2025": 18078,
+      "current": 15387,
+      "change": -2691,
+      "percent_change": -14.89,
+      "category": "Environment & Natural Resources",
+      "severity": "10-20% Decrease",
+      "size": "Large (10-50k)",
+      "cfo_act_key": "nasa"
+    },
+    {
+      "id": "department-of-agriculture",
+      "department": "DEPARTMENT OF AGRICULTURE",
+      "jan_2025": 90314,
+      "current": 77496,
+      "change": -12818,
+      "percent_change": -14.19,
+      "category": "Agriculture & Rural Development",
+      "severity": "10-20% Decrease",
+      "size": "Very Large (50-100k)",
+      "cfo_act_key": "ag"
+    },
+    {
+      "id": "social-security-administration",
+      "department": "SOCIAL SECURITY ADMINISTRATION",
+      "jan_2025": 57384,
+      "current": 49457,
+      "change": -7927,
+      "percent_change": -13.81,
+      "category": "Domestic Social Services",
+      "severity": "10-20% Decrease",
+      "size": "Very Large (50-100k)",
+      "cfo_act_key": "ssa"
+    },
+    {
+      "id": "department-of-the-air-force",
+      "department": "DEPARTMENT OF THE AIR FORCE",
+      "jan_2025": 173193,
+      "current": 151547,
+      "change": -21646,
+      "percent_change": -12.5,
+      "category": "National Security & Defense",
+      "severity": "10-20% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "defense"
+    },
+    {
+      "id": "railroad-retirement-board",
+      "department": "RAILROAD RETIREMENT BOARD",
+      "jan_2025": 781,
+      "current": 686,
+      "change": -95,
+      "percent_change": -12.16,
+      "category": "Labor & Workforce",
+      "severity": "10-20% Decrease",
+      "size": "Small (100-1k)",
+      "cfo_act_key": null
+    },
+    {
+      "id": "department-of-defense",
+      "department": "DEPARTMENT OF DEFENSE",
+      "jan_2025": 158892,
+      "current": 142609,
+      "change": -16283,
+      "percent_change": -10.25,
+      "category": "National Security & Defense",
+      "severity": "10-20% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "defense"
+    },
+    {
+      "id": "department-of-the-navy",
+      "department": "DEPARTMENT OF THE NAVY",
+      "jan_2025": 221292,
+      "current": 201088,
+      "change": -20204,
+      "percent_change": -9.13,
+      "category": "National Security & Defense",
+      "severity": "5-10% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "defense"
+    },
+    {
+      "id": "admin-conference-of-the-united-states",
+      "department": "ADMIN CONFERENCE OF THE UNITED STATES",
+      "jan_2025": 11,
+      "current": 10,
+      "change": -1,
+      "percent_change": -9.09,
+      "category": "Independent Agencies & Commissions",
+      "severity": "5-10% Decrease",
+      "size": "Tiny (<100)",
+      "cfo_act_key": null
+    },
+    {
+      "id": "department-of-transportation",
+      "department": "DEPARTMENT OF TRANSPORTATION",
+      "jan_2025": 57423,
+      "current": 52791,
+      "change": -4632,
+      "percent_change": -8.07,
+      "category": "Transportation & Infrastructure",
+      "severity": "5-10% Decrease",
+      "size": "Very Large (50-100k)",
+      "cfo_act_key": "transportation"
+    },
+    {
+      "id": "department-of-justice",
+      "department": "DEPARTMENT OF JUSTICE",
+      "jan_2025": 116718,
+      "current": 107516,
+      "change": -9202,
+      "percent_change": -7.88,
+      "category": "Justice & Law Enforcement",
+      "severity": "5-10% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "doj"
+    },
+    {
+      "id": "department-of-veterans-affairs",
+      "department": "DEPARTMENT OF VETERANS AFFAIRS",
+      "jan_2025": 479003,
+      "current": 447225,
+      "change": -31778,
+      "percent_change": -6.63,
+      "category": "Veterans & Military Benefits",
+      "severity": "5-10% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "va"
+    },
+    {
+      "id": "department-of-the-interior",
+      "department": "DEPARTMENT OF THE INTERIOR",
+      "jan_2025": 63774,
+      "current": 59776,
+      "change": -3998,
+      "percent_change": -6.27,
+      "category": "Environment & Natural Resources",
+      "severity": "5-10% Decrease",
+      "size": "Very Large (50-100k)",
+      "cfo_act_key": "interior"
+    },
+    {
+      "id": "department-of-homeland-security",
+      "department": "DEPARTMENT OF HOMELAND SECURITY",
+      "jan_2025": 231795,
+      "current": 225574,
+      "change": -6221,
+      "percent_change": -2.68,
+      "category": "National Security & Defense",
+      "severity": "<5% Decrease",
+      "size": "Massive (100k+)",
+      "cfo_act_key": "dhs"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Foreign Policy & Development",
+      "agencies": 3,
+      "total_jan_2025": 20633,
+      "total_current": 12278,
+      "total_change": -8355,
+      "percent_change": -40.49
+    },
+    {
+      "name": "Government Operations",
+      "agencies": 3,
+      "total_jan_2025": 19310,
+      "total_current": 12592,
+      "total_change": -6718,
+      "percent_change": -34.79
+    },
+    {
+      "name": "Economic & Financial Regulation",
+      "agencies": 4,
+      "total_jan_2025": 136631,
+      "total_current": 97221,
+      "total_change": -39410,
+      "percent_change": -28.84
+    },
+    {
+      "name": "Labor & Workforce",
+      "agencies": 2,
+      "total_jan_2025": 15018,
+      "total_current": 11798,
+      "total_change": -3220,
+      "percent_change": -21.44
+    },
+    {
+      "name": "Domestic Social Services",
+      "agencies": 4,
+      "total_jan_2025": 163683,
+      "total_current": 130375,
+      "total_change": -33308,
+      "percent_change": -20.35
+    },
+    {
+      "name": "Commerce & Trade",
+      "agencies": 1,
+      "total_jan_2025": 48803,
+      "total_current": 41256,
+      "total_change": -7547,
+      "percent_change": -15.46
+    },
+    {
+      "name": "Agriculture & Rural Development",
+      "agencies": 1,
+      "total_jan_2025": 90314,
+      "total_current": 77496,
+      "total_change": -12818,
+      "percent_change": -14.19
+    },
+    {
+      "name": "Environment & Natural Resources",
+      "agencies": 6,
+      "total_jan_2025": 121000,
+      "total_current": 104543,
+      "total_change": -16457,
+      "percent_change": -13.6
+    },
+    {
+      "name": "National Security & Defense",
+      "agencies": 5,
+      "total_jan_2025": 1006367,
+      "total_current": 905646,
+      "total_change": -100721,
+      "percent_change": -10.01
+    },
+    {
+      "name": "Independent Agencies & Commissions",
+      "agencies": 1,
+      "total_jan_2025": 11,
+      "total_current": 10,
+      "total_change": -1,
+      "percent_change": -9.09
+    },
+    {
+      "name": "Transportation & Infrastructure",
+      "agencies": 1,
+      "total_jan_2025": 57423,
+      "total_current": 52791,
+      "total_change": -4632,
+      "percent_change": -8.07
+    },
+    {
+      "name": "Justice & Law Enforcement",
+      "agencies": 1,
+      "total_jan_2025": 116718,
+      "total_current": 107516,
+      "total_change": -9202,
+      "percent_change": -7.88
+    },
+    {
+      "name": "Veterans & Military Benefits",
+      "agencies": 1,
+      "total_jan_2025": 479003,
+      "total_current": 447225,
+      "total_change": -31778,
+      "percent_change": -6.63
+    }
+  ],
+  "severity_levels": [
+    {
+      "level": ">30% Decrease",
+      "count": 8,
+      "agencies": [
+        "U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT",
+        "DEPARTMENT OF EDUCATION",
+        "SMALL BUSINESS ADMINISTRATION",
+        "GENERAL SERVICES ADMINISTRATION",
+        "NATIONAL SCIENCE FOUNDATION",
+        "OFFICE OF PERSONNEL MANAGEMENT",
+        "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT",
+        "U.S. AGENCY FOR GLOBAL MEDIA"
+      ]
+    },
+    {
+      "level": "20-30% Decrease",
+      "count": 7,
+      "agencies": [
+        "DEPARTMENT OF TREASURY",
+        "ENVIRONMENTAL PROTECTION AGENCY",
+        "FEDERAL DEPOSIT INSURANCE CORPORATION",
+        "DEPARTMENT OF ENERGY",
+        "DEPARTMENT OF STATE",
+        "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+        "DEPARTMENT OF LABOR"
+      ]
+    },
+    {
+      "level": "10-20% Decrease",
+      "count": 11,
+      "agencies": [
+        "NATIONAL ARCHIVES AND RECORDS ADMINISTRATION",
+        "SECURITIES AND EXCHANGE COMMISSION",
+        "DEPARTMENT OF THE ARMY",
+        "NUCLEAR REGULATORY COMMISSION",
+        "DEPARTMENT OF COMMERCE",
+        "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+        "DEPARTMENT OF AGRICULTURE",
+        "SOCIAL SECURITY ADMINISTRATION",
+        "DEPARTMENT OF THE AIR FORCE",
+        "RAILROAD RETIREMENT BOARD",
+        "DEPARTMENT OF DEFENSE"
+      ]
+    },
+    {
+      "level": "5-10% Decrease",
+      "count": 6,
+      "agencies": [
+        "DEPARTMENT OF THE NAVY",
+        "ADMIN CONFERENCE OF THE UNITED STATES",
+        "DEPARTMENT OF TRANSPORTATION",
+        "DEPARTMENT OF JUSTICE",
+        "DEPARTMENT OF VETERANS AFFAIRS",
+        "DEPARTMENT OF THE INTERIOR"
+      ]
+    },
+    {
+      "level": "<5% Decrease",
+      "count": 1,
+      "agencies": [
+        "DEPARTMENT OF HOMELAND SECURITY"
+      ]
+    }
+  ],
+  "stats": {
+    "total_agencies": 30,
+    "cfo_act_agencies": 24,
+    "other_agencies": 6,
+    "total_workforce_jan_2025": 2274914,
+    "total_workforce_current": 2000747,
+    "total_change": -274167,
+    "percent_change": -12.05,
+    "current_month": "August 2026"
+  }
+}

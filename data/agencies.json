@@ -1,0 +1,548 @@
+{
+  "version": "2.0.0",
+  "updated": "2026-02-12",
+  "description": "Multi-agency configuration for FORM hierarchy viewer (15 agencies)",
+  "agencies": {
+    "state": {
+      "id": "state",
+      "name": "Department of State",
+      "short_name": "State",
+      "fedscope_code": "ST",
+      "data_file": "state_dept_hierarchy_v6.json",
+      "stats_file": "state_dept_stats_v5.json",
+      "version": "v6",
+      "org_count": 991,
+      "max_depth": 6,
+      "fedscope_level": "agency_only",
+      "total_employees": 11252,
+      "status": "production",
+      "notes": "v6: Added 10 FAM-sourced offices + CDP bureau (11 new nodes). Source: state_phase2_fam_review_fay_2026-02-20.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - State Department hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high",
+          "notes": "Full organizational tree with unique org IDs"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Agency-level employment totals (11,749 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of State",
+          "url": "https://www.usaspending.gov/agency/department-of-state",
+          "date": "2025-12-01",
+          "confidence": "high",
+          "notes": "FY2025 enacted budget and historical spending data"
+        },
+        {
+          "title": "Domain expert bureau-level review (State Department)",
+          "type": "official_document",
+          "confidence": "high",
+          "date": "2026-03",
+          "notes": "52 bureaus assessed: RIF counts, eliminated offices, restructuring status, DP funding changes"
+        },
+        {
+          "title": "OPM Plum Book - United States Government Policy and Supporting Positions",
+          "type": "official_document",
+          "confidence": "high",
+          "date": "2025-06",
+          "url": "/state-plum.html",
+          "notes": "Political and career appointment positions; current snapshot (June 30, 2025) vs. Biden-era baseline"
+        }
+      ]
+    },
+    "va": {
+      "id": "va",
+      "name": "Department of Veterans Affairs",
+      "short_name": "VA",
+      "fedscope_code": "VA",
+      "data_file": "va_hierarchy_v5.json",
+      "stats_file": "va_stats_v4.json",
+      "version": "v5",
+      "org_count": 797,
+      "max_depth": 6,
+      "fedscope_level": "agysub",
+      "total_employees": 447225,
+      "status": "production",
+      "notes": "v5 (2026-10-04): same source rows as v4, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; restores 116 rows and moves 25 to their source parents ([internal note, not in this copy]). Source: dva_doge_ids_FC_v4.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - Veterans Affairs hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high",
+          "notes": "Full organizational tree with unique org IDs"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (451,284 employees across VBA, VHA, NCA, BVA)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Veterans Affairs",
+          "url": "https://www.usaspending.gov/agency/department-of-veterans-affairs",
+          "date": "2025-12-01",
+          "confidence": "high",
+          "notes": "FY2025 enacted budget ($458B) and historical spending data"
+        },
+        {
+          "type": "official_document",
+          "title": "Revelio Labs - VA Job Composition",
+          "url": "https://www.reveliolabs.com/",
+          "date": "2025-11-01",
+          "confidence": "high",
+          "notes": "Occupational breakdown by job category for VA workforce"
+        }
+      ]
+    },
+    "doj": {
+      "id": "doj",
+      "name": "Department of Justice",
+      "short_name": "DOJ",
+      "fedscope_code": "DJ",
+      "data_file": "doj_hierarchy_v3.json",
+      "stats_file": "doj_stats_v2.json",
+      "version": "v3",
+      "org_count": 319,
+      "max_depth": 6,
+      "fedscope_level": "agysub",
+      "total_employees": 107516,
+      "status": "production",
+      "notes": "v3: Added AGYSUB and USASpending codes. Source: doj_doge_ids_FC_v3.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - Department of Justice hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (107,700 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Justice",
+          "url": "https://www.usaspending.gov/agency/department-of-justice",
+          "date": "2025-12-01",
+          "confidence": "high"
+        }
+      ]
+    },
+    "ag": {
+      "id": "ag",
+      "name": "Department of Agriculture",
+      "short_name": "USDA",
+      "fedscope_code": "AG",
+      "data_file": "ag_hierarchy_v2.json",
+      "stats_file": "ag_stats_v1.json",
+      "version": "v2",
+      "org_count": 761,
+      "max_depth": 6,
+      "fedscope_level": "agysub",
+      "total_employees": 77496,
+      "status": "production",
+      "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 39 offices to their source parents and restores 2 rows ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: dept_ag_doge_ids_FC_v1.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - USDA hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (73,799 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Agriculture",
+          "url": "https://www.usaspending.gov/agency/department-of-agriculture",
+          "date": "2025-12-01",
+          "confidence": "high"
+        }
+      ]
+    },
+    "commerce": {
+      "id": "commerce",
+      "name": "Department of Commerce",
+      "short_name": "Commerce",
+      "fedscope_code": "CM",
+      "data_file": "commerce_hierarchy_v2.json",
+      "stats_file": "commerce_stats_v1.json",
+      "version": "v2",
+      "org_count": 269,
+      "max_depth": 5,
+      "fedscope_level": "agysub",
+      "total_employees": 41256,
+      "status": "production",
+      "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 16 offices to their source parents and restores 3 rows ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: dept_commerce_doge_ids_FC_v1.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - Commerce Department hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (41,964 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Commerce",
+          "url": "https://www.usaspending.gov/agency/department-of-commerce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        }
+      ]
+    },
+    "hhs": {
+      "id": "hhs",
+      "name": "Department of Health and Human Services",
+      "short_name": "HHS",
+      "fedscope_code": "HE",
+      "data_file": "hhs_hierarchy_v14.json",
+      "stats_file": "hhs_stats_v1.json",
+      "version": "v14",
+      "org_count": 924,
+      "max_depth": 6,
+      "fedscope_level": "agysub",
+      "total_employees": 72783,
+      "status": "production",
+      "notes": "v14 (2026-10-06): same source rows as v13, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 31 offices to their source parents (9 FDA Office of Operations offices had hung under the HHS CIO's Office of Operations); sheet row 926 repeats row 925 (Program Support Center) and is recorded on that node ([internal note, not in this copy]). v13: rebuilt 2026-09-27 from dept_hhs_doge_ids_FC_v13.xlsx (project's private data repository, committed 2026-05-09), replacing v1, whose source had no row for NIH so NIH and 42 offices under it (plus 17 others) were silently dropped. One source typo corrected in the converter (NIDILRR, row 240). Regenerate: uv run python3 [internal script, not in this copy] hhs [private data repo]/dept_hhs_doge_ids_FC_v13.xlsx [internal data file, not in this copy] --as-of-date 2026-05-09 --supersedes hhs_hierarchy_v1.json",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - HHS hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (76,287 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Health and Human Services",
+          "url": "https://www.usaspending.gov/agency/department-of-health-and-human-services",
+          "date": "2025-12-01",
+          "confidence": "high"
+        }
+      ]
+    },
+    "education": {
+      "id": "education",
+      "name": "Department of Education",
+      "short_name": "Education",
+      "fedscope_code": "ED",
+      "data_file": "education_hierarchy_v2.json",
+      "stats_file": "education_stats_v1.json",
+      "version": "v2",
+      "org_count": 343,
+      "max_depth": 7,
+      "fedscope_level": "agysub",
+      "total_employees": 2294,
+      "status": "production",
+      "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path; restores 3 rows the old rule overwrote (the first of two Institute of Education Sciences rows and two of three White House Initiative rows) and moves none; sheet rows 6 and 7 name a parent no row has and stay out ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: education_doge_ids_FC_v1.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - Education Department hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (2,496 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Education",
+          "url": "https://www.usaspending.gov/agency/department-of-education",
+          "date": "2025-12-01",
+          "confidence": "high"
+        }
+      ]
+    },
+    "dhs": {
+      "id": "dhs",
+      "name": "Department of Homeland Security",
+      "short_name": "DHS",
+      "fedscope_code": "HS",
+      "data_file": "dhs_hierarchy_v2.json",
+      "stats_file": "dhs_stats_v1.json",
+      "version": "v2",
+      "org_count": 1206,
+      "max_depth": 10,
+      "fedscope_level": "agysub",
+      "total_employees": 225574,
+      "status": "production",
+      "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 92 offices to their source parents and restores 1 row ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: dhs_doge_ids_FC_v1.xlsx",
+      "sources": [
+        {
+          "type": "organizational_chart",
+          "title": "DOGE Org Database - DHS hierarchy",
+          "url": "https://doge.gov/workforce",
+          "date": "2025-12-01",
+          "confidence": "high"
+        },
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (227,374 employees)"
+        },
+        {
+          "type": "budget_document",
+          "title": "USAspending.gov - Department of Homeland Security",
+          "url": "https://www.usaspending.gov/agency/department-of-homeland-security",
+          "date": "2025-12-01",
+          "confidence": "high"
+        }
+      ]
+    },
+    "defense": {
+      "id": "defense",
+      "name": "Department of Defense",
+      "short_name": "Defense",
+      "fedscope_code": "DD",
+      "data_file": "defense_hierarchy_v1.json",
+      "stats_file": "defense_stats_v1.json",
+      "version": "v1",
+      "org_count": 2079,
+      "max_depth": 8,
+      "fedscope_level": "agysub",
+      "total_employees": 680072,
+      "status": "staging",
+      "notes": "v1: Full DOGE hierarchy with Army/Navy/Air Force under Secretary of Defense. Converted from RA xlsx delivery (2026-03-07). Supersedes v0 stub.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (158,898 employees across 33 sub-agencies)"
+        },
+        {
+          "type": "doge_hierarchy",
+          "title": "DOGE org chart - Defense (combined Army/Navy/Air Force)",
+          "date": "2026-03-07",
+          "confidence": "high",
+          "notes": "2,079 nodes from RA xlsx delivery. Army (500), Navy (1,236), Air Force (109), OSD (194), Joint Chiefs (8), COCOM (30), OIG (1)."
+        }
+      ]
+    },
+    "treasury": {
+      "id": "treasury",
+      "name": "Department of the Treasury",
+      "short_name": "Treasury",
+      "fedscope_code": "TR",
+      "data_file": "treasury_hierarchy_v0.json",
+      "stats_file": "treasury_stats_v0.json",
+      "version": "v0",
+      "org_count": 11,
+      "max_depth": 1,
+      "fedscope_level": "agysub",
+      "total_employees": 83321,
+      "status": "staging",
+      "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (113,992 employees across 10 sub-agencies)"
+        }
+      ]
+    },
+    "labor": {
+      "id": "labor",
+      "name": "Department of Labor",
+      "short_name": "Labor",
+      "fedscope_code": "DL",
+      "data_file": "labor_hierarchy_v0.json",
+      "stats_file": "labor_stats_v0.json",
+      "version": "v0",
+      "org_count": 22,
+      "max_depth": 1,
+      "fedscope_level": "agysub",
+      "total_employees": 11112,
+      "status": "staging",
+      "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (14,578 employees across 21 sub-agencies)"
+        }
+      ]
+    },
+    "energy": {
+      "id": "energy",
+      "name": "Department of Energy",
+      "short_name": "Energy",
+      "fedscope_code": "DN",
+      "data_file": "energy_hierarchy_v0.json",
+      "stats_file": "energy_stats_v0.json",
+      "version": "v0",
+      "org_count": 3,
+      "max_depth": 1,
+      "fedscope_level": "agysub",
+      "total_employees": 13413,
+      "status": "staging",
+      "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Only 2 AGYSUB codes (DOE + FERC). Full DOGE hierarchy pending.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (17,372 employees across 2 sub-agencies)"
+        }
+      ]
+    },
+    "transportation": {
+      "id": "transportation",
+      "name": "Department of Transportation",
+      "short_name": "Transportation",
+      "fedscope_code": "TD",
+      "data_file": "transportation_hierarchy_v0.json",
+      "stats_file": "transportation_stats_v0.json",
+      "version": "v0",
+      "org_count": 12,
+      "max_depth": 1,
+      "fedscope_level": "agysub",
+      "total_employees": 52791,
+      "status": "staging",
+      "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (57,014 employees across 11 sub-agencies)"
+        }
+      ]
+    },
+    "hud": {
+      "id": "hud",
+      "name": "Department of Housing and Urban Development",
+      "short_name": "HUD",
+      "fedscope_code": "HU",
+      "data_file": "hud_hierarchy_v0.json",
+      "stats_file": "hud_stats_v0.json",
+      "version": "v0",
+      "org_count": 31,
+      "max_depth": 1,
+      "fedscope_level": "agysub",
+      "total_employees": 5841,
+      "status": "staging",
+      "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (8,843 employees across 30 sub-agencies)"
+        }
+      ]
+    },
+    "usaid": {
+      "id": "usaid",
+      "name": "U.S. Agency for International Development",
+      "short_name": "USAID",
+      "fedscope_code": "AM",
+      "data_file": "usaid_hierarchy_v0.json",
+      "stats_file": "usaid_stats_v0.json",
+      "version": "v0",
+      "org_count": 2,
+      "max_depth": 1,
+      "fedscope_level": "agysub",
+      "total_employees": 229,
+      "status": "staging",
+      "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Single AGYSUB code (AM00). Full DOGE hierarchy pending.",
+      "sources": [
+        {
+          "type": "official_document",
+          "title": "OPM FedScope Employment Cubes - AGYSUB level",
+          "url": "https://www.fedscope.opm.gov/",
+          "date": "2025-09-01",
+          "confidence": "high",
+          "notes": "Sub-agency employment data (4,800 employees, 1 sub-agency)"
+        }
+      ]
+    }
+  },
+  "default_agency": "state",
+  "fedscope_totals": {
+    "ST": 11252,
+    "VA": 447225,
+    "DJ": 107516,
+    "AG": 77496,
+    "CM": 41256,
+    "HE": 72783,
+    "ED": 2294,
+    "HS": 225574,
+    "DD": 680072,
+    "TR": 83321,
+    "DL": 11112,
+    "DN": 13413,
+    "TD": 52791,
+    "HU": 5841,
+    "AM": 229,
+    "total": 1832175
+  },
+  "fedscope_totals_source": "employment_202608_1.txt (snapshot 2026-08); Defense = DD + AR + NV + AF; synced by [internal script, not in this copy]"
+}

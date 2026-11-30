@@ -1,0 +1,3146 @@
+{
+  "agency": "nrc",
+  "agency_name": "Nuclear Regulatory Commission",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "TEKSYNAP CORPORATION",
+      "recipient_id": "bf8c69f8-88f5-8c87-a3f1-229dde3c0af4-C",
+      "uei": "C2T2JWN1D2K4",
+      "amount": 26210586.99,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LEIDOS HOLDINGS, INC.",
+      "recipient_id": null,
+      "uei": "ZL41ERXMPAR3",
+      "amount": 17151971.1,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CGI FEDERAL INC.",
+      "recipient_id": "d86df7af-f6c1-a07a-ccc4-ec74331bafc5-C",
+      "uei": "X6RYKY76SSP7",
+      "amount": 12019379.34,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ASTRION GROUP, LLC",
+      "recipient_id": "fb0538c5-199f-69f8-9e3c-d40c49d6d6ce-C",
+      "uei": "JFFMS6D9JNC6",
+      "amount": 6767268.91,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FOUR LLC",
+      "recipient_id": "c07a6919-cdf9-7d1f-a566-40a65f12479b-C",
+      "uei": "X1JJYEW4HAN9",
+      "amount": 6413700.19,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SOUTHWEST RESEARCH INSTITUTE",
+      "recipient_id": "445af2f9-543d-9e63-c6fd-0feebf238d59-C",
+      "uei": "PB11V1KH3KV4",
+      "amount": 5245363.09,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AEGIS.NET INC",
+      "recipient_id": "0c228445-9902-6442-d572-84450e288922-C",
+      "uei": "Y6T4PVZQPD64",
+      "amount": 5050941.22,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FRANCISCO PARTNERS MANAGEMENT, L.P.",
+      "recipient_id": null,
+      "uei": "JGSNSER23GR6",
+      "amount": 4415255.84,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "NORTHRAMP LLC",
+      "recipient_id": "a1ae70f5-8bdb-5d1a-c268-6c157d93937f-C",
+      "uei": "QUXZLFJ415D8",
+      "amount": 3921916.44,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "VERIZON MARYLAND LLC",
+      "recipient_id": "9cf75cb8-bdc0-c47e-5204-95cfffc05adb-C",
+      "uei": "UFPPJTUBUMK7",
+      "amount": 3732474.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 5
+    },
+    {
+      "name": "ADVANCED SYSTEMS TECHNOLOGY & MANAGEMENT, INC.",
+      "recipient_id": "8984cff1-9f38-125c-d16b-dab5501cf1a9-C",
+      "uei": "G4P8ENP3FLM7",
+      "amount": 3630784.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MANTECH INTERNATIONAL CORPORATION",
+      "recipient_id": null,
+      "uei": "KZA5CX3J8KE8",
+      "amount": 3131523.28,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OASIS SYSTEMS, LLC",
+      "recipient_id": "bc62a539-da64-77c2-0b2b-286752741463-C",
+      "uei": "MST2Z1EG1HV7",
+      "amount": 3093765.55,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MCP COMPUTER PRODUCTS INC",
+      "recipient_id": "acb5cab8-9794-3f4d-584a-714f3994fe75-C",
+      "uei": "ZYLCHL6TZ3N1",
+      "amount": 2905640.92,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NVE, INC",
+      "recipient_id": "ec00b186-9e04-b55f-239b-9486f7ee605c-C",
+      "uei": "F7E8S3DF5LD1",
+      "amount": 2636170.52,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "IMMERSIVE CONCEPTS L.L.C.",
+      "recipient_id": "e74c193f-fd6d-f229-d201-ca2a01ea0c45-C",
+      "uei": "JKFKV8NBQCH3",
+      "amount": 2488897.73,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "entity_id": "contractor_e69c2bd0b20b",
+      "canonical_name": "INFORMATION SYSTEMS LABORATORIES INC",
+      "raw_names": [
+        "INFORMATION SYSTEMS LABORATORIES, INC",
+        "INFORMATION SYSTEMS LABORATORIES INC"
+      ],
+      "name": "INFORMATION SYSTEMS LABORATORIES INC",
+      "recipient_id": null,
+      "uei": null,
+      "amount": 2286893.47,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "nrc"
+      ]
+    },
+    {
+      "name": "R I SOLUTIONS, LLC",
+      "recipient_id": "60947699-c7e7-659a-4172-7414794c0e66-C",
+      "uei": "NUT9YFWWETS8",
+      "amount": 2173108.05,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CTG FEDERAL, LLC",
+      "recipient_id": "9dd8835c-4d98-c166-d9e6-a923b8ba4f16-C",
+      "uei": "G2D4Q7UKR5P5",
+      "amount": 2103305.26,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PUYENPA SERVICES, LLC",
+      "recipient_id": "c3ef7565-42ba-a013-c6f9-ea8444e6014f-C",
+      "uei": "HNUVBLUST2L5",
+      "amount": 2018000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GCR-DEAN LLC",
+      "recipient_id": "70588948-f7b7-41b1-a3d3-655026be73e4-C",
+      "uei": "RKJ2NXQHKDH7",
+      "amount": 2015088.76,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OAK RIDGE ASSOCIATED UNIVERSITIES, INCORPORATED",
+      "recipient_id": "e6b7e416-a508-1880-a035-fd6fd043049b-C",
+      "uei": "JW7MLW3RRK34",
+      "amount": 1921798.02,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COPPER RIVER ENTERPRISE SERVICES, LLC",
+      "recipient_id": "da172dd4-d50e-1e3c-caeb-1548af0b00fe-C",
+      "uei": "QHF1FV2KBGH8",
+      "amount": 1804539.49,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INFINETIX INC",
+      "recipient_id": "818cc35d-878a-c715-95bb-4e97518ae829-C",
+      "uei": "TL8HJ4HPA318",
+      "amount": 1740000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KONIAG MANAGEMENT SOLUTIONS LLC",
+      "recipient_id": "046106f6-e4f9-c735-c5d6-6367b71f498f-C",
+      "uei": "ZZYLVTN9ZCQ8",
+      "amount": 1670220.21,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "HURON CONSULTING GROUP HOLDINGS LLC",
+      "recipient_id": null,
+      "uei": "MV85ZJJFMNL4",
+      "amount": 1523320.99,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DNI EMERGING TECHNOLOGIES, LLC",
+      "recipient_id": "f9524148-43f1-351c-cec4-36ddf60f93c0-C",
+      "uei": "MKAQAB8ECG69",
+      "amount": 1500000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "POTOMAC ELECTRIC POWER CO",
+      "recipient_id": "dc52358a-d325-c814-edc0-c1119df7ca1b-C",
+      "uei": "FMHCHFPKMLZ4",
+      "amount": 1490000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THUNDERCAT TECHNOLOGY LLC",
+      "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
+      "uei": "S2SKMY4U8KH5",
+      "amount": 1469372.72,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BAHFED CORP",
+      "recipient_id": "385fc558-6774-83d9-9b51-953dec04283b-C",
+      "uei": "TQ2KDQLRL8F1",
+      "amount": 1448253.07,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NEW TECH SOLUTIONS, INC.",
+      "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
+      "uei": "XK11LLUL61A7",
+      "amount": 1373223.28,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ENERGY RESEARCH INC",
+      "recipient_id": "9f25f7df-1140-d2e5-3e8c-1413c34a9893-C",
+      "uei": "G53MM4H2AHY1",
+      "amount": 1367517.91,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MYTHICS, INC.",
+      "recipient_id": "6a74ec7f-bffa-3168-b826-e9f5880682c5-C",
+      "uei": "S355Q1T9MKK8",
+      "amount": 1364999.85,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PORTMANTEAU JV LLC",
+      "recipient_id": "00708384-fe34-b2a1-7791-2fe70a08efff-C",
+      "uei": "SK51AEHS8775",
+      "amount": 1333863.36,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "G2SF LLC",
+      "recipient_id": "dd8c8a39-a674-2b3f-f30a-c280b133036a-C",
+      "uei": "SHMHZA3C5K37",
+      "amount": 1243890.31,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CARAHSOFT TECHNOLOGY CORP",
+      "recipient_id": "4e74aeb5-dd21-20a7-63bd-e9f934d69583-C",
+      "uei": "DT8KJHZXVJH5",
+      "amount": 1234272.73,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CORYS INC",
+      "recipient_id": "afa43897-9462-4884-d21c-0a7eab9734d2-C",
+      "uei": "Z7YEYLLFV1C7",
+      "amount": 1207421.79,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EAGLE INTEGRATED SERVICES, LLC",
+      "recipient_id": "c0b76f0e-36b9-a796-19a2-565c16f6fdec-C",
+      "uei": "QNR7B2CS89A3",
+      "amount": 1202213.05,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TRANSLATION EXCELLENCE INC.",
+      "recipient_id": "4b7782a3-fead-45c1-c503-62a27d415340-C",
+      "uei": "LSEHC45NMB28",
+      "amount": 1143140.64,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CODE PLUS, INC.",
+      "recipient_id": "e7a05761-f29a-1fce-33e6-198530ec26e3-C",
+      "uei": "P2KGKKR2BFC1",
+      "amount": 1115179.35,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CLIFTONLARSONALLEN LLP",
+      "recipient_id": "337897c2-8ffd-52ac-c05d-1880f7213836-C",
+      "uei": "WY67AE91FKZ7",
+      "amount": 1086160.3,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CLARK BATY ASSOCIATES",
+      "recipient_id": "f857f020-6882-0530-230d-12ee3f4103ec-C",
+      "uei": "RT3FKAQCP1J3",
+      "amount": 1037527.45,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ASRC FEDERAL DATA NETWORX, LLC",
+      "recipient_id": "f305e88c-b13f-6bb0-c2ae-8ed6c7db263e-C",
+      "uei": "H8L4SLLMSV15",
+      "amount": 1000000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SD SOLUTIONS LLC",
+      "recipient_id": "2db0b518-22fc-fda0-7030-42e098fe0d1f-C",
+      "uei": "MKRMA48ZFBY3",
+      "amount": 972358.09,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PROJECT PERFORMANCE COMPANY, LLC",
+      "recipient_id": "c876a929-1e2b-65dd-3ed5-33e367b97a93-C",
+      "uei": "P6KTNNHMA2B1",
+      "amount": 942963.65,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "V3GATE, LLC",
+      "recipient_id": "d46ad2a7-ed19-9535-4f24-787705845610-C",
+      "uei": "J4KHM5JY79E3",
+      "amount": 861320.28,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ENGINEERING MECHANICS CORPORATION OF COLUMBUS",
+      "recipient_id": "a63d63f2-f99a-6976-c24b-6ba1a58d7e11-C",
+      "uei": "T77CLEV25NK3",
+      "amount": 819736.77,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GALOIS, INC.",
+      "recipient_id": "740d091d-3577-5abb-5af7-22f777673ee2-C",
+      "uei": "MKT6C6U2BRM4",
+      "amount": 819660.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INSTITUTE OF NUCLEAR POWER OPERATIONS, INC.",
+      "recipient_id": "f83ead93-7fd1-5868-69a8-4e039e22d7d5-C",
+      "uei": "VAZXGSC5ZVY1",
+      "amount": 812987.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NUMARK ASSOCIATES, INC",
+      "recipient_id": "38b06bd3-c8f1-83f8-13ff-0076061d624b-C",
+      "uei": "MEHKFS2PMM16",
+      "amount": 805858.82,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE PENNSYLVANIA STATE UNIVERSITY",
+      "recipient_id": "f12508df-b414-7a41-54a0-3351d8ed6cb0-C",
+      "uei": "NPM2J7MSCF61",
+      "amount": 770000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TYSON PROJECT MANAGEMENT GROUP LLC",
+      "recipient_id": "a41d952d-5478-9510-5453-ccb43a0f7480-C",
+      "uei": "HACESFB4R759",
+      "amount": 760000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CHENEGA HEALTHCARE SERVICES LLC",
+      "recipient_id": "868dfbc7-a5b7-633e-8f00-a1e278e7828b-C",
+      "uei": "ZK84NAU2PBY3",
+      "amount": 736992.24,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STANDARD-BLAZAR, LLC",
+      "recipient_id": "b57aca37-e609-e1f0-bb13-222830eab1e2-C",
+      "uei": "DZ9XM5UDFN29",
+      "amount": 704985.47,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PATHFINDER CONSULTANTS, LLC",
+      "recipient_id": "1cda78dc-740f-52af-4a7a-e7c1682f6205-C",
+      "uei": "NE7FN362JCH1",
+      "amount": 682000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PRICE MODERN LLC",
+      "recipient_id": "f747ad41-d1dc-cb51-7751-965aea4bb4a6-C",
+      "uei": "P4XNSMKPNGM5",
+      "amount": 674985.42,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KIKIKTAGRUK INUPIAT CORP",
+      "recipient_id": "6c3fc2c8-fcd3-5e17-9416-878ac1a45b1e-C",
+      "uei": "H8ZXCH5PPEQ1",
+      "amount": 660000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AT&T INC",
+      "recipient_id": null,
+      "uei": "NT9TC1ZVV5N9",
+      "amount": 659551.35,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "INTEGRATION TECHNOLOGIES GROUP, INC.",
+      "recipient_id": "1f83784a-bef1-92fc-11b1-dcfa8c7ec0a3-C",
+      "uei": "M7KUEGMEKNV4",
+      "amount": 642543.78,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AVYANCE LLC",
+      "recipient_id": "d0cc6ff3-5a1d-f6de-bf6a-249a04d84275-C",
+      "uei": "QTZUSH4MJ9V9",
+      "amount": 629575.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STRATEGIC COMMUNICATIONS LLC",
+      "recipient_id": "00083d9e-a764-866f-6f50-a750efc77659-C",
+      "uei": "LJZRP7SE5LN4",
+      "amount": 620770.47,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BSREP II MBN LLC",
+      "recipient_id": "ef1b38d7-c9a0-b03b-b13b-69ee28c1698f-C",
+      "uei": "TRP2FSD3MF43",
+      "amount": 618473.9,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AUGUST SCHELL ENTERPRISES, INC.",
+      "recipient_id": "85fe27a9-a9cf-c3d2-21e3-87e0f77b0ded-C",
+      "uei": "PPMBFPRXNAJ9",
+      "amount": 612414.28,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BECKMAN & ASSOCIATES INC",
+      "recipient_id": "0ee53680-247c-525a-9fff-384be1880cdf-C",
+      "uei": "UC2LF5K4NWL4",
+      "amount": 612000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CAPE FOX CORPORATION",
+      "recipient_id": "76559f69-46a0-02ca-5668-3d7cbfa4f8c3-C",
+      "uei": "NHLYBKJK2GP3",
+      "amount": 591781.45,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "JBS FINANCIAL SERVICES, INC.",
+      "recipient_id": "5e6157fd-3465-b0f1-0959-ce3b0186d40d-C",
+      "uei": "F7YAZZE5ECY1",
+      "amount": 564705.48,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EXITECH CORPORATION",
+      "recipient_id": "65d561ff-0071-01dd-fd65-3c951a337d24-C",
+      "uei": "YK9SNQMJUHH5",
+      "amount": 550000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PACIFIC RESEARCH & EVALUATION LLC",
+      "recipient_id": "91c9d172-0fe7-f309-971f-be73cc34142c-C",
+      "uei": "NUUSUVGMMH17",
+      "amount": 546442.02,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CUBE ROOT RK&K JV LLC",
+      "recipient_id": "d1e17e5b-b248-d397-22b1-b8e752a60f80-C",
+      "uei": "WB34JD2JL7S7",
+      "amount": 521000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GREEN POWERED TECHNOLOGY LLC",
+      "recipient_id": "aaea0bab-7210-ba5e-ca00-7af7dcb7798e-C",
+      "uei": "JWQMDH3RB5L5",
+      "amount": 513000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "K&G CONTRACTING SOLUTIONS, INC.",
+      "recipient_id": "75af61bc-a30c-9d75-d0b0-cc6faf1d8c54-C",
+      "uei": "KGL9DHD2JZC5",
+      "amount": 512867.79,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AFM, LLC",
+      "recipient_id": "77cc9006-0a59-9179-e2d5-280bceb4d2cd-C",
+      "uei": "U4GNN2YQMGG1",
+      "amount": 500000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RENAISSANCE CODE DEVELOPMENT LLC",
+      "recipient_id": "91c03d3a-8863-b27e-f0bb-4d40ffa803c7-C",
+      "uei": "WL49QV1S2JC1",
+      "amount": 490000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SOFTWARE INFORMATION RESOURCE",
+      "recipient_id": "2a71ed51-39c8-082f-31a0-f31d55a0a651-C",
+      "uei": "NYQ8DFDUJVX1",
+      "amount": 487442.79,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GARTNER, INC.",
+      "recipient_id": "ebe6041c-c99b-fb52-193d-1d9ad18e645e-C",
+      "uei": "CFALLJBGZ697",
+      "amount": 467065.83,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OCT CONSULTING LLC",
+      "recipient_id": "d66e6a80-686d-dbce-2e58-01c74555548d-C",
+      "uei": "GWMAY9613LM3",
+      "amount": 461471.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COMPETITIVE INNOVATIONS LLC",
+      "recipient_id": "424afa67-44e9-16ee-7b71-73bae3c18561-C",
+      "uei": "GCQ7KCPCCEF1",
+      "amount": 461170.14,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "UPSLOPE ADVISORS INC",
+      "recipient_id": "9b44f9b5-7e67-97bf-46e0-8299f41d33fe-C",
+      "uei": "GS4VVJ7LDMX5",
+      "amount": 457284.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AVANTGARDE LLC",
+      "recipient_id": "46846eb1-27c1-2378-8992-53ab32b5a491-C",
+      "uei": "NLSBAKHB8VD9",
+      "amount": 450000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ICF INTERNATIONAL, INC.",
+      "recipient_id": null,
+      "uei": "S48EJAG5DJ11",
+      "amount": 425862.49,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "BUSINESS MANAGEMENT ASSOCIATES INC.",
+      "recipient_id": "99b02a65-af6c-60b2-518f-d249bfb24b8e-C",
+      "uei": "G9QMKRYE5D86",
+      "amount": 409923.52,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DEXIAN, LLC",
+      "recipient_id": "ff109ef0-911a-0516-3593-000ae4e07d68-C",
+      "uei": "N3PNJGKDX4L3",
+      "amount": 403806.72,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "REDHAWK IT SOLUTIONS, LLC",
+      "recipient_id": "4c61a834-8a33-b7ca-aaa3-d58f9baf2e49-C",
+      "uei": "QGAAEMCMJXQ7",
+      "amount": 392767.6,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RIVA SOLUTIONS INC",
+      "recipient_id": "b0540572-b3ff-5a18-ae1c-c18561079743-C",
+      "uei": "GB5HEEKZJWE5",
+      "amount": 390000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LYME COMPUTER SYSTEMS, INC.",
+      "recipient_id": "43f43d49-b0f5-0339-89a0-372d8a66bd80-C",
+      "uei": "F1UZPBD1VBH9",
+      "amount": 382175.62,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ASPEN SYSTEMS, INC",
+      "recipient_id": "14bd1c56-6bbd-d29a-ccce-41edd206d33f-C",
+      "uei": "HAFQPF3E1JK4",
+      "amount": 362125.69,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RMA ASSOCIATES LLC",
+      "recipient_id": "cffb4899-438f-d314-0636-71325221c4ff-C",
+      "uei": "D5JSQM9J4CE3",
+      "amount": 346905.63,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ENTERPRISE TECHNOLOGY SOLUTIONS, INC.",
+      "recipient_id": "b3bf0045-a393-0c84-7e1c-41efc4b25c9e-C",
+      "uei": "FBRMCGPMN963",
+      "amount": 334281.24,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ASSYST INC.",
+      "recipient_id": "e16a668c-1ae3-0b75-0d7b-86098d243310-C",
+      "uei": "DN1BFF3CJ7E3",
+      "amount": 326399.4,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INTERNATIONAL LEAD ASSOCIATION, INC",
+      "recipient_id": "8570c1d0-59c2-7ded-2d7c-6debacc8021d-C",
+      "uei": "WRTVGDK56R17",
+      "amount": 325600.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "REGENTS OF THE UNIVERSITY OF MICHIGAN",
+      "recipient_id": "1567efcf-bcdb-61b9-72f2-70cbed5fa626-C",
+      "uei": "GNJ7BBP73WE9",
+      "amount": 325000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BOARD OF GOVERNERS STATE UNIVERSITY SYSTEM OF FLORIDA",
+      "recipient_id": null,
+      "uei": "D4GCCCMXR1H3",
+      "amount": 319409.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COMPU DYNAMICS LLC",
+      "recipient_id": "40903d18-c98f-56cd-6d15-7ddb975571d3-C",
+      "uei": "WGA4K6GRZN97",
+      "amount": 309804.17,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EQUINIX LLC",
+      "recipient_id": "cd198ffa-7049-33be-2b61-5666334a75a2-C",
+      "uei": "CXMXSULGE9Z7",
+      "amount": 302431.68,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NEW DOMINION CONSTRUCTION LLC",
+      "recipient_id": "a8e90508-6949-13e4-10da-a7aff29f1493-C",
+      "uei": "LAA3W2UCHL23",
+      "amount": 299611.24,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "HERITAGE INTERIORS LLC",
+      "recipient_id": "d531ba1d-0ff7-ec93-f319-468744e4e30f-C",
+      "uei": "PYD2UWVLM4U7",
+      "amount": 291221.65,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LPS AQIWO 8A JV LLC",
+      "recipient_id": "fd9ed419-36b4-97d3-f1a0-81d00b2dac1c-C",
+      "uei": "T8CAAKBLN7M5",
+      "amount": 290338.2,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CAPITAL BRAND GROUP LLC",
+      "recipient_id": "3415a447-f7e3-8d81-4ea1-451e226e6e16-C",
+      "uei": "DV9FJK9Y3MD3",
+      "amount": 290000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "VANTAGE HUMAN RESOURCE SERVICES, INC",
+      "recipient_id": "d1fc6e21-5b2a-dab4-980f-1004bef7f369-C",
+      "uei": "QG1JUKE6YKD3",
+      "amount": 288151.44,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "UNIVERSAL PARKING AND TRANSPORTATION LLC",
+      "recipient_id": "5a233e4d-c6db-5355-8d88-9757b0e19c69-C",
+      "uei": "QTGPBB3AEQK5",
+      "amount": 286246.84,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "4 STAR TECHNOLOGIES, INC.",
+      "recipient_id": "1c6a411d-2551-4d5e-d9cb-9793958fcf17-C",
+      "uei": "UYLVJZ49BFC6",
+      "amount": 279174.36,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STREET LEGAL INDUSTRIES LLC",
+      "recipient_id": "4dfa0ea8-c0c1-ddc9-10f0-64106675a666-C",
+      "uei": "MFUMMJLS2DX1",
+      "amount": 271713.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THREE WIRE SYSTEMS, LLC",
+      "recipient_id": "7678e55d-3da3-0606-7fb1-da24efbc7cda-C",
+      "uei": "U8H9F5MLU957",
+      "amount": 268642.78,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CLASON POINT PARTNERS INC.",
+      "recipient_id": "2832acf5-b8b4-b98e-197b-265bd0e9c4c6-C",
+      "uei": "YDPJK6JNCT36",
+      "amount": 268384.12,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OBERON TECHNOLOGIES INC",
+      "recipient_id": "b0dddf31-d480-9d39-fda7-d1117f41df0d-C",
+      "uei": "TNKVYAKDTQ46",
+      "amount": 266430.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE BUILDING PEOPLE LLC",
+      "recipient_id": "dd12049c-6e0f-a282-c310-4e2f213d319f-C",
+      "uei": "DZXYUK8AS9J5",
+      "amount": 263009.31,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SHARP SOLUTIONS INC",
+      "recipient_id": "21574e64-68b0-bb0c-9d20-58902b37e319-C",
+      "uei": "V1XEWEFTU7N1",
+      "amount": 261019.96,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "JDG ASSOCIATES LTD",
+      "recipient_id": "0774468f-fbaf-3ba1-8c6a-ac7f2266f494-C",
+      "uei": "YFNEFAGHGAW1",
+      "amount": 254000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SHAW, BRANSFORD, & ROTH P.C.",
+      "recipient_id": "0730cb6d-89b8-bea0-4834-da831542a163-C",
+      "uei": "JFDJV77TK8G6",
+      "amount": 250000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SENTINEL DEVICES LLC",
+      "recipient_id": "df610392-7a21-85fa-376d-11fe0329eaec-C",
+      "uei": "WWLFS1Y9JKH4",
+      "amount": 249019.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PARAGON MICRO INC",
+      "recipient_id": "8249282d-ed64-da04-74bb-8dbf49c9cca5-C",
+      "uei": "E41LV9AJGHQ1",
+      "amount": 243769.58,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SCHINDLER HOLDING AG",
+      "recipient_id": null,
+      "uei": "WRP8JPJLBM23",
+      "amount": 237295.58,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "H.E.P. CONSTRUCTION, INC.",
+      "recipient_id": "2341421d-896e-f2bd-87c2-e2366642986f-C",
+      "uei": "CS5JBCVKXNL4",
+      "amount": 235000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AQUILA FITNESS CONSULTING SYSTEMS LTD",
+      "recipient_id": "ee728268-70de-aaa0-6aa1-5d0d16ddea03-C",
+      "uei": "MCMGH44PNB95",
+      "amount": 233000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ALAMO CITY ENGINEERING SERVICES INC",
+      "recipient_id": "5def64ed-2688-a90e-0602-f46f2e66ba91-C",
+      "uei": "CU9LUXWJENZ7",
+      "amount": 225872.81,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STERLING COMPUTERS CORPORATION",
+      "recipient_id": "456a17c9-3bd9-f107-77ee-816e474d173e-C",
+      "uei": "YZTLALWM4UC7",
+      "amount": 225064.19,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "S C & A INC",
+      "recipient_id": "375189a4-0dcd-4374-6c98-35ed59f0d9d8-C",
+      "uei": "FD83JSMSL9K1",
+      "amount": 222067.61,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ANALYSIS AND MEASUREMENT SERVICES CORPORATION",
+      "recipient_id": "8599fa21-6024-0578-056e-cf8bb6d26972-C",
+      "uei": "MRBWEELFCNR1",
+      "amount": 219460.14,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DYNAMIC BUSINESS GROUP, INC.",
+      "recipient_id": "516e9569-a0b4-e89b-a3ee-4f72f22f1ee5-C",
+      "uei": "EXD9MB3U4BN8",
+      "amount": 219128.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ARCHITECHTURE SOLUTIONS LLC",
+      "recipient_id": "34071056-44d2-e9d7-8e51-6020803f7a2a-C",
+      "uei": "HQAJMSZDK666",
+      "amount": 213747.74,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MANAGEMENT CONCEPTS, INC",
+      "recipient_id": "cc9d155f-0f82-2144-6da7-d8d26a903cb6-C",
+      "uei": "C2R2ML1DWXW6",
+      "amount": 209616.16,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OTIS WORLDWIDE CORPORATION",
+      "recipient_id": null,
+      "uei": "QLWFDF6GD1E5",
+      "amount": 202099.32,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STRATEGIX MANAGEMENT LLC",
+      "recipient_id": "402e3761-683c-22d8-fce3-ef638d8082c5-C",
+      "uei": "JP6YLTEYJLT5",
+      "amount": 200298.7,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WASHINGTON METROPOLITAN AREA TRANSIT AUTHORITY",
+      "recipient_id": "1adc9314-564f-6881-c981-8253490e7039-C",
+      "uei": "PDARJGK7FKC7",
+      "amount": 200000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NEAL R. GROSS AND COMPANY, INC.",
+      "recipient_id": "60c000c3-d945-7e82-02a5-0950ff05f4d9-C",
+      "uei": "ZGAUANE4ZJH5",
+      "amount": 200000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MARCOM GROUP, INC",
+      "recipient_id": "c051fc29-be8d-543a-679a-fef51a0d958e-C",
+      "uei": "SRFGXDGTHRU6",
+      "amount": 200000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "JANUS ASSOCIATES INC.",
+      "recipient_id": "fbea037a-95cf-0f89-010b-510b970181be-C",
+      "uei": "XPLTMGFPMAT4",
+      "amount": 200000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SKILLSOFT (US) LLC",
+      "recipient_id": "c1f72ffd-83f3-2a95-4d76-3f5ad55abbcc-C",
+      "uei": "PEKVEFZZQBM9",
+      "amount": 197272.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RELX PLC",
+      "recipient_id": "78d54ccd-3a13-a9f7-5268-26c8e7571abc-C",
+      "uei": "TUZXND87M5A1",
+      "amount": 191502.25,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "MIAMI TECHNOLOGY SOLUTIONS, LLC",
+      "recipient_id": "25e3864c-786b-9185-0d16-0c847ee28c51-C",
+      "uei": "N59MYGDJ5B77",
+      "amount": 187381.71,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "METAL MEN LLC",
+      "recipient_id": "2cf2eaf2-a5be-773e-90eb-da0c61f80306-C",
+      "uei": "EVAEVLD8CNC9",
+      "amount": 185300.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FORENSIC DRUG & ALCOHOL TESTING LLC",
+      "recipient_id": "3905c098-9071-1e29-6dcd-c1a978fc958b-C",
+      "uei": "QQS4CPZFPZG4",
+      "amount": 180000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PROFESSIONAL MANAGEMENT CONSULTING SERVICES LLC",
+      "recipient_id": "c2a91cff-73d3-59e0-11bd-a7c79d67f56e-C",
+      "uei": "CD2QDS1EFHP3",
+      "amount": 176000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KAPTIVATE LLC",
+      "recipient_id": "aac794b3-9610-6159-b2c9-63d82fee4b10-C",
+      "uei": "LBW6X59WBHA8",
+      "amount": 170000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BABEL STREET, INC.",
+      "recipient_id": "cbf5dd97-0291-658d-5d0f-b8e494b9d556-C",
+      "uei": "NRLXS9YMBJN5",
+      "amount": 169765.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COMCAST CORP",
+      "recipient_id": null,
+      "uei": "L253T3WJUFS5",
+      "amount": 169286.76,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ANSYS INC",
+      "recipient_id": "4cbd3de5-5169-391d-09e9-c6d842564884-C",
+      "uei": "TY4MJLKVJJ27",
+      "amount": 160000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CHAINBRIDGE SOLUTIONS INCORPORATED",
+      "recipient_id": "71f4b139-a94f-0d4c-7c48-b0344676132b-C",
+      "uei": "K7UNTJVBN6M3",
+      "amount": 160000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BARBARICUM LLC",
+      "recipient_id": "1fa2647c-c8f9-fdb1-2949-43ad5ede7359-C",
+      "uei": "GR2RF6CLZJJ9",
+      "amount": 159760.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BLUE TECH INC.",
+      "recipient_id": "1d2b86ed-22ef-ab63-ef2c-787925497c54-C",
+      "uei": "MDC5LDZKQAM4",
+      "amount": 158955.41,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SABRE88 LLC",
+      "recipient_id": "e672ea86-fcb9-3d5c-401e-dbebf53b27e5-C",
+      "uei": "QQNKYVLXZAN7",
+      "amount": 158531.78,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AURORA SYSTEMS CONSULTING INC",
+      "recipient_id": "1765a982-1d07-ca47-8816-803a6ccdb0d4-C",
+      "uei": "C1NMTBMS4KG5",
+      "amount": 154883.45,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ELECTRIC POWER RESEARCH INSTITUTE INC",
+      "recipient_id": "447f0d61-068e-5e68-d34d-947732ac1612-C",
+      "uei": "JBV2SMLRBK29",
+      "amount": 151836.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "VERACITY NUCLEAR, LLC",
+      "recipient_id": "c64d34c5-4223-7842-6d43-1fd7b2902274-C",
+      "uei": "U8C8MCVHS5B4",
+      "amount": 150000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ACCESS AGILITY LLC",
+      "recipient_id": null,
+      "uei": "Q75NZZM55SM3",
+      "amount": 149316.16,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ARCHAEOLOGIC INC.",
+      "recipient_id": "9482df8f-019e-dc86-62b2-28430dd26975-C",
+      "uei": "FGMBMY9KUD47",
+      "amount": 147191.48,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ATHEY CONSULTING",
+      "recipient_id": "be9c2e20-7811-d9a3-a72e-2b9ad581d834-C",
+      "uei": "XGACVNYUMD16",
+      "amount": 144000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ALVAREZ LLC",
+      "recipient_id": "d55dabdb-0c89-b6e8-e4f5-5817d2be7b63-C",
+      "uei": "Y928UVG75CT6",
+      "amount": 141316.31,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KINGSTONVILLE, LLC",
+      "recipient_id": "f215ef56-1bee-a886-c6ee-9ddf7d0e9667-C",
+      "uei": "CWMYLNAHLBX5",
+      "amount": 140000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CENTEVA, LLC",
+      "recipient_id": "5021f234-1721-3dc1-7e2d-3cddb6a89663-C",
+      "uei": "HVQTGRPDXN63",
+      "amount": 136893.06,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AINS, LLC",
+      "recipient_id": "be67ac2b-4dbd-bf4d-1208-516e55a7a5cf-C",
+      "uei": "NEFMH93JD5J6",
+      "amount": 135416.32,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GSE PERFORMANCE SOLUTIONS, LLC",
+      "recipient_id": "53bb6e2e-ac4e-c91e-90f6-a98fbedc3d5c-C",
+      "uei": "Y479Y7CNRYJ7",
+      "amount": 133444.4,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ONECLEARPATH, INCORPORATED",
+      "recipient_id": "aee9a41c-134a-5eb1-0c88-82a9444742e3-C",
+      "uei": "JCVQSGAQAMQ5",
+      "amount": 126840.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CONSTRUCTION TECHNOLOGY LABORATORIES INC",
+      "recipient_id": "e5d74336-3fde-f539-0aae-f90cea10693e-C",
+      "uei": "JVNBCZJCYUV4",
+      "amount": 126561.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LUDLUM MEASUREMENTS INC",
+      "recipient_id": "60ef4bb9-fea6-a283-a39b-cc112922e724-C",
+      "uei": "MYA6K3V3JHX8",
+      "amount": 111866.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STRATIVIA LLC",
+      "recipient_id": "a152e24e-b66c-1a43-713a-42ac9cc1340f-C",
+      "uei": "L7ECBDRNSNM7",
+      "amount": 108000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MARKIT LIMITED",
+      "recipient_id": null,
+      "uei": "JHF1NLMEM9X8",
+      "amount": 105605.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "IVY PLANNING GROUP LLC",
+      "recipient_id": "26b0dbbd-0f7e-cbf0-34de-9928c7afc844-C",
+      "uei": "QTLAY6KDN4L1",
+      "amount": 103734.07,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ACTIONET INC",
+      "recipient_id": "04c5ad74-05b6-29fe-3f92-0fa557caaffd-C",
+      "uei": "PFFKV8K5B1E8",
+      "amount": 98301.77,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OSI SYSTEMS INC",
+      "recipient_id": null,
+      "uei": "MB9RZAY3LQ79",
+      "amount": 97316.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INOMEDIC HEALTH APPLICATIONS, INC.",
+      "recipient_id": "4e171915-4f7b-1603-88d9-2f37f69017e2-C",
+      "uei": "NTNEKLNPAYV7",
+      "amount": 95000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "REDCON SOLUTIONS GROUP LLC",
+      "recipient_id": "e96d1863-cf39-62ce-2f8b-a083b997f6b8-C",
+      "uei": "HQXXAB4DV7H3",
+      "amount": 94915.6,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "STERIGENICS U.S., LLC",
+      "recipient_id": "e1f9fbad-ad7d-23c8-a199-6adadc423264-C",
+      "uei": "D9A9V7GJS7V8",
+      "amount": 91000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NDE PROFESSIONALS, INC.",
+      "recipient_id": "5d9d95cc-3a72-034d-5514-7da378f2699d-C",
+      "uei": "V9L9NBN12NH8",
+      "amount": 73785.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CORNELL UNIVERSITY",
+      "recipient_id": "8c3617e9-a213-5748-732e-c98dc05d3232-C",
+      "uei": "G56PUALJ3KT5",
+      "amount": 73547.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "UNISON VIRTUAL ACQUISITION OFFICE LLC",
+      "recipient_id": "cc41320d-1953-c339-e7e6-d084e061a9bd-C",
+      "uei": "NND1JNX2JBJ1",
+      "amount": 71895.85,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WESTWIND COMPUTER PRODUCTS, INC.",
+      "recipient_id": "33331928-04b0-a667-5279-bbd5e2a1b2f5-C",
+      "uei": "ZF2JKBE7K285",
+      "amount": 71368.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BLOOMSBURIE LLC",
+      "recipient_id": "3601d887-32ca-cc67-b7c3-cc2071ddcaff-C",
+      "uei": "HC5MCXU3VMK3",
+      "amount": 70000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GROVE ENGINEERING INC",
+      "recipient_id": "61bb2f9d-437c-bc19-c66e-58cf255de924-C",
+      "uei": "DWH7EESLSJK1",
+      "amount": 70000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GOVERNMENT RETIREMENT & BENEFITS, INC.",
+      "recipient_id": "eaa797e4-0071-49d0-6b7f-190f5a2a396b-C",
+      "uei": "NU28U7M5HGX6",
+      "amount": 68542.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RED HERITAGE MEDIA LLC",
+      "recipient_id": "d6d3d041-83a4-6a82-a5ec-f5c26caa1354-C",
+      "uei": "U1HTJ9JBLN31",
+      "amount": 67000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE WOODARD CORPORATION",
+      "recipient_id": "46a637a7-c1ad-c7e7-ecaa-99601921b8d3-C",
+      "uei": "HXC6MFBTJVV5",
+      "amount": 66000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE MIL CORPORATION",
+      "recipient_id": "32b9e937-feee-6741-df80-3e6afd5e431c-C",
+      "uei": "SWBHKZS9SNT6",
+      "amount": 65957.8,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INTELLIGENT EDITING LIMITED",
+      "recipient_id": "af163626-dea9-6ecd-7637-787b748c0ca3-C",
+      "uei": "XCBYEFJLA3R7",
+      "amount": 65004.33,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "F-CONCEPTS, INC.",
+      "recipient_id": "73bd395c-2e4c-0ea8-8d9e-2385c4101e9e-C",
+      "uei": "J65NJT31JMF8",
+      "amount": 64050.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MANAGEMENT SYSTEMS LLC",
+      "recipient_id": "96d550d7-da93-a8d8-2ee0-b76361869993-C",
+      "uei": "LFGWJQCVSYT7",
+      "amount": 59752.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BDR SOLUTIONS, LLC",
+      "recipient_id": "4e3a6327-1652-ae15-0691-5fb411333fbf-C",
+      "uei": "JSFGNJZZLLA6",
+      "amount": 59620.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GOVERNMENT OF THE UNITED STATES",
+      "recipient_id": null,
+      "uei": "NW2RJN8TQQW1",
+      "amount": 58106.86,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PITNEY BOWES INC.",
+      "recipient_id": "df7c6a07-e6f1-95fa-8e50-3022dcd5ea6d-C",
+      "uei": "CHTAKEYGS386",
+      "amount": 57000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "FRAMATOME INC",
+      "recipient_id": "34e9928c-8198-4d77-dfdc-8632d7872857-C",
+      "uei": "PJANMEJLEEN5",
+      "amount": 56070.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "JAMA ENTERPRISES, INC.",
+      "recipient_id": "2961ab51-d63e-cc80-f5c0-ae8dbb144e65-C",
+      "uei": "YHS6U4FL1WL5",
+      "amount": 55000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "A-BEAR CONSULT LLC",
+      "recipient_id": "94719566-e2e0-958b-819c-1201c6b98ebc-C",
+      "uei": "MFDNUH14MQD4",
+      "amount": 51000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PEGASUS RADIO CORP",
+      "recipient_id": "ac6085d6-497b-eda1-d1cf-ce4472829028-C",
+      "uei": "E5K4MDXFACS5",
+      "amount": 50000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "JOHNSON CONTROLS INTERNATIONAL PUBLIC LIMITED COMPANY",
+      "recipient_id": null,
+      "uei": "SK1EKRJUEKA7",
+      "amount": 48943.46,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SEVENTH SENSE, LLC",
+      "recipient_id": "7de167f2-aecd-5b97-b09e-5e4d5cf22111-C",
+      "uei": "NKDGL87VMHM4",
+      "amount": 47000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ACCESS INTELLIGENCE LLC",
+      "recipient_id": "02a46d89-661b-1203-7c0b-5a638e5fab49-C",
+      "uei": "MVJYBG55JR33",
+      "amount": 45141.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WASHINGTON SUBURBAN SANITARY COMMISSION",
+      "recipient_id": "df3881d6-d0fd-6518-dcd7-017ad63a8cc0-C",
+      "uei": "SP9FP3K5LZS4",
+      "amount": 45000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CITY OF CHATTANOOGA",
+      "recipient_id": "e2ea599c-2c3b-f9a3-127e-81636973f845-C",
+      "uei": "XG59NFSC1GD1",
+      "amount": 45000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "POLITICO, LLC",
+      "recipient_id": "fa0cefae-7cfb-881d-29c3-1bd39cc6a49e-C",
+      "uei": "T8JGE1LE8933",
+      "amount": 44966.42,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INDUSTRIAL SCIENTIFIC CORPORATION",
+      "recipient_id": "88605059-2c64-4454-b26d-1b85985de5c4-C",
+      "uei": "EUL7TR9MX1H9",
+      "amount": 44682.96,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LEADERSHIP CONNECT, INC.",
+      "recipient_id": "82e0045b-7a7d-d6c3-4a5e-3b738c96ad8a-C",
+      "uei": "YMUDLKMEEC65",
+      "amount": 43360.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SPEC150, LLC",
+      "recipient_id": "e7ee7fc8-104c-0861-b757-63501b651fd1-C",
+      "uei": "LJ2MNJLCDKM1",
+      "amount": 40000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "IDAHO STATE UNIVERSITY",
+      "recipient_id": "5c5f6d47-8c19-e4b9-6544-c10f7770acf8-C",
+      "uei": "JJC9GJJJL4M7",
+      "amount": 39854.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AMERICAN SOCIETY FOR TESTING AND MATERIALS",
+      "recipient_id": "ab61a9b0-b9d3-72bc-5595-c5a04e8721d6-C",
+      "uei": "HW31LM5N3VT3",
+      "amount": 39245.14,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FEDBIZ IT SOLUTIONS LLC",
+      "recipient_id": "2bbe335d-7e61-f0b9-818e-62e3a78d0397-C",
+      "uei": "TSL3JWEH5XX1",
+      "amount": 37323.12,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OGIS COMMUNICATION GROUP INC",
+      "recipient_id": "609cb7a2-ca91-e8c4-3a97-726bb40d3da4-C",
+      "uei": "ZNSFUPHSC3N3",
+      "amount": 37142.09,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "JOHN WILEY & SONS INC.",
+      "recipient_id": "c4a8f2b3-44f8-1217-9b87-865fcec6ee63-C",
+      "uei": "DG8EHNKHXHN3",
+      "amount": 35873.47,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SHI INTERNATIONAL CORP.",
+      "recipient_id": "f00f2985-2117-287d-9e69-df3d9b5cb288-C",
+      "uei": "GY5HSKJ5TX85",
+      "amount": 35749.07,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ABBA TECHNOLOGIES, INC.",
+      "recipient_id": "64aed219-e09c-477d-eac5-ba5795ea3731-C",
+      "uei": "J84GXV5ZKJK9",
+      "amount": 35134.19,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GOLDSIM TECHNOLOGY GROUP LLC",
+      "recipient_id": "e74659e3-c471-9a9c-5099-2fb18540e595-C",
+      "uei": "U8NKBSQ8MK78",
+      "amount": 34825.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TYLER TECHNOLOGIES, INC.",
+      "recipient_id": "a5388620-bb71-a6c2-30a2-e8a265ae6464-C",
+      "uei": "GKHLE5VNFMZ3",
+      "amount": 32605.01,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GATEWAY FAX SYSTEMS, INC.",
+      "recipient_id": "d0eb9fc6-56e1-dd07-175c-46441564e7a2-C",
+      "uei": "SWPJGJKSJ5G9",
+      "amount": 31500.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PERATON INC.",
+      "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C",
+      "uei": "ZBPQEJVECCT4",
+      "amount": 31491.02,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FEDEX CORP",
+      "recipient_id": "7e398cce-fc7f-0e3a-bcb8-abf5c067ccdb-C",
+      "uei": "D8YCU3XSC4V5",
+      "amount": 31335.63,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "UNIVERSITY OF TEXAS AT AUSTIN",
+      "recipient_id": "395e4a2c-bac8-c9f0-4271-75643a4de192-C",
+      "uei": "V6AFQPN18437",
+      "amount": 31229.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EDAC SYSTEMS INC",
+      "recipient_id": "fddacd66-8d4b-380e-43b2-13a56728021b-C",
+      "uei": "ELJKT2HM49Y4",
+      "amount": 30321.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WASHINGTON EXPRESS LLC",
+      "recipient_id": "6ef2a890-5bbb-8e0d-2214-635b49452a35-C",
+      "uei": "KC8VFRYBCKZ7",
+      "amount": 30000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LRP PUBLICATIONS, INC.",
+      "recipient_id": "2663806b-7c99-5432-1aef-86a2ad65e48a-C",
+      "uei": "UCMPFP9EH2R5",
+      "amount": 29540.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NATIONAL CAPITAL FLAG COMPANY, INCORPORATED",
+      "recipient_id": null,
+      "uei": "SUL2UKK1LN65",
+      "amount": 29014.92,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NIKKEI INC.",
+      "recipient_id": null,
+      "uei": "SM6ZUNMBRF55",
+      "amount": 28500.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MARK FUHRMANN",
+      "recipient_id": null,
+      "uei": "TA1JM3W47EL7",
+      "amount": 26400.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FISCALNOTE",
+      "recipient_id": "638f1db7-30aa-2d79-cc58-39754b3c748b-C",
+      "uei": "FJV4LU23PY16",
+      "amount": 25396.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RESCUE ONE TRAINING FOR LIFE INC",
+      "recipient_id": "78bb3922-e73e-2e7c-2144-9e908278a2ca-C",
+      "uei": "JWRKJ1SX6SK3",
+      "amount": 25000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EDWIN STEINMETZ ASSOCIATES LLC",
+      "recipient_id": null,
+      "uei": "N2MRQPCFZWB7",
+      "amount": 25000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NORTH AMERICAN TECHNICAL CENTER",
+      "recipient_id": null,
+      "uei": "U9EYCEEAEKG5",
+      "amount": 25000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KATOR PARKS & WEISER P LLC",
+      "recipient_id": null,
+      "uei": "WKPLZ3BHXMD3",
+      "amount": 25000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ASB SOLUTIONS LLC",
+      "recipient_id": null,
+      "uei": "VHRSZ3WG7893",
+      "amount": 24999.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FOCUS CAMERA LLC",
+      "recipient_id": null,
+      "uei": "ZXEPG9XJEYB3",
+      "amount": 24864.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BLOOMBERG LP",
+      "recipient_id": null,
+      "uei": "WS3JMF5PJX96",
+      "amount": 24863.84,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "HYATT HOTELS CORPORATION OF MARYLAND",
+      "recipient_id": null,
+      "uei": "EMDBKPF8P4C6",
+      "amount": 24285.11,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ADVANCED COMPUTER CONCEPTS, INC.",
+      "recipient_id": "72ca0d6d-bfb3-664d-fa88-47cacc8687d3-C",
+      "uei": "CGE8ABMZLZN9",
+      "amount": 23451.4,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CLASSIC MEDALLICS, INC.",
+      "recipient_id": null,
+      "uei": "J91BNLCPNG25",
+      "amount": 23154.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CHESAPEAKE LOCK & SAFE SERVICE CO.",
+      "recipient_id": "494229d6-d09f-17b2-e0f8-4c908c3d6658-C",
+      "uei": "HSMDGJ126F19",
+      "amount": 23000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "C R ELECTRICAL DISTRIBUTION SERVICES, INC.",
+      "recipient_id": "597d9a03-d8bb-7022-e7f3-111e89e67a2d-C",
+      "uei": "EEFGL571ATB8",
+      "amount": 22250.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE CRAWFORD GROUP INC",
+      "recipient_id": null,
+      "uei": "Q9AAJQY2C1M1",
+      "amount": 21600.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CRUX MOVE CONSULTING, INC.",
+      "recipient_id": null,
+      "uei": "GPJFYLQESC23",
+      "amount": 21462.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "UNITED PARCEL SERVICE CO.",
+      "recipient_id": "a8e90c7c-8175-41a5-b841-5b038f67a07d-C",
+      "uei": "YF8QFWJLNBV8",
+      "amount": 20000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CURTISS-WRIGHT FLOW CONTROL SERVICE, LLC",
+      "recipient_id": null,
+      "uei": "J9V9SJL4CW97",
+      "amount": 18900.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SCHIMANSKY, HELMUT",
+      "recipient_id": null,
+      "uei": "GFMHMBK3EV35",
+      "amount": 17500.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ANALYTIC AND COMPUTATIONAL RESEARCH, INC.",
+      "recipient_id": null,
+      "uei": "KNYNJNGLB8E7",
+      "amount": 17000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WINDOWS CATERING CO, INC",
+      "recipient_id": "bbaf0842-bc3a-289c-15c6-e894034b9e80-C",
+      "uei": "XDTQRLKC2TD4",
+      "amount": 15478.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KELLY & DEWITT INC",
+      "recipient_id": null,
+      "uei": "C1DKP8RHLX23",
+      "amount": 15000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MAXAIR MECHANICAL LLC",
+      "recipient_id": null,
+      "uei": "L5YLCQ7K9154",
+      "amount": 14832.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "HEXAGON AKTIEBOLAG",
+      "recipient_id": null,
+      "uei": "NT2BUC9EN2N1",
+      "amount": 14525.3,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ALDEVRA LLC",
+      "recipient_id": null,
+      "uei": "MVQ7WQUQMMK5",
+      "amount": 14002.06,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EAB GLOBAL, INC.",
+      "recipient_id": null,
+      "uei": "T4KLXKKLHXA1",
+      "amount": 14000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CERIFI LLC",
+      "recipient_id": null,
+      "uei": "G6QNJGS2FL98",
+      "amount": 13985.76,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INTERACTIVE COMMUNICATIONS SOLUTIONS GROUP, INC.",
+      "recipient_id": "9ca5023a-ea19-ad79-85bd-072ffddfa51c-C",
+      "uei": "Y3JVNNLSEML9",
+      "amount": 12587.5,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CLARIVATE PLC",
+      "recipient_id": null,
+      "uei": "GUMLELLJ6193",
+      "amount": 12283.44,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LOW-LEVEL RADIOACTIVE WASTE FORUM",
+      "recipient_id": null,
+      "uei": "H5DYA62WQGN5",
+      "amount": 12000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COLOSSAL CONTRACTING LLC",
+      "recipient_id": "decd8e4d-0c57-0c5c-0a05-c76dce02e356-C",
+      "uei": "F4M9NB1HD785",
+      "amount": 11523.3,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TUTTLE M & ASSOCIATES",
+      "recipient_id": null,
+      "uei": "V38AG47YKJE5",
+      "amount": 10214.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CHARTER COMMUNICATIONS OPERATING LLC",
+      "recipient_id": null,
+      "uei": "MX16CA896HK5",
+      "amount": 10000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LAZER CARTRIDGES PLUS, L.L.C.",
+      "recipient_id": null,
+      "uei": "ZHHEY7YZB2M3",
+      "amount": 9789.96,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COMCAST GOVERNMENT SERVICES LLC",
+      "recipient_id": null,
+      "uei": "ZEYLYJQ1R287",
+      "amount": 9324.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RADIATION SAFETY & CONTROL SERVICES, INC.",
+      "recipient_id": null,
+      "uei": "FSMFZMUR2EE1",
+      "amount": 9285.4,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WHITING DIALYSIS SERVICES, LLC",
+      "recipient_id": null,
+      "uei": "HLZKSHF4S721",
+      "amount": 7584.48,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "XEROX CORPORATION",
+      "recipient_id": "08e988e9-8273-0e51-1766-8b60ceda616e-C",
+      "uei": "EFMFNAELHYR5",
+      "amount": 6881.4,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ALTAGAS LIMITED",
+      "recipient_id": null,
+      "uei": "SETDAPENNLC5",
+      "amount": 6000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "HUMAN SYNERGISTICS INC",
+      "recipient_id": null,
+      "uei": "L318YP4TXM27",
+      "amount": 5430.9,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GHIOCEL PREDICTIVE TECHNOLOGIES, INC.",
+      "recipient_id": null,
+      "uei": "PN8UUMJCB3L4",
+      "amount": 4983.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "entity_id": "contractor_34d08ff0e466",
+      "canonical_name": "STEWART AND STEVENSON POWER PRODUCTS LLC",
+      "raw_names": [
+        "STEWART & STEVENSON POWER PRODUCTS LLC"
+      ],
+      "name": "STEWART AND STEVENSON POWER PRODUCTS LLC",
+      "recipient_id": null,
+      "uei": null,
+      "amount": 4946.870000000001,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "nrc"
+      ]
+    },
+    {
+      "name": "VERIZON COMMUNICATIONS INC",
+      "recipient_id": null,
+      "uei": "KLVFB6J1M377",
+      "amount": 4551.41,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MIND YOUR BUSINESS INC",
+      "recipient_id": "5b172bfb-b6f8-831e-df01-fc55e9112117-C",
+      "uei": "L7LDWNNQ85Q1",
+      "amount": 4360.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TURNING POINT GLOBAL SOLUTIONS LLC",
+      "recipient_id": null,
+      "uei": "Y147EJB7BM56",
+      "amount": 4000.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FRONTIER COMMUNICATIONS PARENT, INC",
+      "recipient_id": null,
+      "uei": "WFMMQPB5J8E8",
+      "amount": 3899.3,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "PRIME ELECTRIC LLC",
+      "recipient_id": null,
+      "uei": "C6DTHV4KJTX5",
+      "amount": 3650.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DRUGPAK LLC",
+      "recipient_id": null,
+      "uei": "NSNEY1RABJJ4",
+      "amount": 3473.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OCLC, INC",
+      "recipient_id": null,
+      "uei": "F2CMCKN6DAD7",
+      "amount": 3125.28,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LAURUS SYSTEMS INC",
+      "recipient_id": null,
+      "uei": "R393G7785KH5",
+      "amount": 2963.66,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WINDSTREAM NEBRASKA INC",
+      "recipient_id": null,
+      "uei": "EL39N7FDRMB4",
+      "amount": 2500.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OPTIVOR TECHNOLOGIES, LLC",
+      "recipient_id": null,
+      "uei": "EYHLE7YTGF55",
+      "amount": 2268.09,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FIDIUM HOLDINGS, LLC",
+      "recipient_id": null,
+      "uei": "TMTCNB1NCMV4",
+      "amount": 2072.71,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ILLINOIS DEPARTMENT OF INNOVATION & TECHNOLOGY",
+      "recipient_id": null,
+      "uei": "KENEHCVQPTS9",
+      "amount": 1884.8,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WHITAKER BROTHERS BUSINESS MACHINES, INC.",
+      "recipient_id": null,
+      "uei": "ML8DSMWSCQF8",
+      "amount": 1794.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "OMNI BUSINESS SYSTEMS, INC",
+      "recipient_id": "2f361be3-e867-8d58-b468-aec1997fd001-C",
+      "uei": "MASMNFMUFRV3",
+      "amount": 1500.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CX INTERNATIONAL, INC",
+      "recipient_id": null,
+      "uei": "M6KPBNE5WG85",
+      "amount": 275.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CENTROID PIC INC",
+      "recipient_id": null,
+      "uei": "ZHMGJ9EC59G8",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PUBLIC SERVICES INTERNATIONAL",
+      "recipient_id": null,
+      "uei": "SP7GLQAK9V87",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MONTEREY TECHNOLOGIES INC",
+      "recipient_id": null,
+      "uei": "FFNYP46C9E57",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RAYE IT CONSULTING LLC",
+      "recipient_id": "0f9561c1-ae0b-8852-00d1-8c9849d2acb2-C",
+      "uei": "DJ1XMJA2Z158",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AQIWO, INC.",
+      "recipient_id": null,
+      "uei": "NHVWD249RSY5",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WERRES CORPORATION",
+      "recipient_id": null,
+      "uei": "N8CCMQ19MMM5",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PATRIOT SHREDDING INC",
+      "recipient_id": null,
+      "uei": "WB2FFYJBL4M4",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PURDUE UNIVERSITY",
+      "recipient_id": null,
+      "uei": "YRXVL4JYCEF5",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ALLIUM US HOLDING LLC",
+      "recipient_id": null,
+      "uei": "CUX7BNW8J445",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CROWE LLP",
+      "recipient_id": "62f647e3-9bf0-3376-a3f2-e288c325a9a7-C",
+      "uei": "NU9THK1C1S85",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MCMASTER UNIVERSITY",
+      "recipient_id": null,
+      "uei": "Q7EMP68DMNM5",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KLC NETWORK SERVICES, INC.",
+      "recipient_id": null,
+      "uei": "D1NZDCKF69R3",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CAPITAL SHREDDER CORP",
+      "recipient_id": null,
+      "uei": "G1P3Y1BDMHU5",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FEEA CHILDCARE SERVICES, INC.",
+      "recipient_id": null,
+      "uei": "ULBMMQGLNBY6",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TD INDUSTRIES INC",
+      "recipient_id": null,
+      "uei": "D8JMJ5RPLNP5",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE GEORGE MASON UNIVERSITY INSTRUCTIONAL FOUNDATION, INC.",
+      "recipient_id": null,
+      "uei": "H4NRWLFCDF43",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COMSOL AB",
+      "recipient_id": null,
+      "uei": "CCFKZM18KTB3",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SPHERE OF INFLUENCE INC",
+      "recipient_id": null,
+      "uei": "LDQAKL4UDN27",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "S&P GLOBAL INC.",
+      "recipient_id": null,
+      "uei": "KQ8HAWRKG8F1",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "RECOVERY POINT SYSTEMS INC",
+      "recipient_id": null,
+      "uei": "MGNJKQNHL7U7",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ELSEVIER B.V.",
+      "recipient_id": "e31a62d4-da4f-10e2-fb37-801942dbcab0-C",
+      "uei": "V1BLMWD5MTR1",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ITZKOWITZ MARVIN",
+      "recipient_id": null,
+      "uei": "N43BPH4ERHM8",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ALL THINGS CREATIVE LLC",
+      "recipient_id": null,
+      "uei": "NYV6GJJ2LF16",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "VECRA, INC.",
+      "recipient_id": null,
+      "uei": "Y3D4S8Q9WDH9",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KEMA POWERTEST LLC",
+      "recipient_id": null,
+      "uei": "M6MGEMJPY3C1",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PORTWOOD DIGITAL, LLC",
+      "recipient_id": null,
+      "uei": "G4N7V7BKPTN9",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ANACAPA MICRO PRODUCTS INC",
+      "recipient_id": "a7060a5f-e8f7-e482-ceb4-e7f97a3ed5cb-C",
+      "uei": "G4KBU34DLL95",
+      "amount": -0.04,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ASSA ABLOY INC.",
+      "recipient_id": null,
+      "uei": "G1GGE2E99HX6",
+      "amount": -0.09,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "L3HARRIS TECHNOLOGIES, INC",
+      "recipient_id": "ff82f82d-0b7f-0534-6465-02811ca0e11a-C",
+      "uei": "SJULQDJ8NZU7",
+      "amount": -0.11,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "REDCOM LABORATORIES, INC.",
+      "recipient_id": null,
+      "uei": "E5JFJHPYTEM3",
+      "amount": -0.22,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "UNIVERSITY OF CALIFORNIA, SANTA BARBARA",
+      "recipient_id": null,
+      "uei": "G9QBQDH39DF4",
+      "amount": -1.11,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FRANKLIN COVEY CO",
+      "recipient_id": null,
+      "uei": "CZ6CF95UZ8J1",
+      "amount": -2.52,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "INSIGHT, INC",
+      "recipient_id": null,
+      "uei": "YNHKC9SDFWB3",
+      "amount": -4.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FLO-2D SOFTWARE, INC",
+      "recipient_id": null,
+      "uei": "S7HKEXK9AUG3",
+      "amount": -4.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NV5 GLOBAL, INC.",
+      "recipient_id": null,
+      "uei": "HK7JHMM3TG85",
+      "amount": -23.06,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CHANGE CATALYSTS, LLC",
+      "recipient_id": null,
+      "uei": "X84UNURX3AM4",
+      "amount": -32.97,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "WINDSTREAM OHIO, LLC",
+      "recipient_id": null,
+      "uei": "ZPPAJEJ2T4Z7",
+      "amount": -94.86,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "T-MOBILE USA, INC.",
+      "recipient_id": "9ca06d06-287d-7bc5-0748-b773d09f12eb-C",
+      "uei": "ZVW2T2CCG7V9",
+      "amount": -114.65,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "THE REGULATORY GROUP INC.",
+      "recipient_id": null,
+      "uei": "P7BMB2GHNM75",
+      "amount": -153.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KINGDOM TELEPHONE COMPANY",
+      "recipient_id": null,
+      "uei": "MH5HZMMLADE8",
+      "amount": -422.5,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KONICA MINOLTA BUSINESS SOLUTIONS U.S.A, INC.",
+      "recipient_id": null,
+      "uei": "QKYFZQL5VZ32",
+      "amount": -949.44,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "A1 SHREDDING AND RECYCLING, INCORPORATED",
+      "recipient_id": null,
+      "uei": "F438NM4WN673",
+      "amount": -1280.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COMCAST CORPORATION",
+      "recipient_id": null,
+      "uei": "MXCKZFL45X83",
+      "amount": -1299.49,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "entity_id": "contractor_60206a53335b",
+      "canonical_name": "EXPERIAN INFORMATION SOLUTIONS INC",
+      "raw_names": [
+        "EXPERIAN INFORMATION SOLUTIONS, INC.",
+        "EXPERIAN INFORMATION SOLUTIONS INC"
+      ],
+      "name": "EXPERIAN INFORMATION SOLUTIONS INC",
+      "recipient_id": null,
+      "uei": null,
+      "amount": -2315.66,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "nrc"
+      ]
+    },
+    {
+      "name": "FRONTIER COMMUNICATIONS CORPORATION",
+      "recipient_id": null,
+      "uei": "C1A7BSV79CU9",
+      "amount": -2610.59,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "DEVA & ASSOCIATES PC",
+      "recipient_id": null,
+      "uei": "MVM9BNL4BUU1",
+      "amount": -2773.12,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LUMEN TECHNOLOGIES, INC",
+      "recipient_id": null,
+      "uei": "FP3BYCCPHDN3",
+      "amount": -3465.85,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 3
+    },
+    {
+      "name": "CORESPHERE, LLC",
+      "recipient_id": null,
+      "uei": "U7QGJ84HBNA7",
+      "amount": -3480.36,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GRANITE TELECOMMUNICATIONS, LLC",
+      "recipient_id": null,
+      "uei": "XZ4ZUPC1LAK3",
+      "amount": -4587.76,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "KATHLEEN JONES SPILKER",
+      "recipient_id": null,
+      "uei": "Y4KQQFMB9LQ1",
+      "amount": -4800.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ARCTIC SLOPE REGIONAL CORPORATION",
+      "recipient_id": null,
+      "uei": "CY16XXPHX213",
+      "amount": -5111.75,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FIRE RISK MANAGEMENT, INC",
+      "recipient_id": null,
+      "uei": "SGK8SLJTE314",
+      "amount": -6054.48,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CONTRACTING RESOURCES GROUP, INC",
+      "recipient_id": "33e14041-5365-92a7-4e5f-4d555feba271-C",
+      "uei": "ZYPAV7AXME58",
+      "amount": -6504.56,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ADVANCED ENGINEERING SERVICES LLC",
+      "recipient_id": null,
+      "uei": "NLBGLYEPSGL8",
+      "amount": -8083.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "PORTLAND CEMENT ASSOCIATION",
+      "recipient_id": null,
+      "uei": "DBJZT4LG1QM7",
+      "amount": -8229.15,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "IP-PLUS CONSULTING, INC.",
+      "recipient_id": null,
+      "uei": "UKA9K7U41MM8",
+      "amount": -10074.1,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BM15 - WESTWOOD OF LISLE LLC",
+      "recipient_id": null,
+      "uei": "UVLAJ2DSEA63",
+      "amount": -11420.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ARROW ELECTRONICS, INC.",
+      "recipient_id": "7f53dbf6-41f8-4365-aba5-78e4719f772e-C",
+      "uei": "YA36Z8R2H4T4",
+      "amount": -11715.5,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei",
+      "masks_children": 2
+    },
+    {
+      "name": "MAM LLC",
+      "recipient_id": null,
+      "uei": "W8D6PEA1RPJ8",
+      "amount": -11752.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GREENE STREET COMMUNICATIONS LLC",
+      "recipient_id": null,
+      "uei": "PHRFBVMXCJD4",
+      "amount": -13021.73,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DECISIONPOINT CORPORATION",
+      "recipient_id": "807c0632-7830-78d2-115e-4eea2a9069d9-C",
+      "uei": "GPASKFTTVQL9",
+      "amount": -16213.02,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FELLOWS CORPORATE CONSORTIUM LLC",
+      "recipient_id": null,
+      "uei": "NHQCE91UMZG7",
+      "amount": -23122.8,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GOVSMART, INC.",
+      "recipient_id": "a4ce814d-f601-2150-98bf-6f203db0ea2f-C",
+      "uei": "DJACUETFQUL8",
+      "amount": -23397.57,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ADNET ACCOUNTNET, INC",
+      "recipient_id": null,
+      "uei": "Q6GQKUUKRDS7",
+      "amount": -27304.37,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CAVALIER TELEPHONE, L.L.C.",
+      "recipient_id": null,
+      "uei": "J1ACL2JMJ7K5",
+      "amount": -30342.47,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DH TECHNOLOGIES, INC.",
+      "recipient_id": "3b8298c2-5bfd-7fc4-bb07-ad4c20d92543-C",
+      "uei": "NKC2AB3ESFP5",
+      "amount": -31840.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "DIGITAL MANAGEMENT LLC",
+      "recipient_id": "5da48da9-52e2-68fc-383f-bb500b230e4e-C",
+      "uei": "EMACGJ3EEAT5",
+      "amount": -36911.92,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "COUNTERTRADE PRODUCTS, INC.",
+      "recipient_id": "99253b24-712b-034b-e1a4-77c8e86b4b5b-C",
+      "uei": "CN4KSKX2UQY5",
+      "amount": -38657.28,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EMPLOYMENT LEARNING INNOVATIONS INC",
+      "recipient_id": null,
+      "uei": "M9QCVFLQB637",
+      "amount": -39709.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "VIAVI SOLUTIONSLLC",
+      "recipient_id": null,
+      "uei": "HGTAJ2L7ZRG9",
+      "amount": -47700.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BRENDAN STANTON INC",
+      "recipient_id": null,
+      "uei": "HC4MKA8SEFD4",
+      "amount": -64059.97,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CORPORATE INTERIORS INC",
+      "recipient_id": "5b4aa8c1-1572-894c-b793-0de08c132004-C",
+      "uei": "XZ9TJMNFMVH8",
+      "amount": -72465.1,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "EVOLUTION MANAGEMENT INC.",
+      "recipient_id": null,
+      "uei": "L5PZKEHK56F7",
+      "amount": -73041.98,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AE WORKS LTD",
+      "recipient_id": null,
+      "uei": "S4QMN9YLJ866",
+      "amount": -125603.72,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "APPLIED PROGRAMMING TECHNOLOGY INC",
+      "recipient_id": null,
+      "uei": "YMH7N7LF9MX7",
+      "amount": -138870.9,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TOWER FACILITY MANAGEMENT, LLC",
+      "recipient_id": null,
+      "uei": "LMZ5XKL4L8M5",
+      "amount": -215975.47,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CHENEGA LOGISTICS, LLC",
+      "recipient_id": null,
+      "uei": "EDG8CCZ57L68",
+      "amount": -234595.02,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "consolidation": "usaspending-parent-uei"
+    }
+  ],
+  "raw_fetched": 364,
+  "totalResults": 360,
+  "fetchedAt": "2026-10-04T12:03:16.341250",
+  "cached": false,
+  "entity_resolution_applied": true
+}

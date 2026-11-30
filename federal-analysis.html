@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Monitor How Federal Government Agencies Are Changing | FORM</title>
+    <meta name="description" content="This overview covers high-level staff, political appointees, and contract data at the major federal government agencies, with each figure drawn from a named government record."/>
+
+    <link rel="stylesheet" href="/css/tailwind.min.css">
+
+    <script src="/js/vendor/chart.umd.min.js"></script>
+    <script src="/js/chart-defaults.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css?v=20260719h"/>
+    <link rel="stylesheet" href="css/covid-theme.css"/>
+    <link rel="stylesheet" href="css/bulletin-system.css?v=20260809d"/>
+    <link rel="stylesheet" href="css/overview.css"/>
+    <link rel="stylesheet" href="css/spending-ledger.css"/>
+    <link rel="stylesheet" href="css/provenance-badges.css"/>
+    <link rel="stylesheet" href="css/working-provenance.css"/>
+    <link rel="stylesheet" href="/css/glossary.css?v=20260807"/>
+
+    <script src="/js/site-config.js"></script>
+    <script src="/js/shared/error-state-manager.js"></script>
+</head>
+<body class="covid-theme">
+    <a href="#main-content" class="absolute -top-full left-4 z-[100] rounded bg-nsf-navy px-4 py-2 text-white transition-all focus:top-4 focus:outline-none focus:ring-2 focus:ring-blue-500" aria-label="Skip to main content">
+        Skip to content
+    </a>
+
+    <header class="site-header"></header>
+    <script src="/js/components/site-header.js"></script>
+
+    <section class="hero hero-landing">
+        <div class="container">
+            <h1>Monitor How Federal Government Agencies Are Changing</h1>
+            <p class="hero-what">This overview covers high-level staff, political appointees, and contract data at the major federal government agencies, with each figure drawn from a named government record.</p>
+        </div>
+    </section>
+
+    <main id="main-content">
+        <div class="container">
+
+            <section class="content-section" id="chart-section">
+                <h2 class="section-title" id="chart-title">Workforce Changes</h2>
+                <p style="font-size: 14px; color: var(--text-muted); margin-top: 4px;">The federal government includes 24 major federal departments and agencies as defined by the Chief Financial Officers Act of 1990 (CFO Act). There are many smaller independent agencies not covered by the CFO Act, <span id="workforce-other-note">six of which are included in this data.</span> One major agency, the Department of Defense, is split below into its Army, Navy, Air Force, and Defense-wide components. The data below, pulled from the Office of Personnel Management FedScope shows headcount changes to the federal workforce from January 2025 to <span id="workforce-through-month">August 2026</span>.</p>
+
+                <div id="view-selector" style="margin-top: 16px;">
+                    <div class="view-tabs">
+                        <button class="view-tab" data-view="category">By Category</button>
+                        <button class="view-tab" data-view="severity">Magnitude of Change</button>
+                        <button class="view-tab" data-view="top-reductions">Largest Reductions (%)</button>
+                        <button class="view-tab" data-view="top-cuts">Largest Reductions (Total)</button>
+                        <button class="view-tab active" data-view="all">All Agencies</button>
+                    </div>
+                    <div class="mt-4">
+                        <input type="text" id="search-input"
+                               placeholder="Search agencies..."
+                               style="width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-size: 15px;"/>
+                    </div>
+                </div>
+
+                <div style="position: relative; height: 400px; margin-top: 24px;">
+                    <canvas id="workforce-chart"></canvas>
+                </div>
+                <p class="bulletin-source-note">Source: OPM FedScope (January 2025 and August 2026).</p>
+
+                <p style="font-size: 12px; color: var(--text-muted); line-height: 1.5; margin-top: 12px;">Workforce figures come from OPM's FedScope, which counts civilian Executive Branch employees and excludes uniformed military personnel. OPM does not collect data on several agencies and groups, including the U.S. Postal Service, the CIA, NSA, DIA, NGA and ODNI, the Tennessee Valley Authority, the Federal Reserve Board of Governors, contractors, and non-appropriated fund employees; the judicial branch is excluded entirely and only eight legislative-branch entities are included. Two exclusions matter most for the State Department: OPM has not received data on Foreign Service personnel since March 2006, and foreign nationals employed overseas are excluded, so the State figure reflects Civil Service employees only and is far below State's total headcount.</p>
+            </section>
+
+            <section id="data-display" style="margin-top: 16px; display: none;">
+                <button id="data-display-toggle"
+                        style="display: flex; align-items: center; gap: 8px; padding: 10px 16px; background: #f3f4f6; border: 1px solid #d1d5db; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 500; color: #374151; width: 100%; justify-content: center; transition: background 0.15s;">
+                    <span id="data-display-toggle-label">Show agency details</span>
+                    <svg id="data-display-chevron" style="width: 18px; height: 18px; transition: transform 0.2s;" viewBox="0 0 24 24">
+                        <path fill="currentColor" d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                    </svg>
+                </button>
+                <div id="data-display-content" style="display: none; margin-top: 16px;">
+                    <h2 class="section-title" id="data-title" style="margin-bottom: 24px;">Data View</h2>
+                    <div id="data-content">
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section" id="plum-book-section" style="margin-top: 32px;">
+                <h3 class="section-title" style="margin-bottom: 4px;">Political Appointments (Plum Book)</h3>
+                <p style="font-size: 13px; color: #6b7280; margin-bottom: 16px;">
+                    Senior positions listed by the Office of Personnel Management, including presidential appointees, other political appointees and career senior executives. Shown for <span id="plum-agency-count">24</span> CFO Act agencies.
+                    Current data as retrieved September 29, 2026; the Jan 2025 baseline is derived from OPM's Biden-administration PLUM archive (positions with an incumbent at the end of the term plus listed vacancies). All figures count unique positions, one per bureau and title, since OPM's export carries one row per incumbency (revised August 26, 2026).
+                </p>
+                <p id="plum-coverage-note" hidden style="font-size: 13px; color: #6b7280; margin: -8px 0 16px;"></p>
+                <div class="chart-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+                    <div style="background: white; border-radius: 8px; padding: 16px;">
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 4px;">Vacancy Rate by Agency</h4>
+                        <p style="font-size: 12px; color: #6b7280; margin-bottom: 12px;">Share of the positions OPM lists for each agency that are vacant. The list covers career appointments (code CA) as well as political ones; hover a bar for the split. Schedule C positions cease to exist when vacated, so they rarely count as vacant. The rate counts open listed positions, not departures.</p>
+                        <div style="height: 400px;"><canvas id="plum-vacancy-chart"></canvas></div>
+                        <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026.</p>
+                    </div>
+                    <div style="background: white; border-radius: 8px; padding: 16px;">
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Position Changes (Jan 2025 vs Jul 2026)</h4>
+                        <div style="height: 400px;"><canvas id="plum-changes-chart"></canvas></div>
+                        <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026; January 2025 from OPM's archive of the prior administration's list.</p>
+                    </div>
+                </div>
+                <div class="chart-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 24px;">
+                    <div style="background: white; border-radius: 8px; padding: 16px;">
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Appointment Type Shifts</h4>
+                        <div style="height: 400px;"><canvas id="plum-types-chart"></canvas></div>
+                        <p style="font-size: 12px; color: #6b7280; margin: 8px 0 0;">Political means presidential appointees (with or without Senate confirmation), Schedule C and other noncareer appointments. Career means career appointments and positions excepted by statute. Codes as defined by the Office of Personnel Management.</p>
+                        <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026; January 2025 from OPM's archive of the prior administration's list.</p>
+                    </div>
+                    <div style="background: white; border-radius: 8px; padding: 16px;">
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Vacancy Rate vs Headcount Change</h4>
+                        <div style="height: 400px;"><canvas id="plum-scatter-chart"></canvas></div>
+                        <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026; January 2025 from OPM's archive of the prior administration's list.</p>
+                    </div>
+                </div>
+                <p class="bulletin-source-note">
+                    Note: OPM's Plum Book directory is a live system, so these figures reflect the retrieval date, September 29, 2026, not an OPM-stamped snapshot. The Jan 2025 baseline is derived from OPM's prior-administration PLUM archive: positions held at the end of the term plus listed vacancies, counted as unique positions.
+                </p>
+            </section>
+
+            <section class="content-section" id="contract-landscape-section" style="margin-top: 32px;">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                    <h3 class="section-title" style="margin-bottom: 0;">Contract Landscape (All Agencies)</h3>
+                    <div style="display: flex; gap: 4px; background: #f3f4f6; border-radius: 6px; padding: 2px;">
+                        <button class="bubble-toggle" data-view="categories">By Category</button>
+                        <button class="bubble-toggle" data-view="contractors">By Contractor</button>
+                    </div>
+                </div>
+                <p style="font-size: 14px; color: var(--text-muted); margin: 0 0 8px;">The federal government procures goods and services from private companies through competitive bidding every year. Hundreds of billions of dollars are awarded each year, and the awards are publicly tracked through sources like <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USASpending.gov</a>.</p>
+                <div style="background: white; border-radius: 8px; padding: 16px;">
+                    <div id="packed-bubble-container" style="width: 100%; height: 500px;"></div>
+                </div>
+                <p class="bulletin-source-note">Source: <a href="https://www.usaspending.gov/" target="_blank" rel="noopener noreferrer">USASpending.gov</a> (<span id="packed-bubble-year">FY2025</span>).</p>
+                <p id="packed-bubble-summary" style="font-size: 12px; color: #6b7280; margin-top: 8px;"></p>
+            </section>
+
+
+
+
+
+        </div>
+
+        <section class="content-section" style="margin-top: 48px; margin-bottom: 32px;">
+            <div class="container">
+                <h2 class="section-title" style="margin-bottom: 24px;">Go Deeper</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+                    <a href="/workforce-changes.html" style="text-decoration: none; color: inherit;">
+                        <div style="background: white; border-radius: 8px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid var(--border); transition: box-shadow 0.2s;">
+                            <h3 style="font-size: 18px; font-weight: 600; color: var(--navy); margin-bottom: 8px;">Workforce</h3>
+                            <p style="font-size: 14px; color: var(--text-muted); margin: 0;">Agency-level workforce changes from OPM FedScope, through August 2026</p>
+                        </div>
+                    </a>
+                    <a href="/state-plum.html" style="text-decoration: none; color: inherit;">
+                        <div style="background: white; border-radius: 8px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid var(--border); transition: box-shadow 0.2s;">
+                            <h3 style="font-size: 18px; font-weight: 600; color: var(--navy); margin-bottom: 8px;">Appointees</h3>
+                            <p style="font-size: 14px; color: var(--text-muted); margin: 0;">Bureau-level political and career appointment positions from OPM Plum Book data</p>
+                        </div>
+                    </a>
+                    <a href="/spending.html" style="text-decoration: none; color: inherit;">
+                        <div style="background: white; border-radius: 8px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid var(--border); transition: box-shadow 0.2s;">
+                            <h3 style="font-size: 18px; font-weight: 600; color: var(--navy); margin-bottom: 8px;">Contracting</h3>
+                            <p style="font-size: 14px; color: var(--text-muted); margin: 0;">Federal contract spending across major agencies from USASpending.gov, FY2024 and FY2025</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer"></footer>
+    <script src="/js/components/site-footer.js"></script>
+
+
+    <script src="js/components/working-provenance-system.js"></script>
+
+    <script src="js/contractor-trends.js"></script>
+    <script src="js/access-control.js"></script>
+    <script src="js/axis-format.js"></script>
+    <script type="module" src="js/federal-charts.js"></script>
+    <script src="/js/shared/workforce-grouping.js"></script>
+    <script src="js/federal-app.js?v=20261009a"></script>
+    <script src="js/spending-display.js"></script>
+    <script src="js/contract-display.js?v=20260808"></script>
+    <script src="js/packed-bubbles.js?v=20260719h"></script>
+    <script src="/js/shared/cfo-act.js"></script>
+    <script src="/js/components/coverage-note.js"></script>
+    <script src="js/plum-charts.js?v=20261004"></script>
+
+    <script>window.enableSVGObserver = true;</script>
+    <script src="js/svg-sizing-fix.js"></script>
+
+    <script>
+        // (Removed 2026-08-27, TDY.74 item 5: a provenance block that required
+        // initializeContractorProvenance and window.tscOntology, which live in
+        // scripts this page never loads (js/examples/provenance-integration.js,
+        // js/components/provenance-ontology.js). Its guard always returned early,
+        // so the only effect was a console error on every load. The working
+        // provenance block below is the live one; the page now loads
+        // working-provenance-system.js, which actually defines
+        // setupPageProvenance, instead of working-provenance.js, which does not
+        // and threw a pageerror.)
+
+        // Initialize working provenance for federal analysis page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Wait for charts to render, then add working badges
+            setTimeout(() => {
+                console.log('Setting up working provenance system for federal-analysis page...');
+
+                const chartMappings = [
+                    { containerId: 'workforce-chart', factId: 'federal_workforce_total' },
+                    { containerId: 'plum-vacancy-chart', factId: 'plum_agencies_tracked' },
+                    { containerId: 'plum-changes-chart', factId: 'plum_agencies_tracked' }
+                ];
+
+                if (window.WorkingProvenance) {
+                    window.WorkingProvenance.setupPageProvenance('federal-analysis', chartMappings);
+                } else {
+                    console.warn('WorkingProvenance not available');
+                }
+
+            }, 4000); // Wait longer than the old system
+        });
+    </script>
+
+
+    <script src="/js/components/glossary.js?v=20260807" defer></script>
+    <script src="js/mobile-nav.js?v=20260809"></script>
+</body>
+</html>

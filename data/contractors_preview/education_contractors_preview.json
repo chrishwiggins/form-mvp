@@ -1,0 +1,83 @@
+{
+  "agency": "education",
+  "agency_name": "Department of Education",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "NELNET SERVICING LLC",
+      "recipient_id": null,
+      "amount": 407359351.66,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ACCENTURE FEDERAL SERVICES LLC",
+      "recipient_id": null,
+      "amount": 293199489.98,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MAXIMUS EDUCATION LLC",
+      "recipient_id": null,
+      "amount": 270700628.9,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MISSOURI HIGHER EDUCATION LOAN AUTHORITY",
+      "recipient_id": null,
+      "amount": 224613038.07,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "EDFINANCIAL SERVICES LLC",
+      "recipient_id": null,
+      "amount": 185542191.78,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MAXIMUS FEDERAL SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 137806272.87,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "WESTAT, INC.",
+      "recipient_id": null,
+      "amount": 123501523.52,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "recipient_id": null,
+      "amount": 92736365.4,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+      "recipient_id": null,
+      "amount": 91577168.02,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL SCIENCES",
+      "recipient_id": null,
+      "amount": 70580368.56,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:53:36.228153",
+  "cached": false
+}

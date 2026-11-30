@@ -1,0 +1,183 @@
+{
+  "agency": "hud",
+  "agency_name": "Department of Housing and Urban Development",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "entity_id": "contractor_85832fa139e8",
+      "canonical_name": "CARRINGTON MORTGAGE SERVICES LLC",
+      "raw_names": [
+        "CARRINGTON MORTGAGE SERVICES LLC"
+      ],
+      "name": "CARRINGTON MORTGAGE SERVICES LLC",
+      "recipient_id": null,
+      "uei": "F4MUQB9W8KS9",
+      "amount": 731003449.69,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_7c970b99aad7",
+      "canonical_name": "PERATON ENTERPRISE SOLUTIONS LLC",
+      "raw_names": [
+        "PERATON ENTERPRISE SOLUTIONS LLC"
+      ],
+      "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+      "recipient_id": null,
+      "uei": "MBSRAWAQ9559",
+      "amount": 60045778.11,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_e150042134b0",
+      "canonical_name": "SELENE FINANCE LP",
+      "raw_names": [
+        "SELENE FINANCE LP"
+      ],
+      "name": "SELENE FINANCE LP",
+      "recipient_id": null,
+      "uei": "C49UPCEKSDK1",
+      "amount": 58805968.49,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_f5d1251cc91e",
+      "canonical_name": "COMPU LINK CORP",
+      "raw_names": [
+        "COMPU-LINK CORP"
+      ],
+      "name": "COMPU LINK CORP",
+      "recipient_id": null,
+      "uei": "X3YNUCZD67A6",
+      "amount": 57304206.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_2e4782e318aa",
+      "canonical_name": "24 ASSET MANAGEMENT CORP",
+      "raw_names": [
+        "24 ASSET MANAGEMENT CORP"
+      ],
+      "name": "24 ASSET MANAGEMENT CORP",
+      "recipient_id": null,
+      "uei": "URM8YYHQMLG3",
+      "amount": 51045736.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_4419ffb3bb16",
+      "canonical_name": "MINBURN TECHNOLOGY GROUP LLC",
+      "raw_names": [
+        "MINBURN TECHNOLOGY GROUP, LLC"
+      ],
+      "name": "MINBURN TECHNOLOGY GROUP LLC",
+      "recipient_id": null,
+      "uei": "WN8JFVZTBCA5",
+      "amount": 42270995.04,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_29da7e3da7b9",
+      "canonical_name": "RAINE AND COMPANY LLC",
+      "raw_names": [
+        "RAINE & COMPANY, LLC"
+      ],
+      "name": "RAINE AND COMPANY LLC",
+      "recipient_id": null,
+      "uei": "WNCDANULC217",
+      "amount": 40266205.91,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_fbbcefb16802",
+      "canonical_name": "LEIDOS INC",
+      "raw_names": [
+        "LEIDOS, INC."
+      ],
+      "name": "LEIDOS INC",
+      "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
+      "uei": "UE9QJD4KK1L6",
+      "amount": 39695972.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_98c2973d1f29",
+      "canonical_name": "AT AND T ENTERPRISES LLC",
+      "raw_names": [
+        "AT&T ENTERPRISES, LLC"
+      ],
+      "name": "AT AND T ENTERPRISES LLC",
+      "recipient_id": null,
+      "uei": null,
+      "amount": 33791703.55,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    },
+    {
+      "entity_id": "contractor_196074c896f6",
+      "canonical_name": "J G M PROPERTY GROUP INC",
+      "raw_names": [
+        "J G M PROPERTY GROUP, INC."
+      ],
+      "name": "J G M PROPERTY GROUP INC",
+      "recipient_id": null,
+      "uei": "GVPGHMVV3HV3",
+      "amount": 32056966.0,
+      "contracts": 0,
+      "fiscal_year": 2024,
+      "confidence_score": 1.0,
+      "agencies": [
+        "hud"
+      ]
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 431,
+  "is_preview": true,
+  "preview_of": 431,
+  "fetchedAt": "2026-10-04T22:20:29.679433",
+  "cached": false
+}

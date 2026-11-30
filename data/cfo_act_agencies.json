@@ -1,0 +1,223 @@
+{
+  "version": "1.0",
+  "updated": "2026-10-04",
+  "description": "The 24 CFO Act agencies, the one canonical agency set for every MVP page (PI decision 2026-09-30; plan in [internal note, not in this copy]). Hand-kept. Browser copy is generated: uv run python3 [internal script, not in this copy] (writes js/shared/cfo-act.js). Drift test: tests/unit/data/cfo-act-agencies.test.js.",
+  "authority": {
+    "citation": "31 U.S.C. 901(b)",
+    "url": "https://www.law.cornell.edu/uscode/text/31/901",
+    "note": "agencies[] is in statutory order: 901(b)(1)(A)-(Q) then 901(b)(2)(A)-(G). Order text read from the URL above on 2026-10-04."
+  },
+  "code_systems": {
+    "fedscope": "OPM FedScope 2-character agency code (first 2 chars of AGYSUB). Defense is four FedScope agencies (DD, AR, NV, AF), listed in fedscope_components; fedscope is the one code used as the agency's key in FedScope-keyed files.",
+    "usaspending_toptier": "USASpending toptier agency code as used by api.usaspending.gov (GET /api/v2/references/toptier_agencies/). Equals the CGAC code except Labor, where USASpending uses the FREC 1601.",
+    "cgac": "Treasury Common Government-wide Accounting Classification agency code. Every value checked against [private data repo]/agency_codes.csv (TOPTIER_FLAG = TRUE) on 2026-10-04.",
+    "usaspending_name": "The toptier agency name USASpending itself uses (agency_name in GET /api/v2/references/toptier_agencies/, saved 2026-10-04 to [private data repo]/usaspending/2026-10-04-cfo24-b5/references_toptier_agencies.json). spending_by_category filters agencies by NAME, so fetch scripts must send this, not name: they differ for usaid (USASpending says 'Agency for International Development'), and a request with the canonical name returns zero rows.",
+    "omb_budget_agency": "OMB budget agency code from the Budget Authority historical table (data/source/budauth_fy2025.xlsx, column 'Agency Code'). A DIFFERENT numbering from CGAC: DHS is 024 here and 070 in CGAC/USASpending; 024 in USASpending is OPM. Checked against the workbook on 2026-10-04 in two ways: the agency's CGAC code appears in the workbook's 'Treasury Agency Code' column for that OMB code (true for all 24), and the workbook's 'Agency Name' for that code names the agency. The name matches exactly for 22; it does NOT for two, each explained in the record's omb_note: defense (007 is 'Department of Defense--Military Programs') and usaid (184 is 'International Assistance Programs', an aggregate of 16 bureaus that also include Millennium Challenge Corporation, Peace Corps, Multilateral Assistance and International Security Assistance; USAID is matched at bureau level, see omb_budget_bureau).",
+    "omb_budget_bureau": "OMB budget bureau code within omb_budget_agency (same workbook, column 'Bureau Code'). Present only where the agency is a bureau of a larger OMB agency: usaid is bureau 15 'Agency for International Development' under 184 (Sheet1 rows 3981-4038, read 2026-10-04). Select rows by agency AND bureau; the agency code alone selects all of International Assistance Programs. Bureau 15 holds USAID's own accounts; some USAID-administered accounts (Treasury Agency Code 72) sit in other 184 bureaus (00, 05, 10, 75). Absent means the whole OMB agency code.",
+    "plum_names": "Agency / AgencyName values in the OPM Plum Book (ESCS) export that roll up to this agency."
+  },
+  "agencies": [
+    {
+      "key": "ag", "name": "Department of Agriculture", "short": "USDA", "group": "901(b)(1)",
+      "fedscope": "AG", "fedscope_components": ["AG"],
+      "usaspending_toptier": "012", "cgac": "012", "omb_budget_agency": "005",
+      "usaspending_name": "Department of Agriculture",
+      "plum_names": ["DEPARTMENT OF AGRICULTURE"],
+      "color": "#2E8540"
+    },
+    {
+      "key": "commerce", "name": "Department of Commerce", "short": "Commerce", "group": "901(b)(1)",
+      "fedscope": "CM", "fedscope_components": ["CM"],
+      "usaspending_toptier": "013", "cgac": "013", "omb_budget_agency": "006",
+      "usaspending_name": "Department of Commerce",
+      "plum_names": ["DEPARTMENT OF COMMERCE"],
+      "color": "#0891b2"
+    },
+    {
+      "key": "defense", "name": "Department of Defense", "short": "Defense", "group": "901(b)(1)",
+      "fedscope": "DD", "fedscope_components": ["DD", "AR", "NV", "AF"],
+      "usaspending_toptier": "097", "cgac": "097", "omb_budget_agency": "007",
+      "usaspending_name": "Department of Defense",
+      "omb_note": "OMB 007 is 'Department of Defense--Military Programs'; Defense civil programs are budgeted under other OMB agency codes.",
+      "plum_names": ["OFFICE OF THE SECRETARY OF DEFENSE", "OFFICE OF THE SECRETARY OF WAR", "DEPARTMENT OF THE ARMY", "DEPARTMENT OF THE NAVY", "DEPARTMENT OF THE AIR FORCE"],
+      "color": "#4b5563"
+    },
+    {
+      "key": "education", "name": "Department of Education", "short": "Education", "group": "901(b)(1)",
+      "fedscope": "ED", "fedscope_components": ["ED"],
+      "usaspending_toptier": "091", "cgac": "091", "omb_budget_agency": "018",
+      "usaspending_name": "Department of Education",
+      "plum_names": ["DEPARTMENT OF EDUCATION"],
+      "color": "#d97706"
+    },
+    {
+      "key": "energy", "name": "Department of Energy", "short": "Energy", "group": "901(b)(1)",
+      "fedscope": "DN", "fedscope_components": ["DN"],
+      "usaspending_toptier": "089", "cgac": "089", "omb_budget_agency": "019",
+      "usaspending_name": "Department of Energy",
+      "plum_names": ["DEPARTMENT OF ENERGY"],
+      "color": "#0d9488"
+    },
+    {
+      "key": "hhs", "name": "Department of Health and Human Services", "short": "HHS", "group": "901(b)(1)",
+      "fedscope": "HE", "fedscope_components": ["HE"],
+      "usaspending_toptier": "075", "cgac": "075", "omb_budget_agency": "009",
+      "usaspending_name": "Department of Health and Human Services",
+      "plum_names": ["DEPARTMENT OF HEALTH AND HUMAN SERVICES"],
+      "color": "#7c3aed"
+    },
+    {
+      "key": "dhs", "name": "Department of Homeland Security", "short": "DHS", "group": "901(b)(1)",
+      "fedscope": "HS", "fedscope_components": ["HS"],
+      "usaspending_toptier": "070", "cgac": "070", "omb_budget_agency": "024",
+      "usaspending_name": "Department of Homeland Security",
+      "plum_names": ["DEPARTMENT OF HOMELAND SECURITY"],
+      "color": "#dc2626"
+    },
+    {
+      "key": "hud", "name": "Department of Housing and Urban Development", "short": "HUD", "group": "901(b)(1)",
+      "fedscope": "HU", "fedscope_components": ["HU"],
+      "usaspending_toptier": "086", "cgac": "086", "omb_budget_agency": "025",
+      "usaspending_name": "Department of Housing and Urban Development",
+      "plum_names": ["DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT"],
+      "color": "#9333ea"
+    },
+    {
+      "key": "interior", "name": "Department of the Interior", "short": "Interior", "group": "901(b)(1)",
+      "fedscope": "IN", "fedscope_components": ["IN"],
+      "usaspending_toptier": "014", "cgac": "014", "omb_budget_agency": "010",
+      "usaspending_name": "Department of the Interior",
+      "plum_names": ["DEPARTMENT OF THE INTERIOR"],
+      "color": "#7c2d12"
+    },
+    {
+      "key": "doj", "name": "Department of Justice", "short": "DOJ", "group": "901(b)(1)",
+      "fedscope": "DJ", "fedscope_components": ["DJ"],
+      "usaspending_toptier": "015", "cgac": "015", "omb_budget_agency": "011",
+      "usaspending_name": "Department of Justice",
+      "plum_names": ["DEPARTMENT OF JUSTICE"],
+      "color": "#205493"
+    },
+    {
+      "key": "labor", "name": "Department of Labor", "short": "Labor", "group": "901(b)(1)",
+      "fedscope": "DL", "fedscope_components": ["DL"],
+      "usaspending_toptier": "1601", "cgac": "016", "omb_budget_agency": "012",
+      "usaspending_name": "Department of Labor",
+      "plum_names": ["DEPARTMENT OF LABOR"],
+      "color": "#b45309"
+    },
+    {
+      "key": "state", "name": "Department of State", "short": "State", "group": "901(b)(1)",
+      "fedscope": "ST", "fedscope_components": ["ST"],
+      "usaspending_toptier": "019", "cgac": "019", "omb_budget_agency": "014",
+      "usaspending_name": "Department of State",
+      "plum_names": ["DEPARTMENT OF STATE"],
+      "color": "#112E51"
+    },
+    {
+      "key": "transportation", "name": "Department of Transportation", "short": "Transportation", "group": "901(b)(1)",
+      "fedscope": "TD", "fedscope_components": ["TD"],
+      "usaspending_toptier": "069", "cgac": "069", "omb_budget_agency": "021",
+      "usaspending_name": "Department of Transportation",
+      "plum_names": ["DEPARTMENT OF TRANSPORTATION"],
+      "color": "#0369a1"
+    },
+    {
+      "key": "treasury", "name": "Department of the Treasury", "short": "Treasury", "group": "901(b)(1)",
+      "fedscope": "TR", "fedscope_components": ["TR"],
+      "usaspending_toptier": "020", "cgac": "020", "omb_budget_agency": "015",
+      "usaspending_name": "Department of the Treasury",
+      "plum_names": ["DEPARTMENT OF THE TREASURY"],
+      "color": "#166534"
+    },
+    {
+      "key": "va", "name": "Department of Veterans Affairs", "short": "VA", "group": "901(b)(1)",
+      "fedscope": "VA", "fedscope_components": ["VA"],
+      "usaspending_toptier": "036", "cgac": "036", "omb_budget_agency": "029",
+      "usaspending_name": "Department of Veterans Affairs",
+      "plum_names": ["DEPARTMENT OF VETERANS AFFAIRS"],
+      "color": "#0071BC"
+    },
+    {
+      "key": "epa", "name": "Environmental Protection Agency", "short": "EPA", "group": "901(b)(1)",
+      "fedscope": "EP", "fedscope_components": ["EP"],
+      "usaspending_toptier": "068", "cgac": "068", "omb_budget_agency": "020",
+      "usaspending_name": "Environmental Protection Agency",
+      "plum_names": ["ENVIRONMENTAL PROTECTION AGENCY"],
+      "color": "#65a30d"
+    },
+    {
+      "key": "nasa", "name": "National Aeronautics and Space Administration", "short": "NASA", "group": "901(b)(1)",
+      "fedscope": "NN", "fedscope_components": ["NN"],
+      "usaspending_toptier": "080", "cgac": "080", "omb_budget_agency": "026",
+      "usaspending_name": "National Aeronautics and Space Administration",
+      "plum_names": ["NATIONAL AERONAUTICS AND SPACE ADMINISTRATION"],
+      "color": "#4338ca"
+    },
+    {
+      "key": "usaid", "name": "U.S. Agency for International Development", "short": "USAID", "group": "901(b)(2)",
+      "fedscope": "AM", "fedscope_components": ["AM"],
+      "usaspending_toptier": "072", "cgac": "072", "omb_budget_agency": "184", "omb_budget_bureau": "15",
+      "usaspending_name": "Agency for International Development",
+      "omb_note": "OMB agency 184 is 'International Assistance Programs'; USAID is its bureau 15.",
+      "plum_names": ["U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT"],
+      "color": "#a16207"
+    },
+    {
+      "key": "gsa", "name": "General Services Administration", "short": "GSA", "group": "901(b)(2)",
+      "fedscope": "GS", "fedscope_components": ["GS"],
+      "usaspending_toptier": "047", "cgac": "047", "omb_budget_agency": "023",
+      "usaspending_name": "General Services Administration",
+      "plum_names": ["GENERAL SERVICES ADMINISTRATION"],
+      "color": "#be185d"
+    },
+    {
+      "key": "nsf", "name": "National Science Foundation", "short": "NSF", "group": "901(b)(2)",
+      "fedscope": "NF", "fedscope_components": ["NF"],
+      "usaspending_toptier": "049", "cgac": "049", "omb_budget_agency": "422",
+      "usaspending_name": "National Science Foundation",
+      "plum_names": ["NATIONAL SCIENCE FOUNDATION"],
+      "color": "#c026d3"
+    },
+    {
+      "key": "nrc", "name": "Nuclear Regulatory Commission", "short": "NRC", "group": "901(b)(2)",
+      "fedscope": "NU", "fedscope_components": ["NU"],
+      "usaspending_toptier": "031", "cgac": "031", "omb_budget_agency": "429",
+      "usaspending_name": "Nuclear Regulatory Commission",
+      "plum_names": ["NUCLEAR REGULATORY COMMISSION"],
+      "color": "#ea580c"
+    },
+    {
+      "key": "opm", "name": "Office of Personnel Management", "short": "OPM", "group": "901(b)(2)",
+      "fedscope": "OM", "fedscope_components": ["OM"],
+      "usaspending_toptier": "024", "cgac": "024", "omb_budget_agency": "027",
+      "usaspending_name": "Office of Personnel Management",
+      "plum_names": ["OFFICE OF PERSONNEL MANAGEMENT"],
+      "color": "#9f1239"
+    },
+    {
+      "key": "sba", "name": "Small Business Administration", "short": "SBA", "group": "901(b)(2)",
+      "fedscope": "SB", "fedscope_components": ["SB"],
+      "usaspending_toptier": "073", "cgac": "073", "omb_budget_agency": "028",
+      "usaspending_name": "Small Business Administration",
+      "plum_names": ["SMALL BUSINESS ADMINISTRATION"],
+      "color": "#57534e"
+    },
+    {
+      "key": "ssa", "name": "Social Security Administration", "short": "SSA", "group": "901(b)(2)",
+      "fedscope": "SZ", "fedscope_components": ["SZ"],
+      "usaspending_toptier": "028", "cgac": "028", "omb_budget_agency": "016",
+      "usaspending_name": "Social Security Administration",
+      "omb_note": "The workbook also carries SSA as OMB agency 017; every 017 row is Off-budget (the trust funds) and every 016 row is On-budget. Sum both for SSA's total budget authority.",
+      "omb_budget_agency_off_budget": "017",
+      "plum_names": ["SOCIAL SECURITY ADMINISTRATION"],
+      "color": "#0f172a"
+    }
+  ],
+  "known_gaps": {
+    "org_charts": {
+      "keys": ["interior", "epa", "nasa", "gsa", "nsf", "nrc", "opm", "sba", "ssa"],
+      "note": "No DOGE hierarchy spreadsheet on disk for these; data/agencies.json (the org-chart registry) carries the other 15."
+    }
+  }
+}

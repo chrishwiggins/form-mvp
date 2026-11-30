@@ -1,0 +1,1160 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-09-29T17:03:14",
+  "source": "USASpending.gov API v2",
+  "notes": "Contract spending by Product/Service Code (PSC) category for each federal account. Amounts are in dollars.",
+  "agencies": {
+    "state": {
+      "agency_code": "019",
+      "agency_name": "Department of State",
+      "accounts": {
+        "diplomatic_programs": {
+          "tas_code": "019-0113",
+          "name": "Diplomatic and Consular Programs",
+          "cbj_key": "diplomatic_programs",
+          "fiscal_years": {
+            "2024": {
+              "categories": [
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 773143376.57
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PHYSICAL SECURITY AND BADGING",
+                  "code": "R430",
+                  "amount": 357955929.22
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 355817936.78
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 296530116.53
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 211951732.75
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 146954912.06
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT",
+                  "code": "R707",
+                  "amount": 119815492.32
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+                  "code": "R425",
+                  "amount": 118220675.12
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+                  "code": "R706",
+                  "amount": 116581333.67
+                },
+                {
+                  "name": "HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT",
+                  "code": "S216",
+                  "amount": 114078266.53
+                },
+                {
+                  "name": "PASSENGER MOTOR VEHICLES",
+                  "code": "2310",
+                  "amount": 105088857.84
+                },
+                {
+                  "name": "MAINTENANCE OF OFFICE BUILDINGS",
+                  "code": "Z1AA",
+                  "amount": 77580779.71
+                },
+                {
+                  "name": "OPERATION OF PRODUCTION BUILDINGS",
+                  "code": "M1EC",
+                  "amount": 77246990.82
+                },
+                {
+                  "name": "EDUCATION/TRAINING- GENERAL",
+                  "code": "U009",
+                  "amount": 74882111.16
+                },
+                {
+                  "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+                  "code": "R699",
+                  "amount": 65454592.95
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+                  "code": "DB10",
+                  "amount": 63089690.62
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7B22",
+                  "amount": 59849331.95
+                },
+                {
+                  "name": "IT AND TELECOM- CYBER SECURITY AND DATA BACKUP",
+                  "code": "D310",
+                  "amount": 59477699.57
+                },
+                {
+                  "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: LODGING, HOTEL/MOTEL",
+                  "code": "V231",
+                  "amount": 44074804.53
+                },
+                {
+                  "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+                  "code": "D399",
+                  "amount": 42761577.55
+                }
+              ],
+              "total_obligated": 4268137363.27,
+              "category_count": 20
+            },
+            "2025": {
+              "categories": [
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 548953973.71
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 383940270.08
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 339419300.84
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PHYSICAL SECURITY AND BADGING",
+                  "code": "R430",
+                  "amount": 280352815.24
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 200570137.92
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+                  "code": "R706",
+                  "amount": 187356049.07
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+                  "code": "R425",
+                  "amount": 103271760.3
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT",
+                  "code": "R707",
+                  "amount": 97525003.15
+                },
+                {
+                  "name": "PASSENGER MOTOR VEHICLES",
+                  "code": "2310",
+                  "amount": 86638350.29
+                },
+                {
+                  "name": "IT AND TELECOM- CYBER SECURITY AND DATA BACKUP",
+                  "code": "D310",
+                  "amount": 80064455.25
+                },
+                {
+                  "name": "MAINTENANCE OF OFFICE BUILDINGS",
+                  "code": "Z1AA",
+                  "amount": 74675517.6
+                },
+                {
+                  "name": "EDUCATION/TRAINING- GENERAL",
+                  "code": "U009",
+                  "amount": 65284500.82
+                },
+                {
+                  "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A20",
+                  "amount": 59424914.12
+                },
+                {
+                  "name": "HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT",
+                  "code": "S216",
+                  "amount": 57035989.44
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+                  "code": "DB10",
+                  "amount": 54732357.0
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 54476115.3
+                },
+                {
+                  "name": "OPERATION OF PRODUCTION BUILDINGS",
+                  "code": "M1EC",
+                  "amount": 49737030.88
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: ACCOUNTING",
+                  "code": "R703",
+                  "amount": 49260698.72
+                },
+                {
+                  "name": "EDUCATION/TRAINING- OTHER",
+                  "code": "U099",
+                  "amount": 46422870.95
+                },
+                {
+                  "name": "MEDICAL- MANAGED HEALTHCARE",
+                  "code": "Q201",
+                  "amount": 41779671.25
+                }
+              ],
+              "total_obligated": 3566826398.0800004,
+              "category_count": 20
+            }
+          }
+        },
+        "embassy_security": {
+          "tas_code": "019-0535",
+          "name": "Embassy Security, Construction, and Maintenance",
+          "cbj_key": "embassy_security_construction",
+          "fiscal_years": {
+            "2024": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 225440722.83
+                },
+                {
+                  "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+                  "code": "Y1AA",
+                  "amount": 193099384.46
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 99393080.35
+                },
+                {
+                  "name": "HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT",
+                  "code": "S216",
+                  "amount": 88079027.64
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 71733606.66
+                },
+                {
+                  "name": "HOUSEKEEPING- GUARD",
+                  "code": "S206",
+                  "amount": 68912579.89
+                },
+                {
+                  "name": "MAINTENANCE OF MISCELLANEOUS BUILDINGS",
+                  "code": "Z1JZ",
+                  "amount": 67664178.47
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7B22",
+                  "amount": 53920345.16
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+                  "code": "C219",
+                  "amount": 46522787.3
+                },
+                {
+                  "name": "HOUSEKEEPING- FUELING AND OTHER PETROLEUM",
+                  "code": "S204",
+                  "amount": 41820689.3
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- GENERAL: LANDSCAPING, INTERIOR LAYOUT, AND DESIGNING",
+                  "code": "C211",
+                  "amount": 38291111.0
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- GENERAL: INSPECTION (NON-CONSTRUCTION)",
+                  "code": "C213",
+                  "amount": 36348332.63
+                },
+                {
+                  "name": "MAINTENANCE OF OFFICE BUILDINGS",
+                  "code": "Z1AA",
+                  "amount": 35282879.09
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- CONSTRUCTION: OFFICE BUILDINGS",
+                  "code": "C1AA",
+                  "amount": 28875053.34
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 26429358.84
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+                  "code": "R425",
+                  "amount": 23488833.66
+                },
+                {
+                  "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+                  "code": "D318",
+                  "amount": 14167987.15
+                },
+                {
+                  "name": "MEDICAL- MANAGED HEALTHCARE",
+                  "code": "Q201",
+                  "amount": 13582090.88
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+                  "code": "R497",
+                  "amount": 12247782.27
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DF01",
+                  "amount": 8884708.23
+                }
+              ],
+              "total_obligated": 1368897730.3,
+              "category_count": 20
+            },
+            "2025": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 242310699.7
+                },
+                {
+                  "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+                  "code": "Y1AA",
+                  "amount": 186469883.49
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+                  "code": "C219",
+                  "amount": 89971996.32
+                },
+                {
+                  "name": "HOUSEKEEPING- GUARD",
+                  "code": "S206",
+                  "amount": 61014226.58
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 59089479.92
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 57106314.72
+                },
+                {
+                  "name": "HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT",
+                  "code": "S216",
+                  "amount": 49483793.82
+                },
+                {
+                  "name": "MAINTENANCE OF OFFICE BUILDINGS",
+                  "code": "Z1AA",
+                  "amount": 40856040.45
+                },
+                {
+                  "name": "OFFICE FURNITURE",
+                  "code": "7110",
+                  "amount": 39167685.13
+                },
+                {
+                  "name": "MEDICAL- MANAGED HEALTHCARE",
+                  "code": "Q201",
+                  "amount": 36266853.49
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- GENERAL: LANDSCAPING, INTERIOR LAYOUT, AND DESIGNING",
+                  "code": "C211",
+                  "amount": 35802670.76
+                },
+                {
+                  "name": "MAINTENANCE OF MISCELLANEOUS BUILDINGS",
+                  "code": "Z1JZ",
+                  "amount": 34940309.03
+                },
+                {
+                  "name": "HOUSEKEEPING- FUELING AND OTHER PETROLEUM",
+                  "code": "S204",
+                  "amount": 30609211.68
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7B22",
+                  "amount": 28617676.34
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- CONSTRUCTION: OFFICE BUILDINGS",
+                  "code": "C1AA",
+                  "amount": 26565893.07
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+                  "code": "R425",
+                  "amount": 19685269.65
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 16960980.37
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+                  "code": "R497",
+                  "amount": 14850380.48
+                },
+                {
+                  "name": "SPECIAL STUDIES/ANALYSIS- OTHER",
+                  "code": "B599",
+                  "amount": 14179439.26
+                },
+                {
+                  "name": "CONSTRUCTION OF HEATING AND COOLING PLANTS",
+                  "code": "Y1NB",
+                  "amount": 13245101.32
+                }
+              ],
+              "total_obligated": 1318313453.89,
+              "category_count": 20
+            }
+          }
+        },
+        "educational_cultural": {
+          "tas_code": "019-0209",
+          "name": "Educational and Cultural Exchange Programs",
+          "cbj_key": "educational_cultural_exchange",
+          "fiscal_years": {
+            "2024": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 179070707.32
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 72584187.36
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 23561857.61
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 14476303.95
+                },
+                {
+                  "name": "SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS",
+                  "code": "G007",
+                  "amount": 6300937.26
+                },
+                {
+                  "name": "IT AND TELECOM- PROGRAMMING",
+                  "code": "D308",
+                  "amount": 5908204.83
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: PUBLIC RELATIONS",
+                  "code": "R708",
+                  "amount": 4382316.12
+                },
+                {
+                  "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+                  "code": "R699",
+                  "amount": 2331092.2
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 1863453.98
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+                  "code": "R425",
+                  "amount": 1758242.84
+                },
+                {
+                  "name": "CLERICAL MEDICAL SUPPORT",
+                  "code": "Q802",
+                  "amount": 1257857.28
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+                  "code": "R497",
+                  "amount": 1121287.5
+                },
+                {
+                  "name": "IT and Telecom - Network: Satellite Communications and Telecom Access Services",
+                  "code": "DG11",
+                  "amount": 772342.57
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: MARKET RESEARCH/PUBLIC OPINION",
+                  "code": "R422",
+                  "amount": 756865.91
+                },
+                {
+                  "name": "MEDICAL- MANAGED HEALTHCARE",
+                  "code": "Q201",
+                  "amount": 677699.68
+                },
+                {
+                  "name": "IT AND TELECOM - MOBILE DEVICE AS A SERVICE",
+                  "code": "DE11",
+                  "amount": 661746.61
+                },
+                {
+                  "name": "SOCIAL- OTHER",
+                  "code": "G099",
+                  "amount": 607346.32
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+                  "code": "DB10",
+                  "amount": 512191.78
+                },
+                {
+                  "name": "SOCIAL- NON-GOVERNMENT INSURANCE PROGRAMS",
+                  "code": "G009",
+                  "amount": 500295.44
+                },
+                {
+                  "name": "IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE",
+                  "code": "DJ10",
+                  "amount": 422051.85
+                }
+              ],
+              "total_obligated": 879944427.42,
+              "category_count": 20
+            },
+            "2025": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 198829602.43
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 45612240.84
+                },
+                {
+                  "name": "SPECIAL STUDIES/ANALYSIS- OTHER",
+                  "code": "B599",
+                  "amount": 14159001.1
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 13983223.77
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 6825719.92
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+                  "code": "R425",
+                  "amount": 4941007.49
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: PUBLIC RELATIONS",
+                  "code": "R708",
+                  "amount": 4225987.99
+                },
+                {
+                  "name": "MEDICAL- MANAGED HEALTHCARE",
+                  "code": "Q201",
+                  "amount": 3648351.06
+                },
+                {
+                  "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+                  "code": "R699",
+                  "amount": 2484392.95
+                },
+                {
+                  "name": "CLERICAL MEDICAL SUPPORT",
+                  "code": "Q802",
+                  "amount": 2369540.12
+                },
+                {
+                  "name": "SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS",
+                  "code": "G007",
+                  "amount": 2170734.15
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+                  "code": "DB10",
+                  "amount": 1001635.21
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OPERATIONS RESEARCH/QUANTITATIVE ANALYSIS",
+                  "code": "R405",
+                  "amount": 861520.96
+                },
+                {
+                  "name": "IT and Telecom - Network: Satellite Communications and Telecom Access Services",
+                  "code": "DG11",
+                  "amount": 771928.65
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 652468.99
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+                  "code": "R431",
+                  "amount": 548033.1
+                },
+                {
+                  "name": "IT AND TELECOM - MOBILE DEVICE AS A SERVICE",
+                  "code": "DE11",
+                  "amount": 528381.76
+                },
+                {
+                  "name": "SOCIAL- GOVERNMENT LIFE INSURANCE PROGRAMS",
+                  "code": "G006",
+                  "amount": 516699.55
+                },
+                {
+                  "name": "SOCIAL- OTHER",
+                  "code": "G099",
+                  "amount": 468542.38
+                },
+                {
+                  "name": "SOCIAL- NON-GOVERNMENT INSURANCE PROGRAMS",
+                  "code": "G009",
+                  "amount": 443247.07
+                }
+              ],
+              "total_obligated": 717374190.33,
+              "category_count": 20
+            }
+          }
+        },
+        "contributions_international_orgs": {
+          "tas_code": "019-1126",
+          "name": "Contributions to International Organizations",
+          "cbj_key": "contributions_international_orgs",
+          "fiscal_years": {
+            "2024": {
+              "categories": [],
+              "total_obligated": 1480658724.88,
+              "category_count": 0
+            },
+            "2025": {
+              "categories": [],
+              "total_obligated": 739307128.18,
+              "category_count": 0
+            }
+          }
+        },
+        "international_peacekeeping": {
+          "tas_code": "019-1124",
+          "name": "Contributions for International Peacekeeping Activities",
+          "cbj_key": "international_peacekeeping",
+          "fiscal_years": {
+            "2024": {
+              "categories": [],
+              "total_obligated": 1816568797.0,
+              "category_count": 0
+            },
+            "2025": {
+              "categories": [],
+              "total_obligated": null,
+              "category_count": 0
+            }
+          }
+        },
+        "inspector_general": {
+          "tas_code": "019-0529",
+          "name": "Office of the Inspector General",
+          "cbj_key": "office_of_inspector_general",
+          "fiscal_years": {
+            "2024": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 176698981.06
+                },
+                {
+                  "name": "IT AND TELECOM- CYBER SECURITY AND DATA BACKUP",
+                  "code": "D310",
+                  "amount": 46462413.08
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 39517901.69
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7F20",
+                  "amount": 6801548.27
+                },
+                {
+                  "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+                  "code": "D399",
+                  "amount": 4155198.67
+                },
+                {
+                  "name": "MAINTENANCE OF OFFICE BUILDINGS",
+                  "code": "Z1AA",
+                  "amount": 3934901.91
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 3353120.98
+                },
+                {
+                  "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: LODGING, HOTEL/MOTEL",
+                  "code": "V231",
+                  "amount": 3314464.95
+                },
+                {
+                  "name": "IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR)",
+                  "code": "DG01",
+                  "amount": 2963596.04
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: OTHER",
+                  "code": "R799",
+                  "amount": 2565690.78
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: AUDITING",
+                  "code": "R704",
+                  "amount": 1601142.69
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 1559200.0
+                },
+                {
+                  "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+                  "code": "R699",
+                  "amount": 1037066.35
+                },
+                {
+                  "name": "IT AND TELECOM - OTHER DATA CENTER FACILITIES PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7C21",
+                  "amount": 864396.45
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DF01",
+                  "amount": 861430.4
+                },
+                {
+                  "name": "IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE",
+                  "code": "DJ10",
+                  "amount": 850000.0
+                },
+                {
+                  "name": "IT AND TELECOM - NETWORK AS A SERVICE",
+                  "code": "DG10",
+                  "amount": 700903.34
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+                  "code": "R410",
+                  "amount": 644301.45
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+                  "code": "R431",
+                  "amount": 623119.86
+                },
+                {
+                  "name": "INFORMATION TECHNOLOGY SOFTWARE",
+                  "code": "7030",
+                  "amount": 583674.21
+                }
+              ],
+              "total_obligated": 301385711.1,
+              "category_count": 20
+            },
+            "2025": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 190019943.47
+                },
+                {
+                  "name": "IT AND TELECOM- CYBER SECURITY AND DATA BACKUP",
+                  "code": "D310",
+                  "amount": 74988619.91
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 25315791.39
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7F20",
+                  "amount": 6642864.06
+                },
+                {
+                  "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: LODGING, HOTEL/MOTEL",
+                  "code": "V231",
+                  "amount": 4715687.87
+                },
+                {
+                  "name": "IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR)",
+                  "code": "DG01",
+                  "amount": 3824429.08
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DF01",
+                  "amount": 3426153.84
+                },
+                {
+                  "name": "MAINTENANCE OF OFFICE BUILDINGS",
+                  "code": "Z1AA",
+                  "amount": 2714339.43
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: OTHER",
+                  "code": "R799",
+                  "amount": 2655790.82
+                },
+                {
+                  "name": "SUPPORT- MANAGEMENT: AUDITING",
+                  "code": "R704",
+                  "amount": 1938885.25
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 1520427.7
+                },
+                {
+                  "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+                  "code": "R699",
+                  "amount": 1015557.45
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 833628.0
+                },
+                {
+                  "name": "IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE",
+                  "code": "DJ10",
+                  "amount": 772719.19
+                },
+                {
+                  "name": "IT AND TELECOM - NETWORK AS A SERVICE",
+                  "code": "DG10",
+                  "amount": 732736.94
+                },
+                {
+                  "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A20",
+                  "amount": 651065.44
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+                  "code": "R431",
+                  "amount": 647582.16
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+                  "code": "R410",
+                  "amount": 399883.19
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+                  "code": "DA10",
+                  "amount": 374115.86
+                },
+                {
+                  "name": "IT AND TELECOM - OTHER DATA CENTER FACILITIES PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7C21",
+                  "amount": 354500.49
+                }
+              ],
+              "total_obligated": 324902884.38,
+              "category_count": 20
+            }
+          }
+        },
+        "ned": {
+          "tas_code": "019-0210",
+          "name": "National Endowment for Democracy",
+          "cbj_key": "national_endowment_democracy",
+          "fiscal_years": {
+            "2024": {
+              "categories": [],
+              "total_obligated": 315249799.62,
+              "category_count": 0
+            },
+            "2025": {
+              "categories": [],
+              "total_obligated": 315000000.0,
+              "category_count": 0
+            }
+          }
+        },
+        "capital_investment": {
+          "tas_code": "019-0120",
+          "name": "Capital Investment Fund",
+          "cbj_key": "capital_investment_fund",
+          "fiscal_years": {
+            "2024": {
+              "categories": [
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 353379712.31
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 258230081.14
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 127150412.14
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 112720931.42
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 72805272.6
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7B22",
+                  "amount": 55401158.08
+                },
+                {
+                  "name": "IT AND TELECOM \u2013 TELEPROCESSING, TIMESHARE, CLOUD COMPUTING, AND HIGH PERFORMANCE COMPUTING",
+                  "code": "D305",
+                  "amount": 41191187.8
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+                  "code": "DA10",
+                  "amount": 21017519.79
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7F20",
+                  "amount": 17345931.28
+                },
+                {
+                  "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+                  "code": "D318",
+                  "amount": 14367987.14
+                },
+                {
+                  "name": "IT AND TELECOM- SYSTEMS DEVELOPMENT",
+                  "code": "D302",
+                  "amount": 13988109.93
+                },
+                {
+                  "name": "INFORMATION TECHNOLOGY SOFTWARE",
+                  "code": "7030",
+                  "amount": 12092493.19
+                },
+                {
+                  "name": "IT AND TELECOM - NETWORK: DIGITAL NETWORK PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7G21",
+                  "amount": 10632310.48
+                },
+                {
+                  "name": "IT AND TELECOM- DATA CENTERS AND STORAGE",
+                  "code": "D325",
+                  "amount": 9143650.77
+                },
+                {
+                  "name": "IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE",
+                  "code": "D301",
+                  "amount": 8809336.43
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DF01",
+                  "amount": 8779991.35
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+                  "code": "R497",
+                  "amount": 7641522.96
+                },
+                {
+                  "name": "IT AND TELECOM - HIGH PERFORMANCE COMPUTING (HPC) SUPPORT SERVICES (LABOR)",
+                  "code": "DB01",
+                  "amount": 7417398.23
+                },
+                {
+                  "name": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+                  "code": "DJ01",
+                  "amount": 6288833.16
+                },
+                {
+                  "name": "IT AND TELECOM- PROGRAMMING",
+                  "code": "D308",
+                  "amount": 5908204.83
+                }
+              ],
+              "total_obligated": 1194735359.15,
+              "category_count": 20
+            },
+            "2025": {
+              "categories": [
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7A21",
+                  "amount": 272800530.62
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DA01",
+                  "amount": 261970685.08
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+                  "code": "R408",
+                  "amount": 181896249.17
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: OTHER",
+                  "code": "R499",
+                  "amount": 92799172.61
+                },
+                {
+                  "name": "IT AND TELECOM \u2013 TELEPROCESSING, TIMESHARE, CLOUD COMPUTING, AND HIGH PERFORMANCE COMPUTING",
+                  "code": "D305",
+                  "amount": 59129557.59
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+                  "code": "DF10",
+                  "amount": 31504527.77
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7B22",
+                  "amount": 28540579.94
+                },
+                {
+                  "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+                  "code": "DA10",
+                  "amount": 26773965.89
+                },
+                {
+                  "name": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+                  "code": "R497",
+                  "amount": 11698495.15
+                },
+                {
+                  "name": "IT AND TELECOM- SYSTEMS DEVELOPMENT",
+                  "code": "D302",
+                  "amount": 7519843.94
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT TOOLS/PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7F20",
+                  "amount": 6478181.0
+                },
+                {
+                  "name": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+                  "code": "DJ01",
+                  "amount": 5799238.13
+                },
+                {
+                  "name": "ARCHITECT AND ENGINEERING- GENERAL: ELECTRICAL SYSTEMS",
+                  "code": "C222",
+                  "amount": 5106597.38
+                },
+                {
+                  "name": "IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE",
+                  "code": "D301",
+                  "amount": 4632051.61
+                },
+                {
+                  "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+                  "code": "DF01",
+                  "amount": 4111676.64
+                },
+                {
+                  "name": "HOUSEKEEPING- WAREHOUSING/STORAGE",
+                  "code": "S215",
+                  "amount": 2740513.22
+                },
+                {
+                  "name": "IT AND TELECOM - DATA CENTER PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7C20",
+                  "amount": 2617119.05
+                },
+                {
+                  "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+                  "code": "R699",
+                  "amount": 2390510.2
+                },
+                {
+                  "name": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+                  "code": "DB10",
+                  "amount": 2366589.83
+                },
+                {
+                  "name": "IT AND TELECOM - OTHER DATA CENTER FACILITIES PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+                  "code": "7C21",
+                  "amount": 2351988.0
+                }
+              ],
+              "total_obligated": 1023866793.25,
+              "category_count": 20
+            }
+          }
+        }
+      }
+    }
+  }
+}

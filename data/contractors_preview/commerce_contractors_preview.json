@@ -1,0 +1,83 @@
+{
+  "agency": "commerce",
+  "agency_name": "Department of Commerce",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "recipient_id": null,
+      "amount": 294247361.0,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "recipient_id": null,
+      "amount": 229498566.79,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "REED TECHNOLOGY AND INFORMATION SERVICES LLC",
+      "recipient_id": null,
+      "amount": 198514497.05,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "EARTH RESOURCES TECHNOLOGY, LLC",
+      "recipient_id": null,
+      "amount": 122970238.35,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "recipient_id": null,
+      "amount": 120054996.06,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "L3HARRIS TECHNOLOGIES, INC.",
+      "recipient_id": null,
+      "amount": 118411113.49,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GULFSTREAM AEROSPACE CORPORATION",
+      "recipient_id": null,
+      "amount": 107578452.46,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DELOITTE CONSULTING LLP",
+      "recipient_id": null,
+      "amount": 93117344.73,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LYNKER CORPORATION",
+      "recipient_id": null,
+      "amount": 90409881.06,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ACCENTURE FEDERAL SERVICES LLC",
+      "recipient_id": null,
+      "amount": 88701283.49,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:52:08.237676",
+  "cached": false
+}

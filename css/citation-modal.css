@@ -1,0 +1,271 @@
+/**
+ * Citation Modal Styles
+ * Provides styling for the "Cite This Data" modal interface
+ */
+
+.citation-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.citation-modal {
+    background: #1a202c;
+    border: 2px solid #4a5568;
+    border-radius: 12px;
+    max-width: 700px;
+    width: 100%;
+    max-height: 80vh;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.citation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid #4a5568;
+    background: #2d3748;
+}
+
+.citation-header h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #f7fafc;
+}
+
+.citation-close {
+    background: none;
+    border: none;
+    color: #a0aec0;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.citation-close:hover {
+    background: #4a5568;
+    color: #f7fafc;
+}
+
+.citation-content {
+    padding: 0;
+}
+
+.citation-tabs {
+    display: flex;
+    border-bottom: 1px solid #4a5568;
+    background: #2d3748;
+}
+
+.citation-tab {
+    flex: 1;
+    padding: 12px 16px;
+    background: none;
+    border: none;
+    color: #a0aec0;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.citation-tab:hover {
+    color: #f7fafc;
+    background: #4a5568;
+}
+
+.citation-tab.active {
+    color: #9f7aea;
+    border-bottom-color: #9f7aea;
+    background: #1a202c;
+}
+
+.citation-body {
+    padding: 24px;
+}
+
+.citation-text-container {
+    margin-bottom: 20px;
+}
+
+.citation-text {
+    width: 100%;
+    min-height: 120px;
+    padding: 16px;
+    border: 1px solid #4a5568;
+    border-radius: 8px;
+    background: #2d3748;
+    color: #e2e8f0;
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 13px;
+    line-height: 1.5;
+    resize: vertical;
+    outline: none;
+}
+
+.citation-text:focus {
+    border-color: #9f7aea;
+    box-shadow: 0 0 0 3px rgba(159, 122, 234, 0.1);
+}
+
+.citation-actions {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.citation-copy,
+.citation-download {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.citation-copy {
+    background: #9f7aea;
+    color: white;
+}
+
+.citation-copy:hover {
+    background: #8b5fbf;
+    transform: translateY(-1px);
+}
+
+.citation-download {
+    background: #4a5568;
+    color: #e2e8f0;
+}
+
+.citation-download:hover {
+    background: #2d3748;
+    transform: translateY(-1px);
+}
+
+.citation-metadata {
+    border-top: 1px solid #4a5568;
+    padding-top: 16px;
+}
+
+.metadata-item {
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #a0aec0;
+}
+
+.metadata-item strong {
+    color: #e2e8f0;
+}
+
+.metadata-item a {
+    color: #9f7aea;
+    text-decoration: none;
+}
+
+.metadata-item a:hover {
+    text-decoration: underline;
+}
+
+/* Citation Trigger Button */
+.citation-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: #805ad5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.citation-trigger:hover {
+    background: #6b46c1;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(139, 92, 246, 0.3);
+}
+
+.citation-trigger:active {
+    transform: translateY(0);
+}
+
+/* Mobile responsive */
+@media (max-width: 640px) {
+    .citation-modal-overlay {
+        padding: 10px;
+    }
+
+    .citation-modal {
+        max-width: 100%;
+        max-height: 90vh;
+    }
+
+    .citation-header {
+        padding: 16px 20px;
+    }
+
+    .citation-body {
+        padding: 20px;
+    }
+
+    .citation-tabs {
+        flex-wrap: wrap;
+    }
+
+    .citation-tab {
+        min-width: 80px;
+        font-size: 13px;
+    }
+
+    .citation-actions {
+        flex-direction: column;
+    }
+
+    .citation-text {
+        font-size: 12px;
+        min-height: 100px;
+    }
+}
+
+/* Animation for modal appearance */
+@keyframes citation-modal-appear {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.citation-modal {
+    animation: citation-modal-appear 0.2s ease;
+}

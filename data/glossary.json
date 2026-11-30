@@ -1,0 +1,198 @@
+{
+  "_provenance": "Glossary blurbs are curated by the FORM team from public sources (Wikipedia, OPM, SAM.gov, USASpending, and the cited government publications). Definitions are written in plain language; each entry names its source and, where a stable public page exists, links to it. No text is fetched from any external host at runtime; these blurbs ship as static data.",
+  "_updated": "2026-08-25",
+  "terms": [
+    {
+      "term": "Plum Book",
+      "aliases": [
+        "Plum Book",
+        "PLUM"
+      ],
+      "short": "The Plum Book is a government publication listing roughly 9,000 civil-service leadership and support positions that can be filled by noncompetitive (often political) appointment. Congress publishes it after each presidential election so incoming administrations can see which jobs they may staff.",
+      "url": "https://en.wikipedia.org/wiki/Plum_book",
+      "source": "wikipedia"
+    },
+    {
+      "term": "PAS",
+      "aliases": [
+        "PAS"
+      ],
+      "short": "PAS means Presidential Appointment, Senate-confirmed: a senior position filled by the President and requiring confirmation by the U.S. Senate. These are the highest-level political appointments, such as agency secretaries and ambassadors.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "PA",
+      "aliases": [
+        "PA"
+      ],
+      "short": "PA means Presidential Appointment (no Senate confirmation): a position the President fills directly, without a Senate vote. It is a political appointment, but a lighter-weight one than a Senate-confirmed PAS role.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "CA",
+      "aliases": [
+        "CA"
+      ],
+      "short": "CA means Career SES: a Senior Executive Service position held by a career civil servant rather than a political appointee. Career SES members are selected competitively and typically stay across administrations.",
+      "url": "https://en.wikipedia.org/wiki/Senior_Executive_Service_(United_States)",
+      "source": "wikipedia"
+    },
+    {
+      "term": "NA",
+      "aliases": [
+        "NA"
+      ],
+      "short": "NA means Non-career SES: a Senior Executive Service position filled by political appointment rather than through the competitive career process. These roles are limited in number and generally turn over with the administration.",
+      "url": "https://en.wikipedia.org/wiki/Senior_Executive_Service_(United_States)",
+      "source": "wikipedia"
+    },
+    {
+      "term": "Schedule C",
+      "aliases": [
+        "Schedule C",
+        "SC"
+      ],
+      "short": "Schedule C is a category of excepted-service jobs that are policy-determining or that require a close, confidential relationship with a political appointee. Schedule C appointees are hired outside the competitive process and usually leave when the appointing official does.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "TA",
+      "aliases": [
+        "TA"
+      ],
+      "short": "TA means Term Appointment: a federal job filled for a fixed period, typically more than one year and up to four, rather than permanently. Term appointments are used for work of a limited or project-based duration.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "FedScope",
+      "aliases": [
+        "FedScope"
+      ],
+      "short": "FedScope is OPM's public tool for exploring federal-workforce data. It lets anyone slice employment counts by agency, occupation, location, and other dimensions using downloadable data cubes drawn from OPM's personnel records.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "AGYSUB",
+      "aliases": [
+        "AGYSUB"
+      ],
+      "short": "AGYSUB is OPM's agency-subelement code, an identifier for a specific sub-agency or bureau within a larger department in FedScope data. It is how workforce counts are attributed below the department level.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "DRP",
+      "aliases": [
+        "DRP"
+      ],
+      "short": "DRP means Deferred Resignation Program: a 2025 offer that let federal employees agree to resign while continuing to be paid through a set separation date. It was one mechanism used to reduce the federal workforce.",
+      "url": "/workforce-changes.html",
+      "source": "form"
+    },
+    {
+      "term": "UEI",
+      "aliases": [
+        "UEI"
+      ],
+      "short": "UEI means Unique Entity ID: the identifier that SAM.gov assigns to organizations that do business with the federal government. It replaced the older DUNS number as the standard way to identify a federal awardee.",
+      "url": "/spending.html",
+      "source": "form"
+    },
+    {
+      "term": "IDIQ",
+      "aliases": [
+        "IDIQ"
+      ],
+      "short": "IDIQ means Indefinite Delivery, Indefinite Quantity: a contract vehicle that sets terms up front but leaves the exact amount and timing of work open. Agencies place individual task or delivery orders against it as needs arise, within a stated minimum and maximum.",
+      "url": "/spending.html",
+      "source": "form"
+    },
+    {
+      "term": "obligation",
+      "aliases": [
+        "obligation",
+        "obligations",
+        "obligated"
+      ],
+      "short": "An obligation is the government's binding promise to pay, made when an agency signs a contract, places an order or awards a grant. The money may be paid out right away or over years. Contract award values on this site are obligations.",
+      "url": "https://www.usaspending.gov/?glossary=obligation",
+      "source": "usaspending"
+    },
+    {
+      "term": "outlay",
+      "aliases": [
+        "outlay",
+        "outlays",
+        "outlaid"
+      ],
+      "short": "An outlay is money the government has actually paid out, as opposed to money it has promised to pay (an obligation). On a multi-year contract, outlays to date can be far below the award value.",
+      "url": "https://www.usaspending.gov/?glossary=outlay",
+      "source": "usaspending"
+    },
+    {
+      "term": "DOGE",
+      "aliases": [
+        "DOGE"
+      ],
+      "short": "DOGE refers to the workforce data source at doge.gov/workforce, which FORM uses for parts of its organizational-hierarchy data. The identifiers and org-tree structure sourced from it are cited as DOGE for transparency.",
+      "url": "https://doge.gov/workforce",
+      "source": "form"
+    },
+    {
+      "term": "vacancy rate",
+      "aliases": [
+        "vacancy rate"
+      ],
+      "short": "The vacancy rate here is a point-in-time fill measure: the share of listed positions that are unfilled in the selected snapshot (vacant divided by total listed positions). It describes a single moment, not a change over time.",
+      "url": "/state-plum.html",
+      "source": "form"
+    },
+    {
+      "term": "PSC",
+      "aliases": [
+        "PSC",
+        "Product/Service Code",
+        "Product or Service Code"
+      ],
+      "short": "PSC means Product or Service Code: the federal code that classifies what a contract bought, the item or service delivered (for example, R499 for other professional services). It says nothing about the vendor's industry; that is what NAICS does. The two are independent codings, not levels of one hierarchy.",
+      "url": "https://www.acquisition.gov/psc-manual",
+      "source": "gsa"
+    },
+    {
+      "term": "NAICS",
+      "aliases": [
+        "NAICS"
+      ],
+      "short": "NAICS means North American Industry Classification System: the code that classifies a vendor's industry (for example, 541511 for custom computer programming services). It describes who sold, not what was bought; what was bought is the PSC. One NAICS sector spans many PSCs and one PSC is sold by many industries, so the two are independent codings, not a hierarchy.",
+      "url": "https://www.census.gov/naics/",
+      "source": "census"
+    },
+    {
+      "term": "Foreign Service",
+      "aliases": [
+        "Foreign Service",
+        "Foreign Service personnel",
+        "Foreign Service Officer",
+        "FSO"
+      ],
+      "short": "The State Department's diplomatic corps, staffed separately from the Civil Service. OPM has not received data on Foreign Service personnel since March 2006, so they are absent from FedScope: State's workforce figure here counts Civil Service employees only.",
+      "url": "https://www.opm.gov/policy-data-oversight/data-analysis-documentation/federal-employment-reports/",
+      "source": "opm"
+    },
+    {
+      "term": "EHRI",
+      "aliases": [
+        "EHRI",
+        "Enterprise Human Resources Integration"
+      ],
+      "short": "OPM's government-wide personnel data system, the source behind FedScope. It covers roughly 96 percent of federal civilian non-Postal Executive Branch employees; the remainder are agencies and groups OPM does not collect.",
+      "url": "https://www.opm.gov/policy-data-oversight/data-analysis-documentation/federal-employment-reports/",
+      "source": "opm"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "updated": "2026-07-23",
+ "schema_version": "1.0",
+ "description": "Registry of external transparency data sources evaluated for FORM integration. Each source carries explicit provenance metadata: tier (A/B/C/D authority), temporal health, methodology, and rationale for inclusion or exclusion.",
+ "sources": {
+  "opm_fedscope": {
+   "id": "opm_fedscope",
+   "name": "OPM FedScope",
+   "full_name": "U.S. Office of Personnel Management, FedScope Employment cubes",
+   "url": "https://www.fedscope.opm.gov/",
+   "tier": "A",
+   "tier_rationale": "Federal HR system of record. OPM is the statutory source for governmentwide workforce data.",
+   "data_type": "Governmentwide employment counts by agency, occupation, grade, age, length of service",
+   "mvp": true,
+   "temporal_notes": "MVP uses the January 2025 and August 2026 Employment cubes; [internal data file, not in this copy] keeps September 2024 as its baseline.",
+   "evaluated_at": "2026-07-22",
+   "evaluator": "FORM"
+  },
+  "opm_workforce_changes": {
+   "id": "opm_workforce_changes",
+   "name": "OPM Workforce Changes",
+   "full_name": "U.S. Office of Personnel Management, Federal Workforce Data, Workforce Changes (EHRI Dynamics)",
+   "url": "https://data.opm.gov/explore-data/analytics/workforce-changes",
+   "tier": "A",
+   "tier_rationale": "Federal HR system of record. OPM publishes separations from its Enterprise Human Resources Integration (EHRI) data.",
+   "data_type": "Federal employee separations by agency and type",
+   "mvp": true,
+   "temporal_notes": "Workforce page uses the period since January 20, 2025, through August 2026, from OPM release 1.16.1, site updated October 7, 2026.",
+   "evaluated_at": "2026-11-06",
+   "evaluator": "FORM"
+  },
+  "usaspending": {
+   "id": "usaspending",
+   "name": "USASpending.gov",
+   "full_name": "USASpending.gov (U.S. Department of the Treasury)",
+   "url": "https://www.usaspending.gov/",
+   "tier": "A",
+   "tier_rationale": "Official federal spending transparency system mandated by the DATA Act (2014).",
+   "data_type": "Federal budgetary resources by agency, contract awards, recipients, and parent/child recipient hierarchy",
+   "mvp": true,
+   "temporal_notes": "Federal Overview and Contracting pages draw on FY2024-FY2025 award data and agency budgetary resources by fiscal year.",
+   "evaluated_at": "2026-07-22",
+   "evaluator": "FORM"
+  },
+  "opm_plum": {
+   "id": "opm_plum",
+   "name": "OPM PLUM Data",
+   "full_name": "U.S. Office of Personnel Management, PLUM Reporting (Plum Book positions)",
+   "url": "https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/",
+   "tier": "A",
+   "tier_rationale": "Statutory listing of federal policy and supporting positions subject to noncompetitive appointment.",
+   "data_type": "Political appointment positions across federal agencies",
+   "mvp": true,
+   "temporal_notes": "Appointees page uses current data from OPM's Executive & Schedule C System (ESCS) as retrieved September 29, 2026, an Internet Archive capture for July 2025, and OPM's archive of the prior administration's PLUM data for January 2025.",
+   "evaluated_at": "2026-07-22",
+   "evaluator": "FORM"
+  }
+ },
+ "tier_definitions": {
+  "A": "Primary government APIs, official agency-maintained data",
+  "B": "Oversight/synthesized, multi-source standardized formats",
+  "C": "FORM derived from primary sources",
+  "D": "External references, unofficial aggregations, AI-assisted compilations"
+ },
+ "phase_2_infrastructure": {
+  "vault": "js/components/provenance-vault.js",
+  "conflicts": "js/components/conflict-detection.js",
+  "citations": "js/components/citation-manager.js",
+  "badges": "js/components/provenance-badge.js"
+ }
+}

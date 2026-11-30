@@ -1,0 +1,83 @@
+{
+  "agency": "dhs",
+  "agency_name": "Department of Homeland Security",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "DEPLOYED RESOURCES LLC",
+      "recipient_id": null,
+      "amount": 1559950628.85,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PARAGON SYSTEMS INC",
+      "recipient_id": null,
+      "amount": 511204694.4,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "THE GEO GROUP, INC.",
+      "recipient_id": null,
+      "amount": 459450458.35,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DELOITTE CONSULTING LLP",
+      "recipient_id": null,
+      "amount": 412412268.22,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CSI AVIATION, INC",
+      "recipient_id": null,
+      "amount": 344730018.03,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "AUSTAL USA, LLC",
+      "recipient_id": null,
+      "amount": 309624083.0,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "recipient_id": null,
+      "amount": 302354045.41,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "B.I. INCORPORATED",
+      "recipient_id": null,
+      "amount": 288316597.74,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BCCG A JOINT VENTURE",
+      "recipient_id": null,
+      "amount": 287037592.0,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LOYAL SOURCE GOVERNMENT SERVICES LLC",
+      "recipient_id": null,
+      "amount": 281519325.12,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:54:49.797607",
+  "cached": false
+}

@@ -1,0 +1,1078 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+/* Custom styles for State Capacity Tracking website */
+/* NSF-inspired light theme - professional federal design */
+
+:root {
+    /* NSF Primary Colors */
+    --nsf-blue: #0071BC;
+    --nsf-blue-dark: #205493;
+    --nsf-blue-darkest: #112E51;
+    --nsf-cyan: #02BFE7;
+    --nsf-cyan-light: #9BDAF1;
+
+    /* Backgrounds */
+    --bg-primary: #F5FBFC;
+    --bg-card: #FFFFFF;
+    --bg-header: #112E51;
+
+    /* Borders */
+    --border-primary: #AEB0B5;
+    --border-secondary: #D6D7D9;
+    --border-light: #E4E2E0;
+
+    /* Text */
+    --text-primary: #212121;
+    --text-secondary: #323A45;
+    --text-muted: #5B616B;
+    --text-inverse: #FFFFFF;
+
+    /* Accents */
+    --accent-primary: #0071BC;
+    --accent-primary-dark: #205493;
+    --accent-red: #E31C3D;
+    --accent-green: #2E8540;
+    --accent-yellow: #FDB81E;
+
+    /* Legacy mappings for compatibility */
+    --accent-purple: #0071BC;
+    --accent-purple-dark: #205493;
+}
+
+/* One text face and one monospace face site-wide (font audit 2026-10-24,
+   [internal script, not in this copy]). Form controls and code otherwise take the
+   browser's defaults (Arial, bare monospace). */
+button, input, select, textarea, option {
+    font-family: inherit;
+}
+
+code, pre, kbd, samp {
+    font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+
+/* Stat card hover effect */
+.stat-card {
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    border-color: var(--border-secondary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Error page styles */
+.error-content {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.error-code {
+    font-size: 8rem;
+    font-weight: bold;
+    color: #d1d5db;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.error-message h2 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.error-message p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.suggested-links {
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.suggested-links h3 {
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.suggested-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.suggested-links li {
+    margin-bottom: 0.5rem;
+}
+
+.suggested-links a {
+    color: var(--accent-primary);
+    text-decoration: none;
+}
+
+.suggested-links a:hover {
+    text-decoration: underline;
+}
+
+/* Card load animation */
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-animate {
+    opacity: 0;
+    animation: cardFadeIn 0.3s ease-out forwards;
+}
+
+/* Stagger delays for sequential card loading */
+.card-animate:nth-child(1) { animation-delay: 0ms; }
+.card-animate:nth-child(2) { animation-delay: 50ms; }
+.card-animate:nth-child(3) { animation-delay: 100ms; }
+.card-animate:nth-child(4) { animation-delay: 150ms; }
+.card-animate:nth-child(5) { animation-delay: 200ms; }
+.card-animate:nth-child(6) { animation-delay: 250ms; }
+.card-animate:nth-child(7) { animation-delay: 300ms; }
+.card-animate:nth-child(8) { animation-delay: 350ms; }
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .card-animate {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+/* Bureau card styling */
+.bureau-card {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.bureau-card:hover {
+    border-color: var(--accent-purple);
+    background-color: rgba(167, 139, 250, 0.05);
+}
+
+.bureau-card.expanded {
+    border-color: var(--accent-purple);
+}
+
+/* Bureau card content */
+.bureau-card-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.bureau-card-content.show {
+    max-height: 3000px;
+    transition: max-height 0.5s ease-in;
+}
+
+/* Category list item */
+.category-item {
+    padding: 0.75rem 1rem;
+    background-color: rgba(107, 114, 128, 0.1);
+    border-left: 3px solid var(--accent-purple);
+    border-radius: 0.25rem;
+    transition: all 0.2s ease;
+}
+
+.category-item:hover {
+    background-color: rgba(167, 139, 250, 0.1);
+    border-left-color: var(--accent-purple-dark);
+}
+
+/* Metric badge */
+.metric-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.metric-badge.positive {
+    background-color: rgba(52, 211, 153, 0.2);
+    color: var(--accent-green);
+}
+
+.metric-badge.negative {
+    background-color: rgba(248, 113, 113, 0.2);
+    color: var(--accent-red);
+}
+
+.metric-badge.neutral {
+    background-color: rgba(156, 163, 175, 0.2);
+    color: var(--text-secondary);
+}
+
+/* Detail panel animations */
+#bureau-detail {
+    animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Data table */
+.data-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.data-table th {
+    background-color: rgba(107, 114, 128, 0.2);
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-align: left;
+    padding: 0.75rem 1rem;
+    border-bottom: 2px solid var(--border-primary);
+}
+
+.data-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border-primary);
+    color: var(--text-primary);
+}
+
+.data-table tr:hover td {
+    background-color: rgba(167, 139, 250, 0.05);
+}
+
+/* Loading state */
+.loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.loading::after {
+    content: "Loading...";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+}
+
+/* Responsive chart containers */
+.chart-container {
+    position: relative;
+    height: 400px;
+}
+
+@media (max-width: 768px) {
+    .chart-container {
+        height: 300px;
+    }
+}
+
+/* Icon styles */
+.icon {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+}
+
+.icon-chevron {
+    transition: transform 0.2s ease;
+    width: 1.25rem !important;
+    height: 1.25rem !important;
+}
+
+.icon-chevron.rotated {
+    transform: rotate(180deg);
+}
+
+/* Force SVG sizing for Tailwind classes */
+svg.w-4 {
+    width: 1rem !important;
+    height: 1rem !important;
+}
+
+svg.w-5 {
+    width: 1.25rem !important;
+    height: 1.25rem !important;
+}
+
+svg.w-8 {
+    width: 2rem !important;
+    height: 2rem !important;
+}
+
+/* Truncated text with expand */
+.text-truncated {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.text-truncated.expanded {
+    -webkit-line-clamp: unset;
+}
+
+/* Custom scrollbar for detail panel */
+#bureau-detail::-webkit-scrollbar {
+    width: 8px;
+}
+
+#bureau-detail::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+}
+
+#bureau-detail::-webkit-scrollbar-thumb {
+    background: var(--border-secondary);
+    border-radius: 4px;
+}
+
+#bureau-detail::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-purple);
+}
+
+/* View tab buttons (for federal analysis page) */
+.view-tab {
+    padding: 0.5rem 1rem;
+    background-color: #FFFFFF;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-primary);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.view-tab:hover {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border-color: var(--nsf-blue);
+}
+
+.view-tab.active {
+    background-color: var(--nsf-blue);
+    color: var(--text-inverse);
+    border-color: var(--nsf-blue);
+}
+
+/* Segmented view toggles (demographics, contracts, packed bubbles).
+   VQA H4 (2026-07-19): the selected state used to be written as inline
+   style.background/style.color inside three separate click handlers, so on
+   first paint no button looked selected and the user saw two identical
+   buttons with no indication of which view they were already looking at.
+   Defining the state here lets each page set .active at render time and lets
+   the handlers just move the class. */
+.demographics-toggle,
+.contract-toggle,
+.bubble-toggle {
+    padding: 6px 12px;
+    background: transparent;
+    color: #374151;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.demographics-toggle:hover,
+.contract-toggle:hover,
+.bubble-toggle:hover {
+    background: #e5e7eb;
+    color: #1f2937;
+}
+
+.demographics-toggle.active,
+.contract-toggle.active,
+.bubble-toggle.active {
+    background: #1e40af;
+    color: #ffffff;
+}
+
+/* Keyboard focus must stay visible against the filled active state. */
+.demographics-toggle:focus-visible,
+.contract-toggle:focus-visible,
+.bubble-toggle:focus-visible {
+    outline: 2px solid #1e40af;
+    outline-offset: 2px;
+}
+
+/* Plum bureau rows are expandable controls (role=button, tabindex=0).
+   VQA H1 (2026-07-19): they were click-only, so a keyboard user could not
+   reach them at all. Now that they are focusable, the focus ring has to be
+   visible or tabbing through 86 rows gives no indication of position. */
+#bureau-tbody tr[role="button"] {
+    cursor: pointer;
+}
+
+#bureau-tbody tr[role="button"]:hover {
+    background: #f1f5f9;
+}
+
+#bureau-tbody tr[role="button"]:focus-visible {
+    outline: 2px solid #1e40af;
+    outline-offset: -2px;
+    background: #eff6ff;
+}
+
+/* Category content (for expandable sections in federal analysis) */
+.category-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.category-content.show {
+    max-height: 3000px;
+    transition: max-height 0.5s ease-in;
+}
+
+/* ============================================
+   AESTHETIC IMPROVEMENTS (Jan 2026)
+   ============================================ */
+
+/* 1. Navigation link spacing (gap-* not in Tailwind build) */
+nav[aria-label="Main navigation"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem; /* Modern browsers */
+}
+
+nav[aria-label="Main navigation"] a {
+    margin-right: 0.5rem; /* Fallback for older browsers */
+    margin-bottom: 0.25rem;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.375rem;
+    transition: all 0.2s ease;
+}
+
+nav[aria-label="Main navigation"] a:last-child {
+    margin-right: 0;
+}
+
+/* 2. Enhanced card shadows and borders */
+.stat-card,
+.bureau-card,
+.category-card,
+section > div.bg-white {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+    border: 1px solid var(--border-secondary);
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover,
+.bureau-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+}
+
+/* 3. Stats card number prominence */
+.stat-card .text-3xl,
+.stat-card [class*="font-bold"]:not(.text-sm):not(.text-xs) {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.stat-card .text-gray-600,
+.stat-card .text-sm {
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+}
+
+/* 4. Severity color coding for bureau rows */
+.severity-decimated,
+.bureau-row[data-severity="decimated"] {
+    border-left: 4px solid var(--accent-red);
+    background: linear-gradient(90deg, rgba(227, 28, 61, 0.05) 0%, transparent 20%);
+}
+
+.severity-heavy,
+.bureau-row[data-severity="heavy"] {
+    border-left: 4px solid #F97316;
+    background: linear-gradient(90deg, rgba(249, 115, 22, 0.05) 0%, transparent 20%);
+}
+
+.severity-moderate,
+.bureau-row[data-severity="moderate"] {
+    border-left: 4px solid var(--accent-yellow);
+    background: linear-gradient(90deg, rgba(253, 184, 30, 0.05) 0%, transparent 20%);
+}
+
+.severity-light,
+.bureau-row[data-severity="light"] {
+    border-left: 4px solid var(--accent-green);
+    background: linear-gradient(90deg, rgba(46, 133, 64, 0.05) 0%, transparent 20%);
+}
+
+.severity-minimal,
+.bureau-row[data-severity="minimal"] {
+    border-left: 4px solid var(--nsf-blue);
+    background: linear-gradient(90deg, rgba(0, 113, 188, 0.03) 0%, transparent 20%);
+}
+
+/* Severity badges */
+.severity-badge {
+    display: inline-block;
+    padding: 0.125rem 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+}
+
+.severity-badge.decimated {
+    background-color: rgba(227, 28, 61, 0.15);
+    color: var(--accent-red);
+}
+
+.severity-badge.heavy {
+    background-color: rgba(249, 115, 22, 0.15);
+    color: #C2410C;
+}
+
+.severity-badge.moderate {
+    background-color: rgba(253, 184, 30, 0.15);
+    color: #92400E;
+}
+
+.severity-badge.light {
+    background-color: rgba(46, 133, 64, 0.15);
+    color: var(--accent-green);
+}
+
+.severity-badge.minimal {
+    background-color: rgba(0, 113, 188, 0.15);
+    color: var(--nsf-blue-dark);
+}
+
+/* 5. Typography scale tightening */
+h1 { font-size: 1.875rem; line-height: 1.2; }
+h2 { font-size: 1.375rem; line-height: 1.3; }
+h3 { font-size: 1.125rem; line-height: 1.4; }
+
+main h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Compact label text */
+.text-xs, label, .label {
+    font-size: 0.75rem;
+}
+
+/* Data values should be larger than labels */
+.data-value {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* 6. Hover states for interactive elements */
+button:not(:disabled),
+a:not(.no-hover),
+.clickable {
+    transition: all 0.15s ease;
+}
+
+button:not(:disabled):hover,
+.clickable:hover {
+    opacity: 0.9;
+}
+
+/* Interactive row hover */
+.bureau-row,
+.agency-row,
+[role="button"] {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.bureau-row:hover,
+.agency-row:hover {
+    background-color: rgba(0, 113, 188, 0.04);
+}
+
+/* Focus states for accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--nsf-blue);
+    outline-offset: 2px;
+}
+
+/* Sources button styling */
+.sources-btn {
+    padding: 0.25rem 0.625rem;
+    font-size: 0.6875rem;
+    font-weight: 500;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-secondary);
+    border-radius: 0.25rem;
+    color: var(--text-muted);
+    transition: all 0.15s ease;
+}
+
+.sources-btn:hover {
+    background-color: var(--nsf-blue);
+    border-color: var(--nsf-blue);
+    color: white;
+}
+
+/* Compact padding for dense data displays */
+.compact-row {
+    padding: 0.5rem 0.75rem;
+}
+
+/* Visual rhythm - alternating row backgrounds */
+.striped-rows > *:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.02);
+}
+
+/* Enhanced Filter Bar Styles */
+.ledger-filterbar {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-secondary);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.ledger-filterbar .filter-row {
+    display: flex;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.ledger-filterbar .filter-row:last-child {
+    margin-bottom: 0;
+}
+
+.ledger-filter-input,
+.ledger-filter-amount,
+.ledger-filter-select {
+    flex: 1;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border-secondary);
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    transition: border-color 0.15s ease;
+}
+
+.ledger-filter-input {
+    flex: 2; /* Give search box more space */
+}
+
+.ledger-filter-input:focus,
+.ledger-filter-amount:focus,
+.ledger-filter-select:focus {
+    outline: none;
+    border-color: var(--nsf-blue);
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.ledger-filter-clear {
+    padding: 0.5rem 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-secondary);
+    border-radius: 0.375rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+
+.ledger-filter-clear:hover {
+    background: var(--nsf-blue);
+    border-color: var(--nsf-blue);
+    color: white;
+}
+
+/* Mobile responsive filters */
+@media (max-width: 768px) {
+    .ledger-filterbar .filter-row {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+/* Export button styling */
+.ledger-sortbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.export-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.5rem 0.875rem;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-secondary);
+    border-radius: 0.375rem;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.export-btn:hover {
+    background: var(--nsf-blue);
+    border-color: var(--nsf-blue);
+    color: white;
+}
+
+.export-btn:focus {
+    outline: 2px solid var(--nsf-blue);
+    outline-offset: 2px;
+}
+
+.export-btn:active {
+    transform: translateY(1px);
+}
+
+.export-icon {
+    font-size: 1rem;
+    line-height: 1;
+}
+
+/* Mobile responsive export button */
+@media (max-width: 768px) {
+    .ledger-sortbar {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: stretch;
+    }
+
+    .export-btn {
+        align-self: center;
+        width: fit-content;
+    }
+}
+
+/* CFPB Enhanced Navigation Styles */
+.cfpb-search-container {
+    position: relative;
+}
+
+.cfpb-search-container .search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-top: none;
+    border-radius: 0 0 0.5rem 0.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    z-index: 50;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.search-suggestion {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f3f4f6;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.search-suggestion:hover {
+    background-color: #f9fafb;
+}
+
+.search-suggestion:last-child {
+    border-bottom: none;
+}
+
+/* Quick action buttons */
+.quick-action-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-decoration: none;
+}
+
+.quick-action-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Cross-agency integration cards */
+.cross-agency-card {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.cross-agency-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Filter tags */
+.filter-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    background: #dbeafe;
+    color: #1e40af;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.filter-tag button {
+    margin-left: 0.5rem;
+    color: #2563eb;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.filter-tag button:hover {
+    color: #1d4ed8;
+}
+
+/* Results summary styling */
+.results-summary {
+    background: linear-gradient(135deg, #eff6ff 0%, #e0e7ff 100%);
+    border: 1px solid #c7d2fe;
+}
+
+/* Export and share buttons */
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border-radius: 0.375rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.action-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.action-btn-primary {
+    background-color: #2563eb;
+    color: white;
+}
+
+.action-btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.action-btn-secondary {
+    background-color: #059669;
+    color: white;
+}
+
+.action-btn-secondary:hover {
+    background-color: #047857;
+}
+
+/* Notification styles */
+.cfpb-notification {
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+    max-width: 300px;
+}
+
+/* Mobile responsive adjustments for CFPB features */
+@media (max-width: 768px) {
+    .cfpb-filters-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .quick-actions {
+        justify-content: center;
+        margin-top: 1rem;
+    }
+
+    .results-actions {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .action-btn {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+/* Animation keyframes */
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+.slide-in-right {
+    animation: slideInRight 0.3s ease-out;
+}
+
+.slide-out-right {
+    animation: slideOutRight 0.3s ease-in;
+}
+
+/* ============================================
+   END AESTHETIC IMPROVEMENTS
+   ============================================ */
+
+/* Entity consolidation indicators for contractor concentration */
+.dj-contractor-consolidated {
+    font-size: 0.875rem;
+    color: #059669; /* green-600 */
+    font-weight: 500;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.dj-contractor-consolidated::before {
+    content: "⚡";
+    font-size: 1rem;
+}
+
+/* Print styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .bureau-card-content,
+    .category-content {
+        max-height: none !important;
+    }
+}
+
+
+/* ---------------------------------------------------------------------------
+   Page abstract (TDY.75, 2026-09-08)
+
+   A short plain-language statement of what a page shows and why it matters,
+   placed above the first chart. Replaces the three jump rectangles on
+   /federal-analysis, which duplicated the sub-nav pills. The lead sentence is
+   the one thing a first-time reader should leave with; the body carries the
+   comparator framing and the coverage caveat.
+   --------------------------------------------------------------------------- */
+.page-abstract {
+    background: var(--surface, #fff);
+    border-bottom: 1px solid var(--border, #e5e5e5);
+    padding: 22px 0 24px;
+}
+
+.page-abstract-lead {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 20px;
+    line-height: 1.45;
+    color: var(--text-dark, #1a1a1a);
+    margin: 0 0 10px;
+    max-width: 68ch;
+}
+
+.page-abstract-body {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-muted, #4a4a4a);
+    margin: 0;
+    max-width: 78ch;
+}
+
+.page-abstract-body a {
+    color: var(--accent-secondary, #2e5a87);
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .page-abstract-lead { font-size: 18px; }
+    .page-abstract-body { font-size: 14px; }
+}
+
+/* Landing hero (federal-analysis.html): title and description only. */
+.covid-theme .hero.hero-landing { padding: 44px 0 32px; }
+.covid-theme .hero-landing .hero-what { font-size: 20px; color: var(--ink, #1a1a1a); }
+
+/* Data-note markers ([internal file, not in this copy]): a small link beside a value
+   that opens its entry on [page not in this copy]. Hidden by the `hidden`
+   attribute for roles that cannot open that page. */
+.data-note-marker {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #92400e;
+    background: #fef3c7;
+    border-radius: 999px;
+    padding: 1px 8px;
+    margin: 2px 0 2px 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+.data-note-marker[hidden] { display: none; }
+.data-note-marker:hover { text-decoration: underline; }
+.data-note-also { display: block; font-size: 11px; color: #6b7280; margin-top: 2px; }

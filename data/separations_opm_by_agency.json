@@ -1,0 +1,337 @@
+{
+  "version": "1.0.0",
+  "created": "2026-11-04",
+  "source": "OPM Workforce Changes analytics export (data.opm.gov/explore-data/analytics/workforce-changes), EHRI Dynamics dataset. Per-agency separations/accessions/net-change for the window since 2025-01-20 through August 2026. OPM release 1.16.1 (site updated 2026-10-07). Raw CSV in the project's raw-data store, under Fedscope/2025 Separations/opm-analytics-export_202501-20-to-202608/. Department names crosswalked via data/opm_agency_name_crosswalk.json (DEPARTMENT OF WAR = DoD). Regenerate: uv run python3 scripts/build_opm_separations_display.py",
+  "period": "Since January 20, 2025, through August 2026",
+  "note": "separation_pct uses the FedScope Jan-2025 per-agency headcount (data/fedscope_employment_202501_by_agency.json) as the denominator -- a point-in-time snapshot, NOT a period-average workforce; the Rate view is snapshot-normalized. Agencies with no baseline match (e.g. the Non-CFO aggregate) carry separation_pct=null and are omitted from the rate view; never fabricate a denominator. DRP is OPM's own native category (139,978 governmentwide).",
+  "totals": {
+    "separations": 494619,
+    "hires": 230590,
+    "net_change": -264029,
+    "drp": 139978,
+    "other": 354641,
+    "agency_count": 25,
+    "note": "Governmentwide totals from the OPM Workforce Changes headline block."
+  },
+  "separation_types": [
+    {
+      "type": "Deferred Resignation Program (DRP)",
+      "count": 139978,
+      "pct": "28%",
+      "pie_slice": true,
+      "note": "Employees who agreed to separate by 2025-09-30 (or 2025-12-31 if retirement-eligible) with full pay during administrative leave. OPM native category."
+    },
+    {
+      "type": "Other separations",
+      "count": 354641,
+      "pct": "72%",
+      "pie_slice": true,
+      "note": "All non-DRP separations (retirements, resignations, RIF, etc.)."
+    }
+  ],
+  "drp_breakdown": [
+    {
+      "type": "Resignation",
+      "count": 67904
+    },
+    {
+      "type": "Voluntary retirement",
+      "count": 53230
+    },
+    {
+      "type": "Early retirement",
+      "count": 18096
+    },
+    {
+      "type": "Other",
+      "count": 542
+    },
+    {
+      "type": "Other retirement",
+      "count": 157
+    },
+    {
+      "type": "Transfer out",
+      "count": 48
+    }
+  ],
+  "drp_breakdown_note": "DRP sub-types sum to 139,977, vs the OPM headline DRP total of 139,978 (off by 1). This is a rounding artifact in OPM's own export, not a processing error; the headline figure is authoritative for the DRP-vs-Other doughnut.",
+  "agencies": [
+    {
+      "name": "Department of Defense",
+      "short_name": "DoD",
+      "separations": 146355,
+      "hires": 62775,
+      "net_change": -83580,
+      "net_change_pct": -10.8,
+      "avg_workforce": 774572,
+      "separation_pct": 18.9,
+      "fact_key": "defense",
+      "opm_label": "DEPARTMENT OF WAR"
+    },
+    {
+      "name": "Department of the Treasury",
+      "short_name": "Treasury",
+      "separations": 39374,
+      "hires": 5784,
+      "net_change": -33590,
+      "net_change_pct": -28.8,
+      "avg_workforce": 116709,
+      "separation_pct": 33.7,
+      "fact_key": "treasury"
+    },
+    {
+      "name": "Department of Agriculture",
+      "short_name": "USDA",
+      "separations": 29820,
+      "hires": 13147,
+      "net_change": -16673,
+      "net_change_pct": -18.5,
+      "avg_workforce": 90314,
+      "separation_pct": 33.0,
+      "fact_key": "ag"
+    },
+    {
+      "name": "Department of Veterans Affairs",
+      "short_name": "VA",
+      "separations": 78945,
+      "hires": 53635,
+      "net_change": -25310,
+      "net_change_pct": -5.3,
+      "avg_workforce": 479003,
+      "separation_pct": 16.5,
+      "fact_key": "va"
+    },
+    {
+      "name": "Department of the Interior",
+      "short_name": "Interior",
+      "separations": 23162,
+      "hires": 17887,
+      "net_change": -5275,
+      "net_change_pct": -8.3,
+      "avg_workforce": 63774,
+      "separation_pct": 36.3,
+      "fact_key": null
+    },
+    {
+      "name": "Department of Homeland Security",
+      "short_name": "DHS",
+      "separations": 40747,
+      "hires": 35769,
+      "net_change": -4978,
+      "net_change_pct": -2.1,
+      "avg_workforce": 231795,
+      "separation_pct": 17.6,
+      "fact_key": "dhs"
+    },
+    {
+      "name": "General Services Administration",
+      "short_name": "GSA",
+      "separations": 5879,
+      "hires": 258,
+      "net_change": -5621,
+      "net_change_pct": -42.1,
+      "avg_workforce": 13367,
+      "separation_pct": 44.0,
+      "fact_key": null
+    },
+    {
+      "name": "Department of Transportation",
+      "short_name": "DOT",
+      "separations": 11037,
+      "hires": 6413,
+      "net_change": -4624,
+      "net_change_pct": -8.1,
+      "avg_workforce": 57423,
+      "separation_pct": 19.2,
+      "fact_key": "transportation"
+    },
+    {
+      "name": "National Aeronautics and Space Administration",
+      "short_name": "NASA",
+      "separations": 4767,
+      "hires": 3138,
+      "net_change": -1629,
+      "net_change_pct": -9.0,
+      "avg_workforce": 18078,
+      "separation_pct": 26.4,
+      "fact_key": null
+    },
+    {
+      "name": "Department of Justice",
+      "short_name": "DOJ",
+      "separations": 20665,
+      "hires": 11777,
+      "net_change": -8888,
+      "net_change_pct": -7.6,
+      "avg_workforce": 116718,
+      "separation_pct": 17.7,
+      "fact_key": "doj"
+    },
+    {
+      "name": "Non-CFO Act Agencies",
+      "short_name": "Non-CFO",
+      "separations": 12087,
+      "hires": 2794,
+      "net_change": -9293,
+      "net_change_pct": null,
+      "avg_workforce": null,
+      "separation_pct": null,
+      "fact_key": null
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "short_name": "EPA",
+      "separations": 4884,
+      "hires": 250,
+      "net_change": -4634,
+      "net_change_pct": -27.4,
+      "avg_workforce": 16931,
+      "separation_pct": 28.8,
+      "fact_key": null
+    },
+    {
+      "name": "Department of Housing and Urban Development",
+      "short_name": "HUD",
+      "separations": 3222,
+      "hires": 250,
+      "net_change": -2972,
+      "net_change_pct": -33.8,
+      "avg_workforce": 8791,
+      "separation_pct": 36.7,
+      "fact_key": "hud"
+    },
+    {
+      "name": "Department of Labor",
+      "short_name": "Labor",
+      "separations": 3847,
+      "hires": 693,
+      "net_change": -3154,
+      "net_change_pct": -22.2,
+      "avg_workforce": 14237,
+      "separation_pct": 27.0,
+      "fact_key": "labor"
+    },
+    {
+      "name": "Department of Energy",
+      "short_name": "Energy",
+      "separations": 3922,
+      "hires": 958,
+      "net_change": -2964,
+      "net_change_pct": -16.8,
+      "avg_workforce": 17592,
+      "separation_pct": 22.3,
+      "fact_key": "energy"
+    },
+    {
+      "name": "Small Business Administration",
+      "short_name": "SBA",
+      "separations": 3995,
+      "hires": 495,
+      "net_change": -3500,
+      "net_change_pct": -40.9,
+      "avg_workforce": 8562,
+      "separation_pct": 46.7,
+      "fact_key": null
+    },
+    {
+      "name": "Department of Commerce",
+      "short_name": "Commerce",
+      "separations": 13771,
+      "hires": 6607,
+      "net_change": -7164,
+      "net_change_pct": -14.7,
+      "avg_workforce": 48803,
+      "separation_pct": 28.2,
+      "fact_key": "commerce"
+    },
+    {
+      "name": "Department of Health and Human Services",
+      "short_name": "HHS",
+      "separations": 24449,
+      "hires": 4075,
+      "net_change": -20374,
+      "net_change_pct": -21.8,
+      "avg_workforce": 93397,
+      "separation_pct": 26.2,
+      "fact_key": "hhs"
+    },
+    {
+      "name": "Social Security Administration",
+      "short_name": "SSA",
+      "separations": 9517,
+      "hires": 1754,
+      "net_change": -7763,
+      "net_change_pct": -13.5,
+      "avg_workforce": 57384,
+      "separation_pct": 16.6,
+      "fact_key": null
+    },
+    {
+      "name": "Office of Personnel Management",
+      "short_name": "OPM",
+      "separations": 1264,
+      "hires": 231,
+      "net_change": -1033,
+      "net_change_pct": -33.8,
+      "avg_workforce": 3055,
+      "separation_pct": 41.4,
+      "fact_key": null
+    },
+    {
+      "name": "Department of State",
+      "short_name": "State",
+      "separations": 4437,
+      "hires": 1247,
+      "net_change": -3190,
+      "net_change_pct": -22.0,
+      "avg_workforce": 14478,
+      "separation_pct": 30.6,
+      "fact_key": "state"
+    },
+    {
+      "name": "National Science Foundation",
+      "short_name": "NSF",
+      "separations": 647,
+      "hires": 50,
+      "net_change": -597,
+      "net_change_pct": -35.1,
+      "avg_workforce": 1699,
+      "separation_pct": 38.1,
+      "fact_key": null
+    },
+    {
+      "name": "U.S. Agency for International Development",
+      "short_name": "USAID",
+      "separations": 4828,
+      "hires": 66,
+      "net_change": -4762,
+      "net_change_pct": -95.8,
+      "avg_workforce": 4969,
+      "separation_pct": 97.2,
+      "fact_key": "usaid"
+    },
+    {
+      "name": "Department of Education",
+      "short_name": "Education",
+      "separations": 2340,
+      "hires": 370,
+      "net_change": -1970,
+      "net_change_pct": -47.9,
+      "avg_workforce": 4111,
+      "separation_pct": 56.9,
+      "fact_key": "education"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "short_name": "NRC",
+      "separations": 658,
+      "hires": 167,
+      "net_change": -491,
+      "net_change_pct": -16.8,
+      "avg_workforce": 2926,
+      "separation_pct": 22.5,
+      "fact_key": null
+    }
+  ]
+}

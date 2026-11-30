@@ -1,0 +1,833 @@
+{
+ "fetched_at": "2026-02-12T23:25:44.675778",
+ "source": "USASpending.gov API",
+ "agencies": {
+  "state": {
+   "agency_code": "019",
+   "fiscal_years": {
+    "2026": {
+     "budget": 61689287350.31,
+     "obligated": 5321156723.38,
+     "outlayed": 12855769929.7
+    },
+    "2025": {
+     "budget": 79024742379.05,
+     "obligated": 44468610026.04,
+     "outlayed": 45143093710.79
+    },
+    "2024": {
+     "budget": 86961667023.59,
+     "obligated": 57575147990.63,
+     "outlayed": 54133149154.23
+    },
+    "2023": {
+     "budget": 84032660946.18,
+     "obligated": 51730909372.99,
+     "outlayed": 49141270714.41
+    },
+    "2022": {
+     "budget": 82745570787.88,
+     "obligated": 52914166204.5,
+     "outlayed": 47600704178.49
+    },
+    "2021": {
+     "budget": 79657477368.96,
+     "obligated": 50699901063.2,
+     "outlayed": 49098579358.71
+    },
+    "2020": {
+     "budget": 76727880138.17,
+     "obligated": 49143222395.2,
+     "outlayed": 45801304984.46
+    },
+    "2019": {
+     "budget": 74622739441.81,
+     "obligated": 43623907071.05,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 72103426153.03,
+     "obligated": 42993490049.64,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 70696979174.49,
+     "obligated": 43530311704.72,
+     "outlayed": null
+    }
+   }
+  },
+  "va": {
+   "agency_code": "036",
+   "fiscal_years": {
+    "2026": {
+     "budget": 517777206639.85,
+     "obligated": 118742674733.49,
+     "outlayed": 156007527520.25
+    },
+    "2025": {
+     "budget": 458775858774.24,
+     "obligated": 412393503627.75,
+     "outlayed": 404935929341.22
+    },
+    "2024": {
+     "budget": 405829025008.46,
+     "obligated": 367899875444.21,
+     "outlayed": 347998412337.48
+    },
+    "2023": {
+     "budget": 377439923705.81,
+     "obligated": 324410305628.4,
+     "outlayed": 317616787902.52
+    },
+    "2022": {
+     "budget": 336140043685.34,
+     "obligated": 283486478580.6,
+     "outlayed": 288282367684.19
+    },
+    "2021": {
+     "budget": 306294295107.65,
+     "obligated": 256898873597.48,
+     "outlayed": 250555119082.92
+    },
+    "2020": {
+     "budget": 266302225776.41,
+     "obligated": 244599441165.43,
+     "outlayed": 233849178283.31
+    },
+    "2019": {
+     "budget": 237847393473.01,
+     "obligated": 216784441071.28,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 229872438117.02,
+     "obligated": 204818097977.83,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 213704858456.67,
+     "obligated": 191723947232.46,
+     "outlayed": null
+    }
+   }
+  },
+  "doj": {
+   "agency_code": "015",
+   "fiscal_years": {
+    "2026": {
+     "budget": 60020146129.32,
+     "obligated": 16121111870.89,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 79483838493.75,
+     "obligated": 50454183477.6,
+     "outlayed": 52345326420.1
+    },
+    "2024": {
+     "budget": 67061299651.16,
+     "obligated": 52006258903.46,
+     "outlayed": 52385538082.59
+    },
+    "2023": {
+     "budget": 69198013003.84,
+     "obligated": 55576215204.85,
+     "outlayed": 51449631893.11
+    },
+    "2022": {
+     "budget": 59259622793.72,
+     "obligated": 49684118644.77,
+     "outlayed": 45873755604.44
+    },
+    "2021": {
+     "budget": 54641326845.54,
+     "obligated": 44310527077.8,
+     "outlayed": 46156170622.97
+    },
+    "2020": {
+     "budget": 55475101557.58,
+     "obligated": 47420465932.45,
+     "outlayed": 46274434444.13
+    },
+    "2019": {
+     "budget": 55761272144.31,
+     "obligated": 42341175319.89,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 55660923546.73,
+     "obligated": 39970356916.65,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 53462142734.57,
+     "obligated": 41400905158.91,
+     "outlayed": null
+    }
+   }
+  },
+  "ag": {
+   "agency_code": "012",
+   "fiscal_years": {
+    "2026": {
+     "budget": 449817475095.81,
+     "obligated": 28901819476.97,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 463595143994.27,
+     "obligated": 276630012349.95,
+     "outlayed": null
+    },
+    "2024": {
+     "budget": 437203384922.49,
+     "obligated": 253918299873.67,
+     "outlayed": null
+    },
+    "2023": {
+     "budget": 475155999521.89,
+     "obligated": 296599267877.18,
+     "outlayed": null
+    },
+    "2022": {
+     "budget": 431862412285.9,
+     "obligated": 286908446288.4,
+     "outlayed": null
+    },
+    "2021": {
+     "budget": 392371979973.22,
+     "obligated": 260036840187.43,
+     "outlayed": null
+    },
+    "2020": {
+     "budget": 322370908923.19,
+     "obligated": 290656732311.3,
+     "outlayed": null
+    },
+    "2019": {
+     "budget": 242451803717.47,
+     "obligated": 204692683254.95,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 224372520297.27,
+     "obligated": 183549040915.82,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 220459743630.97,
+     "obligated": 135669747833.62,
+     "outlayed": null
+    }
+   }
+  },
+  "commerce": {
+   "agency_code": "013",
+   "fiscal_years": {
+    "2026": {
+     "budget": 34374847879.92,
+     "obligated": 3039649020.63,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 91383627355.44,
+     "obligated": 71825784798.61,
+     "outlayed": 38055562694.14
+    },
+    "2024": {
+     "budget": 121945362728.62,
+     "obligated": 48359771966.17,
+     "outlayed": 21341405971.24
+    },
+    "2023": {
+     "budget": 130658939364.37,
+     "obligated": 22132409140.55,
+     "outlayed": 18297339322.39
+    },
+    "2022": {
+     "budget": 100468330202.17,
+     "obligated": 21690366412.92,
+     "outlayed": 17981516043.73
+    },
+    "2021": {
+     "budget": 27031097418.78,
+     "obligated": 18409239008.62,
+     "outlayed": 18998147269.32
+    },
+    "2020": {
+     "budget": 28087956556.31,
+     "obligated": 21930304603.47,
+     "outlayed": 21056829505.94
+    },
+    "2019": {
+     "budget": 23293607696.04,
+     "obligated": 17824854812.79,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 33181723459.34,
+     "obligated": 21840165931.75,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 24330298807.12,
+     "obligated": 15866437888.04,
+     "outlayed": null
+    }
+   }
+  },
+  "hhs": {
+   "agency_code": "075",
+   "fiscal_years": {
+    "2026": {
+     "budget": 2583134115181.89,
+     "obligated": 700039633788.1,
+     "outlayed": 1000653785741.07
+    },
+    "2025": {
+     "budget": 3129725212729.56,
+     "obligated": 2794349803088.6,
+     "outlayed": 2722170048224.94
+    },
+    "2024": {
+     "budget": 2864471437234.22,
+     "obligated": 2518647728970.53,
+     "outlayed": 2474861136576.6
+    },
+    "2023": {
+     "budget": 2841385336401.95,
+     "obligated": 2475673980552.7,
+     "outlayed": 2423434619295.49
+    },
+    "2022": {
+     "budget": 2735930560735.86,
+     "obligated": 2452969781323.39,
+     "outlayed": 2386740700799.28
+    },
+    "2021": {
+     "budget": 2660484066315.1,
+     "obligated": 2355524286884.46,
+     "outlayed": 2168495354978.76
+    },
+    "2020": {
+     "budget": 2439717280285.41,
+     "obligated": 2198882208891.79,
+     "outlayed": 2080749483939.36
+    },
+    "2019": {
+     "budget": 1923633100271.38,
+     "obligated": 1814270463757.37,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 1757688780468.86,
+     "obligated": 1679128003253.74,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 1681686676899.37,
+     "obligated": 1646989531123.68,
+     "outlayed": null
+    }
+   }
+  },
+  "education": {
+   "agency_code": "091",
+   "fiscal_years": {
+    "2026": {
+     "budget": 4573282.87,
+     "obligated": 3117126.87,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 190636961083.79,
+     "obligated": 179690157931.34,
+     "outlayed": 187970767574.49
+    },
+    "2024": {
+     "budget": 241658075055.27,
+     "obligated": 228967463538.8,
+     "outlayed": 273868344692.55
+    },
+    "2023": {
+     "budget": 274355384737.95,
+     "obligated": 254914423992.33,
+     "outlayed": 307047124904.73
+    },
+    "2022": {
+     "budget": 637703730583.83,
+     "obligated": 614723723752.84,
+     "outlayed": 668559224649.3
+    },
+    "2021": {
+     "budget": 497098126461.98,
+     "obligated": 457228091743.33,
+     "outlayed": 267293064539.51
+    },
+    "2020": {
+     "budget": 262614387592.49,
+     "obligated": 242593520560.57,
+     "outlayed": 218482624103.54
+    },
+    "2019": {
+     "budget": 137155916743.47,
+     "obligated": 120398801101.04,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 113129579695.59,
+     "obligated": 95226038979.19,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 152186993659.59,
+     "obligated": 139921868532.33,
+     "outlayed": null
+    }
+   }
+  },
+  "dhs": {
+   "agency_code": "070",
+   "fiscal_years": {
+    "2026": {
+     "budget": 349537498049.36,
+     "obligated": 37756573518.04,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 396844094127.43,
+     "obligated": 171203552614.18,
+     "outlayed": null
+    },
+    "2024": {
+     "budget": 176184894983.32,
+     "obligated": 140625065483.12,
+     "outlayed": null
+    },
+    "2023": {
+     "budget": 169379397503.14,
+     "obligated": 133715424269.44,
+     "outlayed": null
+    },
+    "2022": {
+     "budget": 173773033022.88,
+     "obligated": 133188239439.91,
+     "outlayed": null
+    },
+    "2021": {
+     "budget": 197908779587.72,
+     "obligated": 142035912465.86,
+     "outlayed": null
+    },
+    "2020": {
+     "budget": 195550298506.0,
+     "obligated": 160365575018.45,
+     "outlayed": null
+    },
+    "2019": {
+     "budget": 139231463744.96,
+     "obligated": 91630525352.5,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 153039419861.89,
+     "obligated": 106886283226.15,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 101176701717.16,
+     "obligated": 82181642249.31,
+     "outlayed": null
+    }
+   }
+  },
+  "defense": {
+   "agency_code": "097",
+   "fiscal_years": {
+    "2026": {
+     "budget": 1422204199256.95,
+     "obligated": 750169801359.65,
+     "outlayed": 882805971773.89
+    },
+    "2025": {
+     "budget": 2213230963902.27,
+     "obligated": 1451320548889.53,
+     "outlayed": 1342207853342.79
+    },
+    "2024": {
+     "budget": 1991791156124.69,
+     "obligated": 1393415222232.11,
+     "outlayed": 1273430787033.52
+    },
+    "2023": {
+     "budget": 1523433316840.06,
+     "obligated": 1330544104855.49,
+     "outlayed": 1201506818580.03
+    },
+    "2022": {
+     "budget": 1635073184398.36,
+     "obligated": 1189944864054.66,
+     "outlayed": 1158563273539.07
+    },
+    "2021": {
+     "budget": 1514296053257.55,
+     "obligated": 1146962263260.7,
+     "outlayed": 1093571051964.83
+    },
+    "2020": {
+     "budget": 1278882283176.59,
+     "obligated": 1130135336028.02,
+     "outlayed": 1035697795898.37
+    },
+    "2019": {
+     "budget": 1252639175378.39,
+     "obligated": 1154860031199.99,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 1261940994955.88,
+     "obligated": 1092438524753.46,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 1163404425401.68,
+     "obligated": 1014206206108.0,
+     "outlayed": null
+    }
+   }
+  },
+  "treasury": {
+   "agency_code": "020",
+   "fiscal_years": {
+    "2026": {
+     "budget": 3721993897579.42,
+     "obligated": 462896029886.86,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 2378074445400.83,
+     "obligated": 1953689394142.66,
+     "outlayed": 1951762873839.55
+    },
+    "2024": {
+     "budget": 2203032212292.41,
+     "obligated": 1773034280269.05,
+     "outlayed": 1755765641617.74
+    },
+    "2023": {
+     "budget": 2093128575426.11,
+     "obligated": 1644766940269.75,
+     "outlayed": 1635735469774.87
+    },
+    "2022": {
+     "budget": 1909755035874.35,
+     "obligated": 1451623206993.42,
+     "outlayed": 1558625263575.59
+    },
+    "2021": {
+     "budget": 2730223492637.85,
+     "obligated": 2188984081298.11,
+     "outlayed": 2073088903471.85
+    },
+    "2020": {
+     "budget": 2389439524606.83,
+     "obligated": 1566561954994.18,
+     "outlayed": 1542776583386.55
+    },
+    "2019": {
+     "budget": 1444608434549.93,
+     "obligated": 1078327377672.54,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 1405347328731.59,
+     "obligated": 1041301338675.78,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 1311923245157.46,
+     "obligated": 945941843810.26,
+     "outlayed": null
+    }
+   }
+  },
+  "labor": {
+   "agency_code": "1601",
+   "fiscal_years": {
+    "2026": {
+     "budget": 29187055517.24,
+     "obligated": 17658517530.52,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 75955972878.18,
+     "obligated": 70577614918.43,
+     "outlayed": 70787234430.18
+    },
+    "2024": {
+     "budget": 71283291210.68,
+     "obligated": 66293329420.52,
+     "outlayed": 67596776987.86
+    },
+    "2023": {
+     "budget": 64102745444.76,
+     "obligated": 58389543480.57,
+     "outlayed": 57651623000.09
+    },
+    "2022": {
+     "budget": 73274573172.99,
+     "obligated": 65773609001.2,
+     "outlayed": 75357101421.96
+    },
+    "2021": {
+     "budget": 656006745316.64,
+     "obligated": 648613298350.79,
+     "outlayed": 597340915687.58
+    },
+    "2020": {
+     "budget": 606447167107.31,
+     "obligated": 600858842745.78,
+     "outlayed": 579287382248.2
+    },
+    "2019": {
+     "budget": 54452326598.4,
+     "obligated": 49536149169.89,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 54674907501.05,
+     "obligated": 50250923527.15,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 56630621055.38,
+     "obligated": 52687214344.29,
+     "outlayed": null
+    }
+   }
+  },
+  "energy": {
+   "agency_code": "089",
+   "fiscal_years": {
+    "2026": {
+     "budget": 100366818511.07,
+     "obligated": 17299160514.87,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 143372995073.14,
+     "obligated": 98524875710.33,
+     "outlayed": 68745351385.78
+    },
+    "2024": {
+     "budget": 153410390283.76,
+     "obligated": 81727665979.08,
+     "outlayed": 65632933708.93
+    },
+    "2023": {
+     "budget": 148680986213.91,
+     "obligated": 71587391243.03,
+     "outlayed": 59626093220.24
+    },
+    "2022": {
+     "budget": 129982780925.26,
+     "obligated": 58269151692.0,
+     "outlayed": 51729528017.73
+    },
+    "2021": {
+     "budget": 61150016047.4,
+     "obligated": 53181045675.68,
+     "outlayed": 47967953249.04
+    },
+    "2020": {
+     "budget": 58894809206.4,
+     "obligated": 49399354932.76,
+     "outlayed": 45288163757.14
+    },
+    "2019": {
+     "budget": 56590287019.36,
+     "obligated": 47450430947.59,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 53678386708.51,
+     "obligated": 45120566097.96,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 49418048521.17,
+     "obligated": 41619913661.6,
+     "outlayed": null
+    }
+   }
+  },
+  "transportation": {
+   "agency_code": "069",
+   "fiscal_years": {
+    "2026": {
+     "budget": 222623653331.54,
+     "obligated": 17373993155.27,
+     "outlayed": 42949815374.3
+    },
+    "2025": {
+     "budget": 323419787921.75,
+     "obligated": 169614068976.54,
+     "outlayed": 144627702918.66
+    },
+    "2024": {
+     "budget": 293214676488.35,
+     "obligated": 152430343361.42,
+     "outlayed": 134708087675.45
+    },
+    "2023": {
+     "budget": 267807313633.93,
+     "obligated": 139004427069.39,
+     "outlayed": 124553398898.83
+    },
+    "2022": {
+     "budget": 375754443879.09,
+     "obligated": 268942277594.34,
+     "outlayed": 243585789416.51
+    },
+    "2021": {
+     "budget": 263405732620.59,
+     "obligated": 165258604935.8,
+     "outlayed": 148671560498.06
+    },
+    "2020": {
+     "budget": 207914704940.75,
+     "obligated": 147409620706.53,
+     "outlayed": 124839785753.57
+    },
+    "2019": {
+     "budget": 159297949977.64,
+     "obligated": 98873363842.31,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 151613921146.35,
+     "obligated": 96155238475.04,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 140653791390.93,
+     "obligated": 91137594011.94,
+     "outlayed": null
+    }
+   }
+  },
+  "hud": {
+   "agency_code": "086",
+   "fiscal_years": {
+    "2026": {
+     "budget": 275088549583.33,
+     "obligated": 23798933019.26,
+     "outlayed": 28192718282.12
+    },
+    "2025": {
+     "budget": 322553564283.29,
+     "obligated": 90532059832.78,
+     "outlayed": 89883738203.95
+    },
+    "2024": {
+     "budget": 283457102340.09,
+     "obligated": 88290176520.45,
+     "outlayed": 85091765167.06
+    },
+    "2023": {
+     "budget": 260652029421.27,
+     "obligated": 84501344517.92,
+     "outlayed": 74903115860.38
+    },
+    "2022": {
+     "budget": 234097688579.45,
+     "obligated": 67821356273.56,
+     "outlayed": 68114543803.13
+    },
+    "2021": {
+     "budget": 231411755006.09,
+     "obligated": 104346638883.86,
+     "outlayed": 69270267323.91
+    },
+    "2020": {
+     "budget": 203849658234.39,
+     "obligated": 69311072480.4,
+     "outlayed": 60191486202.46
+    },
+    "2019": {
+     "budget": 169032628762.11,
+     "obligated": 62652912069.06,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 157916212177.12,
+     "obligated": 76622972278.59,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 145979087200.58,
+     "obligated": 78352781672.11,
+     "outlayed": null
+    }
+   }
+  },
+  "usaid": {
+   "agency_code": "072",
+   "fiscal_years": {
+    "2026": {
+     "budget": 20056056800.15,
+     "obligated": 4313133347.28,
+     "outlayed": null
+    },
+    "2025": {
+     "budget": 30515120984.18,
+     "obligated": 15844167462.19,
+     "outlayed": 21685530208.91
+    },
+    "2024": {
+     "budget": 44198584719.89,
+     "obligated": 25338242649.5,
+     "outlayed": 23658529362.57
+    },
+    "2023": {
+     "budget": 50093539489.94,
+     "obligated": 38178688874.98,
+     "outlayed": 37866618395.24
+    },
+    "2022": {
+     "budget": 47756185617.98,
+     "obligated": 32760502077.38,
+     "outlayed": 30593146752.18
+    },
+    "2021": {
+     "budget": 37454527805.2,
+     "obligated": 23656313423.65,
+     "outlayed": 18680205515.6
+    },
+    "2020": {
+     "budget": 26410453436.17,
+     "obligated": 16840551990.67,
+     "outlayed": 15049380897.63
+    },
+    "2019": {
+     "budget": 26568727072.79,
+     "obligated": 16056798953.39,
+     "outlayed": null
+    },
+    "2018": {
+     "budget": 26690480562.24,
+     "obligated": 15496083148.39,
+     "outlayed": null
+    },
+    "2017": {
+     "budget": 25840260189.58,
+     "obligated": 14827850524.38,
+     "outlayed": null
+    }
+   }
+  }
+ },
+ "outlays_synced_at": "2026-07-20T21:22:19.962952",
+ "outlays_source": "outlayed values filled from [internal data file, not in this copy] (total_outlayed, GTAS via USASpending) by [internal script, not in this copy]; budgetary resources cross-checked to within 1% before each fill"
+}

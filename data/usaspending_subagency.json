@@ -1,0 +1,959 @@
+{
+  "fetched_at": "2026-02-13T06:18:59.414172",
+  "source": "USASpending.gov API - spending_by_category/awarding_subagency",
+  "fiscal_year": 2025,
+  "agencies": {
+    "state": {
+      "agency_name": "Department of State",
+      "agency_code": "019",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Department of State",
+          "amount": 9733321868.97,
+          "id": 315
+        },
+        {
+          "name": "International Boundary and Water Commission: U.S.-Mexico",
+          "amount": 130063465.99,
+          "id": 320
+        }
+      ],
+      "total_subagencies": 2,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "va": {
+      "agency_name": "Department of Veterans Affairs",
+      "agency_code": "036",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Department of Veterans Affairs",
+          "amount": 78313376157.88,
+          "id": 561
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "doj": {
+      "agency_name": "Department of Justice",
+      "agency_code": "015",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Federal Bureau of Investigation",
+          "amount": 2062026081.69,
+          "id": 262
+        },
+        {
+          "name": "Federal Prison System / Bureau of Prisons",
+          "amount": 2046476791.42,
+          "id": 259
+        },
+        {
+          "name": "Offices, Boards and Divisions",
+          "amount": 1851922546.15,
+          "id": 253
+        },
+        {
+          "name": "U.S. Marshals Service",
+          "amount": 1299168080.56,
+          "id": 261
+        },
+        {
+          "name": "Drug Enforcement Administration",
+          "amount": 610375295.97,
+          "id": 255
+        },
+        {
+          "name": "Bureau of Alcohol, Tobacco, Firearms and Explosives Acquisition and Property Management Division",
+          "amount": 324435503.9,
+          "id": 265
+        },
+        {
+          "name": "Federal Prison Industries / Unicor",
+          "amount": 196104223.2,
+          "id": 260
+        },
+        {
+          "name": "Office of Justice Programs",
+          "amount": 133549071.91,
+          "id": 263
+        },
+        {
+          "name": "Office of the Inspector General",
+          "amount": 7542455.67,
+          "id": 254
+        }
+      ],
+      "total_subagencies": 9,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "ag": {
+      "agency_name": "Department of Agriculture",
+      "agency_code": "012",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Agricultural Marketing Service",
+          "amount": 3668522132.66,
+          "id": 175
+        },
+        {
+          "name": "Forest Service",
+          "amount": 3513984451.58,
+          "id": 149
+        },
+        {
+          "name": "Office of the Chief Financial Officer",
+          "amount": 1394739043.46,
+          "id": 100
+        },
+        {
+          "name": "Agricultural Research Service",
+          "amount": 346971693.45,
+          "id": 168
+        },
+        {
+          "name": "Animal and Plant Health Inspection Service",
+          "amount": 276778606.82,
+          "id": 176
+        },
+        {
+          "name": "Rural Housing Service",
+          "amount": 205364216.01,
+          "id": 158
+        },
+        {
+          "name": "Under Secretary for Farm and Foreign Agricultural Services",
+          "amount": 68440916.95,
+          "id": 152
+        },
+        {
+          "name": "Food and Nutrition Service",
+          "amount": 52593120.73,
+          "id": 163
+        },
+        {
+          "name": "Food Safety and Inspection Service",
+          "amount": 31512766.53,
+          "id": 166
+        },
+        {
+          "name": "Office of the Inspector General",
+          "amount": 10664130.01,
+          "id": 99
+        }
+      ],
+      "total_subagencies": 10,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "commerce": {
+      "agency_name": "Department of Commerce",
+      "agency_code": "013",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "amount": 2080889551.68,
+          "id": 195
+        },
+        {
+          "name": "U.S. Patent and Trademark Office",
+          "amount": 858519292.83,
+          "id": 200
+        },
+        {
+          "name": "Office of the Secretary",
+          "amount": 679336897.96,
+          "id": 184
+        },
+        {
+          "name": "National Institute of Standards and Technology",
+          "amount": 278176347.7,
+          "id": 197
+        },
+        {
+          "name": "U.S. Census Bureau",
+          "amount": 261865139.01,
+          "id": 193
+        }
+      ],
+      "total_subagencies": 5,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "hhs": {
+      "agency_name": "Department of Health and Human Services",
+      "agency_code": "075",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Centers for Medicare and Medicaid Services",
+          "amount": 7865096815.7,
+          "id": 831
+        },
+        {
+          "name": "National Institutes of Health",
+          "amount": 5820297074.97,
+          "id": 830
+        },
+        {
+          "name": "Centers for Disease Control and Prevention",
+          "amount": 1575248925.54,
+          "id": 824
+        },
+        {
+          "name": "Indian Health Service",
+          "amount": 1450956487.48,
+          "id": 828
+        },
+        {
+          "name": "Food and Drug Administration",
+          "amount": 1428426966.97,
+          "id": 825
+        },
+        {
+          "name": "Office of Assistant Secretary for Preparedness and Response",
+          "amount": 1390462176.21,
+          "id": 811
+        },
+        {
+          "name": "Office of the Assistant Secretary for Administration",
+          "amount": 727714872.12,
+          "id": 840
+        },
+        {
+          "name": "Health Resources and Services Administration",
+          "amount": 492066735.49,
+          "id": 827
+        },
+        {
+          "name": "Administration for Children and Families",
+          "amount": 215527917.58,
+          "id": 848
+        },
+        {
+          "name": "Substance Abuse and Mental Health Services Administration",
+          "amount": 188278022.61,
+          "id": 823
+        },
+        {
+          "name": "Agency for Healthcare Research and Quality",
+          "amount": 128497652.78,
+          "id": 829
+        },
+        {
+          "name": "Office of the Inspector General",
+          "amount": 7656728.57,
+          "id": 810
+        }
+      ],
+      "total_subagencies": 12,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "education": {
+      "agency_name": "Department of Education",
+      "agency_code": "091",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Department of Education",
+          "amount": 2502613339.39,
+          "id": 1068
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "dhs": {
+      "agency_name": "Department of Homeland Security",
+      "agency_code": "070",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "U.S. Customs and Border Protection",
+          "amount": 10175186391.52,
+          "id": 778
+        },
+        {
+          "name": "U.S. Immigration and Customs Enforcement",
+          "amount": 3988661487.38,
+          "id": 776
+        },
+        {
+          "name": "Office of Procurement Operations",
+          "amount": 3855335713.85,
+          "id": 767
+        },
+        {
+          "name": "U.S. Coast Guard",
+          "amount": 3493647689.61,
+          "id": 772
+        },
+        {
+          "name": "Federal Emergency Management Agency",
+          "amount": 2604151335.64,
+          "id": 782
+        },
+        {
+          "name": "Transportation Security Administration",
+          "amount": 1974021897.36,
+          "id": 777
+        },
+        {
+          "name": "U.S. Citizenship and Immigration Services",
+          "amount": 1398399765.22,
+          "id": 769
+        },
+        {
+          "name": "U.S. Secret Service",
+          "amount": 518349859.8,
+          "id": 773
+        },
+        {
+          "name": "Federal Law Enforcement Training Center",
+          "amount": 280112505.39,
+          "id": 779
+        },
+        {
+          "name": "Office of the Inspector General",
+          "amount": 48735023.66,
+          "id": 770
+        }
+      ],
+      "total_subagencies": 10,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "defense": {
+      "agency_name": "Department of Defense",
+      "agency_code": "097",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Department of the Navy",
+          "amount": 176529242241.55,
+          "id": 1174
+        },
+        {
+          "name": "Department of the Army",
+          "amount": 107445020217.29,
+          "id": 1188
+        },
+        {
+          "name": "Department of the Air Force",
+          "amount": 98395033627.48,
+          "id": 1196
+        },
+        {
+          "name": "Defense Logistics Agency",
+          "amount": 55942691643.73,
+          "id": 1219
+        },
+        {
+          "name": "Defense Health Agency",
+          "amount": 18443302929.83,
+          "id": 1225
+        },
+        {
+          "name": "Missile Defense Agency",
+          "amount": 9084034890.02,
+          "id": 1234
+        },
+        {
+          "name": "Defense Information Systems Agency",
+          "amount": 7160146340.37,
+          "id": 1217
+        },
+        {
+          "name": "USTRANSCOM",
+          "amount": 4812611086.91,
+          "id": 1212
+        },
+        {
+          "name": "U.S. Special Operations Command",
+          "amount": 4296717025.99,
+          "id": 1235
+        },
+        {
+          "name": "Washington Headquarters Services",
+          "amount": 2655313522.28,
+          "id": 1231
+        },
+        {
+          "name": "Defense Advanced Research Projects Agency",
+          "amount": 1817844364.43,
+          "id": 1216
+        },
+        {
+          "name": "Defense Microelectronics Activity",
+          "amount": 1268796989.32,
+          "id": 1210
+        },
+        {
+          "name": "Defense Threat Reduction Agency",
+          "amount": 1134942521.8,
+          "id": 1208
+        },
+        {
+          "name": "Defense Counterintelligence and Security Agency",
+          "amount": 997405281.8,
+          "id": 1221
+        },
+        {
+          "name": "Defense Commissary Agency",
+          "amount": 470242492.46,
+          "id": 1222
+        },
+        {
+          "name": "Defense Finance and Accounting Service",
+          "amount": 400725224.8,
+          "id": 1223
+        },
+        {
+          "name": "Department of Defense Education Activity",
+          "amount": 308604541.86,
+          "id": 1228
+        },
+        {
+          "name": "Defense Human Resources Activity",
+          "amount": 248683927.03,
+          "id": 1206
+        },
+        {
+          "name": "U.S. Cyber Command",
+          "amount": 191305151.74,
+          "id": 1482
+        },
+        {
+          "name": "Defense Media Activity",
+          "amount": 85713085.03,
+          "id": 1227
+        },
+        {
+          "name": "Immediate Office of the Secretary of Defense",
+          "amount": 68075235.76,
+          "id": 1215
+        },
+        {
+          "name": "Uniformed Services University of the Health Sciences",
+          "amount": 55266808.26,
+          "id": 1233
+        },
+        {
+          "name": "Office of the Inspector General",
+          "amount": 3537.54,
+          "id": 1226
+        },
+        {
+          "name": "Defense Contract Management Agency",
+          "amount": -153575654.05,
+          "id": 1209
+        }
+      ],
+      "total_subagencies": 24,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "treasury": {
+      "agency_name": "Department of the Treasury",
+      "agency_code": "020",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Internal Revenue Service",
+          "amount": 3922888733.98,
+          "id": 491
+        },
+        {
+          "name": "United States Mint",
+          "amount": 2513697832.6,
+          "id": 487
+        },
+        {
+          "name": "Bureau of Engraving and Printing",
+          "amount": 665690468.32,
+          "id": 486
+        },
+        {
+          "name": "Departmental Offices",
+          "amount": 660615656.2,
+          "id": 457
+        },
+        {
+          "name": "Bureau of the Fiscal Service",
+          "amount": 576852347.45,
+          "id": 479
+        },
+        {
+          "name": "Office of the Comptroller of the Currency",
+          "amount": 207474800.01,
+          "id": 488
+        },
+        {
+          "name": "Office of Inspector General",
+          "amount": 9714095.62,
+          "id": 459
+        }
+      ],
+      "total_subagencies": 7,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "labor": {
+      "agency_name": "Department of Labor",
+      "agency_code": "1601",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Office of the Assistant Secretary for Administration and Management",
+          "amount": 1745323472.75,
+          "id": 271
+        },
+        {
+          "name": "Office of Inspector General",
+          "amount": 8887946.76,
+          "id": 270
+        }
+      ],
+      "total_subagencies": 2,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "energy": {
+      "agency_name": "Department of Energy",
+      "agency_code": "089",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Department of Energy",
+          "amount": 48394135426.05,
+          "id": 930
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "amount": 155202402.82,
+          "id": 998
+        }
+      ],
+      "total_subagencies": 2,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "transportation": {
+      "agency_name": "Department of Transportation",
+      "agency_code": "069",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Federal Aviation Administration",
+          "amount": 6034088729.88,
+          "id": 751
+        },
+        {
+          "name": "Federal Highway Administration",
+          "amount": 1211693544.54,
+          "id": 753
+        },
+        {
+          "name": "Maritime Administration",
+          "amount": 911895375.09,
+          "id": 755
+        },
+        {
+          "name": "National Highway Traffic Safety Administration",
+          "amount": 268402995.53,
+          "id": 756
+        },
+        {
+          "name": "Immediate Office of the Secretary of Transportation",
+          "amount": 249657929.33,
+          "id": 732
+        },
+        {
+          "name": "Federal Transit Administration",
+          "amount": 119230241.23,
+          "id": 760
+        },
+        {
+          "name": "Federal Motor Carrier Safety Administration",
+          "amount": 111652686.95,
+          "id": 759
+        },
+        {
+          "name": "Federal Railroad Administration",
+          "amount": 66294513.44,
+          "id": 754
+        },
+        {
+          "name": "Pipeline and Hazardous Materials Safety Administration",
+          "amount": 39094254.35,
+          "id": 761
+        },
+        {
+          "name": "Saint Lawrence Seaway Development Corporation",
+          "amount": 10515614.88,
+          "id": 757
+        }
+      ],
+      "total_subagencies": 10,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "hud": {
+      "agency_name": "Department of Housing and Urban Development",
+      "agency_code": "086",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Department of Housing and Urban Development",
+          "amount": -1331998929.39,
+          "id": 882
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "usaid": {
+      "agency_name": "U.S. Agency for International Development",
+      "agency_code": "072",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Agency for International Development",
+          "amount": 4099094965.13,
+          "id": 801
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "interior": {
+      "agency_name": "Department of the Interior",
+      "agency_code": "014",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Departmental Offices",
+          "amount": 2187329703.56,
+          "id": 214
+        },
+        {
+          "name": "National Park Service",
+          "amount": 1496156717.83,
+          "id": 237
+        },
+        {
+          "name": "Bureau of Reclamation",
+          "amount": 1068398922.64,
+          "id": 228
+        },
+        {
+          "name": "Bureau of Land Management",
+          "amount": 676316582.72,
+          "id": 227
+        },
+        {
+          "name": "U.S. Geological Survey",
+          "amount": 373475884.93,
+          "id": 233
+        },
+        {
+          "name": "Bureau of Indian Affairs and Bureau of Indian Education",
+          "amount": 365666233.66,
+          "id": 240
+        },
+        {
+          "name": "U.S. Fish and Wildlife Service",
+          "amount": 313714718.4,
+          "id": 239
+        },
+        {
+          "name": "Bureau of Safety and Environmental Enforcement",
+          "amount": 72290480.87,
+          "id": 235
+        },
+        {
+          "name": "Bureau of Ocean Energy Management",
+          "amount": 9284495.97,
+          "id": 234
+        },
+        {
+          "name": "Office of Surface Mining, Reclamation and Enforcement",
+          "amount": 3123056.31,
+          "id": 236
+        },
+        {
+          "name": "Office of the Inspector General",
+          "amount": 734178.33,
+          "id": 213
+        }
+      ],
+      "total_subagencies": 11,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "epa": {
+      "agency_name": "Environmental Protection Agency",
+      "agency_code": "068",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Environmental Protection Agency",
+          "amount": 1697318332.65,
+          "id": 700
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "nasa": {
+      "agency_name": "National Aeronautics and Space Administration",
+      "agency_code": "080",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "National Aeronautics and Space Administration",
+          "amount": 15784830148.08,
+          "id": 862
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "gsa": {
+      "agency_name": "General Services Administration",
+      "agency_code": "047",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Federal Acquisition Service",
+          "amount": 20028212262.77,
+          "id": 634
+        },
+        {
+          "name": "Public Buildings Service",
+          "amount": 3542930352.37,
+          "id": 636
+        },
+        {
+          "name": "Office of Administrative Services",
+          "amount": 235409536.83,
+          "id": 645
+        },
+        {
+          "name": "Office of Inspector General",
+          "amount": 3671147.47,
+          "id": 617
+        },
+        {
+          "name": "Technology Transformation Service",
+          "amount": -114704.22,
+          "id": 647
+        }
+      ],
+      "total_subagencies": 5,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "nsf": {
+      "agency_name": "National Science Foundation",
+      "agency_code": "049",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "National Science Foundation",
+          "amount": 711037984.7,
+          "id": 655
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "nrc": {
+      "agency_name": "Nuclear Regulatory Commission",
+      "agency_code": "031",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Nuclear Regulatory Commission",
+          "amount": 183407577.41,
+          "id": 554
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "opm": {
+      "agency_name": "Office of Personnel Management",
+      "agency_code": "024",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Office of Personnel Management",
+          "amount": 198566615.13,
+          "id": 503
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "sba": {
+      "agency_name": "Small Business Administration",
+      "agency_code": "073",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Small Business Administration",
+          "amount": 110860869.48,
+          "id": 803
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "ssa": {
+      "agency_name": "Social Security Administration",
+      "agency_code": "028",
+      "fiscal_year": 2025,
+      "subagencies": [
+        {
+          "name": "Social Security Administration",
+          "amount": 1746308710.84,
+          "id": 539
+        }
+      ],
+      "total_subagencies": 1,
+      "award_types": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  "subagency_note": "awarding_subagency rows refetched contracts-only (award types A-D) on 2026-08-22 per DATA.64; category and contractor blocks untouched.",
+  "cfo24_additions": {
+    "added": [
+      "interior",
+      "epa",
+      "nasa",
+      "gsa",
+      "nsf",
+      "nrc",
+      "opm",
+      "sba",
+      "ssa"
+    ],
+    "fetched": "2026-10-04",
+    "note": "Agencies in `added` were fetched from api.usaspending.gov on 2026-10-04 by [internal script, not in this copy] (plan [internal note, not in this copy], batch B5) to complete the 24 CFO Act agencies; every other agency is unchanged from the earlier fetch. Raw responses: [private data repo]/usaspending/2026-10-04-cfo24-b5. Regenerate: uv run python3 [internal script, not in this copy]"
+  }
+}

@@ -1,0 +1,3585 @@
+{
+  "version": "2.1.0",
+  "created": "2026-11-04T11:12:01.420624",
+  "source": "OPM FedScope Federal Workforce Data (FWD) Employment cube",
+  "snapshot_date": "2026-08",
+  "description": "Top occupational series by agency (the 24 CFO Act agencies) plus a full-federal-government roll-up (all agencies)",
+  "top_n": 15,
+  "federal_wide": {
+    "scope": "all_agencies",
+    "name": "Full Federal Government (all agencies)",
+    "total_employees": 2024832,
+    "unique_occupations": 664,
+    "top_occupations": [
+      {
+        "rank": 1,
+        "occ_code": "0610",
+        "title": "NURSE",
+        "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+        "type": "PROFESSIONAL",
+        "employees": 106823,
+        "percentage": 5.3
+      },
+      {
+        "rank": 2,
+        "occ_code": "0301",
+        "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+        "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+        "type": "ADMINISTRATIVE",
+        "employees": 87202,
+        "percentage": 4.3
+      },
+      {
+        "rank": 3,
+        "occ_code": "2210",
+        "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+        "family": "INFORMATION TECHNOLOGY GROUP",
+        "type": "ADMINISTRATIVE",
+        "employees": 84652,
+        "percentage": 4.2
+      },
+      {
+        "rank": 4,
+        "occ_code": "0343",
+        "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+        "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+        "type": "ADMINISTRATIVE",
+        "employees": 77250,
+        "percentage": 3.8
+      },
+      {
+        "rank": 5,
+        "occ_code": "1802",
+        "title": "COMPLIANCE INSPECTION AND SUPPORT",
+        "family": "INVESTIGATION GROUP",
+        "type": "CLERICAL",
+        "employees": 53054,
+        "percentage": 2.6
+      },
+      {
+        "rank": 6,
+        "occ_code": "1811",
+        "title": "CRIMINAL INVESTIGATION",
+        "family": "INVESTIGATION GROUP",
+        "type": "ADMINISTRATIVE",
+        "employees": 45068,
+        "percentage": 2.2
+      },
+      {
+        "rank": 7,
+        "occ_code": "1801",
+        "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+        "family": "INVESTIGATION GROUP",
+        "type": "ADMINISTRATIVE",
+        "employees": 44611,
+        "percentage": 2.2
+      },
+      {
+        "rank": 8,
+        "occ_code": "0679",
+        "title": "MEDICAL SUPPORT ASSISTANCE",
+        "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+        "type": "CLERICAL",
+        "employees": 39930,
+        "percentage": 2.0
+      },
+      {
+        "rank": 9,
+        "occ_code": "1102",
+        "title": "CONTRACTING",
+        "family": "BUSINESS AND INDUSTRY GROUP",
+        "type": "PROFESSIONAL",
+        "employees": 37316,
+        "percentage": 1.8
+      },
+      {
+        "rank": 10,
+        "occ_code": "0905",
+        "title": "GENERAL ATTORNEY",
+        "family": "LEGAL AND KINDRED GROUP",
+        "type": "PROFESSIONAL",
+        "employees": 36574,
+        "percentage": 1.8
+      },
+      {
+        "rank": 11,
+        "occ_code": "0303",
+        "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+        "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+        "type": "CLERICAL",
+        "employees": 35678,
+        "percentage": 1.8
+      },
+      {
+        "rank": 12,
+        "occ_code": "0201",
+        "title": "HUMAN RESOURCES MANAGEMENT",
+        "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+        "type": "ADMINISTRATIVE",
+        "employees": 35208,
+        "percentage": 1.7
+      },
+      {
+        "rank": 13,
+        "occ_code": "0602",
+        "title": "MEDICAL OFFICER",
+        "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+        "type": "PROFESSIONAL",
+        "employees": 34780,
+        "percentage": 1.7
+      },
+      {
+        "rank": 14,
+        "occ_code": "0801",
+        "title": "GENERAL ENGINEERING",
+        "family": "ENGINEERING AND ARCHITECTURE GROUP",
+        "type": "PROFESSIONAL",
+        "employees": 30255,
+        "percentage": 1.5
+      },
+      {
+        "rank": 15,
+        "occ_code": "0962",
+        "title": "CONTACT REPRESENTATIVE",
+        "family": "LEGAL AND KINDRED GROUP",
+        "type": "TECHNICAL",
+        "employees": 29418,
+        "percentage": 1.5
+      }
+    ]
+  },
+  "agencies": {
+    "DD": {
+      "code": "DD",
+      "name": "Department of Defense",
+      "total_employees": 680072,
+      "unique_occupations": 575,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 41223,
+          "percentage": 6.1
+        },
+        {
+          "rank": 2,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 36667,
+          "percentage": 5.4
+        },
+        {
+          "rank": 3,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 31044,
+          "percentage": 4.6
+        },
+        {
+          "rank": 4,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 25314,
+          "percentage": 3.7
+        },
+        {
+          "rank": 5,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 19545,
+          "percentage": 2.9
+        },
+        {
+          "rank": 6,
+          "occ_code": "0346",
+          "title": "LOGISTICS MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 19275,
+          "percentage": 2.8
+        },
+        {
+          "rank": 7,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 15378,
+          "percentage": 2.3
+        },
+        {
+          "rank": 8,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 14639,
+          "percentage": 2.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 14125,
+          "percentage": 2.1
+        },
+        {
+          "rank": 10,
+          "occ_code": "0830",
+          "title": "MECHANICAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 12133,
+          "percentage": 1.8
+        },
+        {
+          "rank": 11,
+          "occ_code": "0802",
+          "title": "ENGINEERING TECHNICAL",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "TECHNICAL",
+          "employees": 11640,
+          "percentage": 1.7
+        },
+        {
+          "rank": 12,
+          "occ_code": "0855",
+          "title": "ELECTRONICS ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 11471,
+          "percentage": 1.7
+        },
+        {
+          "rank": 13,
+          "occ_code": "1701",
+          "title": "GENERAL EDUCATION AND TRAINING",
+          "family": "EDUCATION GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 11196,
+          "percentage": 1.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0080",
+          "title": "SECURITY ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 11120,
+          "percentage": 1.6
+        },
+        {
+          "rank": 15,
+          "occ_code": "1550",
+          "title": "COMPUTER SCIENCE",
+          "family": "MATHEMATICS AND STATISTICS GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 9158,
+          "percentage": 1.3
+        }
+      ]
+    },
+    "DJ": {
+      "code": "DJ",
+      "name": "Department of Justice",
+      "total_employees": 107516,
+      "unique_occupations": 225,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 22899,
+          "percentage": 21.3
+        },
+        {
+          "rank": 2,
+          "occ_code": "0007",
+          "title": "CORRECTIONAL OFFICER",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "OTHER WHITE COLLAR",
+          "employees": 14816,
+          "percentage": 13.8
+        },
+        {
+          "rank": 3,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 10496,
+          "percentage": 9.8
+        },
+        {
+          "rank": 4,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4635,
+          "percentage": 4.3
+        },
+        {
+          "rank": 5,
+          "occ_code": "0132",
+          "title": "INTELLIGENCE",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4040,
+          "percentage": 3.8
+        },
+        {
+          "rank": 6,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3752,
+          "percentage": 3.5
+        },
+        {
+          "rank": 7,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3298,
+          "percentage": 3.1
+        },
+        {
+          "rank": 8,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3186,
+          "percentage": 3.0
+        },
+        {
+          "rank": 9,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 2937,
+          "percentage": 2.7
+        },
+        {
+          "rank": 10,
+          "occ_code": "1805",
+          "title": "INVESTIGATIVE ANALYSIS",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2290,
+          "percentage": 2.1
+        },
+        {
+          "rank": 11,
+          "occ_code": "0101",
+          "title": "SOCIAL SCIENCE",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 2163,
+          "percentage": 2.0
+        },
+        {
+          "rank": 12,
+          "occ_code": "0950",
+          "title": "PARALEGAL SPECIALIST",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1862,
+          "percentage": 1.7
+        },
+        {
+          "rank": 13,
+          "occ_code": "0901",
+          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1676,
+          "percentage": 1.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0006",
+          "title": "CORRECTIONAL INSTITUTION ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1655,
+          "percentage": 1.5
+        },
+        {
+          "rank": 15,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1548,
+          "percentage": 1.4
+        }
+      ]
+    },
+    "CM": {
+      "code": "CM",
+      "name": "Department of Commerce",
+      "total_employees": 41256,
+      "unique_occupations": 226,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1224",
+          "title": "PATENT EXAMINING",
+          "family": "COPYRIGHT, PATENT, AND TRADEMARK GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 9429,
+          "percentage": 22.9
+        },
+        {
+          "rank": 2,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 6873,
+          "percentage": 16.7
+        },
+        {
+          "rank": 3,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2697,
+          "percentage": 6.5
+        },
+        {
+          "rank": 4,
+          "occ_code": "1340",
+          "title": "METEOROLOGY",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 2182,
+          "percentage": 5.3
+        },
+        {
+          "rank": 5,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1701,
+          "percentage": 4.1
+        },
+        {
+          "rank": 6,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1562,
+          "percentage": 3.8
+        },
+        {
+          "rank": 7,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1470,
+          "percentage": 3.6
+        },
+        {
+          "rank": 8,
+          "occ_code": "1530",
+          "title": "STATISTICS",
+          "family": "MATHEMATICS AND STATISTICS GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1315,
+          "percentage": 3.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1027,
+          "percentage": 2.5
+        },
+        {
+          "rank": 10,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 676,
+          "percentage": 1.6
+        },
+        {
+          "rank": 11,
+          "occ_code": "0482",
+          "title": "FISH BIOLOGY",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 596,
+          "percentage": 1.4
+        },
+        {
+          "rank": 12,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 562,
+          "percentage": 1.4
+        },
+        {
+          "rank": 13,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 459,
+          "percentage": 1.1
+        },
+        {
+          "rank": 14,
+          "occ_code": "0110",
+          "title": "ECONOMIST",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 431,
+          "percentage": 1.0
+        },
+        {
+          "rank": 15,
+          "occ_code": "0856",
+          "title": "ELECTRONICS TECHNICAL",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "TECHNICAL",
+          "employees": 398,
+          "percentage": 1.0
+        }
+      ]
+    },
+    "HS": {
+      "code": "HS",
+      "name": "Department of Homeland Security",
+      "total_employees": 225574,
+      "unique_occupations": 283,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1802",
+          "title": "COMPLIANCE INSPECTION AND SUPPORT",
+          "family": "INVESTIGATION GROUP",
+          "type": "CLERICAL",
+          "employees": 51306,
+          "percentage": 22.7
+        },
+        {
+          "rank": 2,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 33498,
+          "percentage": 14.9
+        },
+        {
+          "rank": 3,
+          "occ_code": "1895",
+          "title": "CUSTOMS AND BORDER PROTECTION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 27650,
+          "percentage": 12.3
+        },
+        {
+          "rank": 4,
+          "occ_code": "1896",
+          "title": "BORDER PATROL ENFORCEMENT SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "OTHER WHITE COLLAR",
+          "employees": 22464,
+          "percentage": 10.0
+        },
+        {
+          "rank": 5,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 13650,
+          "percentage": 6.1
+        },
+        {
+          "rank": 6,
+          "occ_code": "0089",
+          "title": "EMERGENCY MANAGEMENT SPECIALIST",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "OTHER WHITE COLLAR",
+          "employees": 9997,
+          "percentage": 4.4
+        },
+        {
+          "rank": 7,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 9354,
+          "percentage": 4.1
+        },
+        {
+          "rank": 8,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 8645,
+          "percentage": 3.8
+        },
+        {
+          "rank": 9,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 5690,
+          "percentage": 2.5
+        },
+        {
+          "rank": 10,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 4058,
+          "percentage": 1.8
+        },
+        {
+          "rank": 11,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 2871,
+          "percentage": 1.3
+        },
+        {
+          "rank": 12,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2430,
+          "percentage": 1.1
+        },
+        {
+          "rank": 13,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1930,
+          "percentage": 0.9
+        },
+        {
+          "rank": 14,
+          "occ_code": "0080",
+          "title": "SECURITY ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1901,
+          "percentage": 0.8
+        },
+        {
+          "rank": 15,
+          "occ_code": "0083",
+          "title": "POLICE",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "OTHER WHITE COLLAR",
+          "employees": 1750,
+          "percentage": 0.8
+        }
+      ]
+    },
+    "TR": {
+      "code": "TR",
+      "name": "Department of the Treasury",
+      "total_employees": 83321,
+      "unique_occupations": 177,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0962",
+          "title": "CONTACT REPRESENTATIVE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "TECHNICAL",
+          "employees": 18739,
+          "percentage": 22.5
+        },
+        {
+          "rank": 2,
+          "occ_code": "0592",
+          "title": "TAX EXAMINING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "CLERICAL",
+          "employees": 10640,
+          "percentage": 12.8
+        },
+        {
+          "rank": 3,
+          "occ_code": "0512",
+          "title": "INTERNAL REVENUE AGENT",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 7598,
+          "percentage": 9.1
+        },
+        {
+          "rank": 4,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 7026,
+          "percentage": 8.4
+        },
+        {
+          "rank": 5,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 5086,
+          "percentage": 6.1
+        },
+        {
+          "rank": 6,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4257,
+          "percentage": 5.1
+        },
+        {
+          "rank": 7,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3896,
+          "percentage": 4.7
+        },
+        {
+          "rank": 8,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2337,
+          "percentage": 2.8
+        },
+        {
+          "rank": 9,
+          "occ_code": "1169",
+          "title": "INTERNAL REVENUE OFFICER",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2145,
+          "percentage": 2.6
+        },
+        {
+          "rank": 10,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1905,
+          "percentage": 2.3
+        },
+        {
+          "rank": 11,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1887,
+          "percentage": 2.3
+        },
+        {
+          "rank": 12,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1847,
+          "percentage": 2.2
+        },
+        {
+          "rank": 13,
+          "occ_code": "0570",
+          "title": "FINANCIAL INSTITUTION EXAMINING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1744,
+          "percentage": 2.1
+        },
+        {
+          "rank": 14,
+          "occ_code": "0503",
+          "title": "FINANCIAL CLERICAL AND ASSISTANCE",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "CLERICAL",
+          "employees": 1033,
+          "percentage": 1.2
+        },
+        {
+          "rank": 15,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 968,
+          "percentage": 1.2
+        }
+      ]
+    },
+    "IN": {
+      "code": "IN",
+      "name": "Department of the Interior",
+      "total_employees": 59776,
+      "unique_occupations": 316,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0025",
+          "title": "PARK RANGER",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "TECHNICAL",
+          "employees": 4888,
+          "percentage": 8.2
+        },
+        {
+          "rank": 2,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3555,
+          "percentage": 5.9
+        },
+        {
+          "rank": 3,
+          "occ_code": "0456",
+          "title": "WILDLAND FIRE MANAGEMENT",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "TECHNICAL",
+          "employees": 3485,
+          "percentage": 5.8
+        },
+        {
+          "rank": 4,
+          "occ_code": "4749",
+          "title": "MAINTENANCE MECHANIC",
+          "family": "GENERAL MAINTENANCE AND OPERATIONS WORK FAMILY",
+          "type": "BLUE COLLAR",
+          "employees": 3429,
+          "percentage": 5.7
+        },
+        {
+          "rank": 5,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2367,
+          "percentage": 4.0
+        },
+        {
+          "rank": 6,
+          "occ_code": "0404",
+          "title": "BIOLOGICAL SCIENCE TECHNICIAN",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "TECHNICAL",
+          "employees": 1752,
+          "percentage": 2.9
+        },
+        {
+          "rank": 7,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1652,
+          "percentage": 2.8
+        },
+        {
+          "rank": 8,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 1590,
+          "percentage": 2.7
+        },
+        {
+          "rank": 9,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1308,
+          "percentage": 2.2
+        },
+        {
+          "rank": 10,
+          "occ_code": "1316",
+          "title": "HYDROLOGIC TECHNICIAN",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "TECHNICAL",
+          "employees": 1270,
+          "percentage": 2.1
+        },
+        {
+          "rank": 11,
+          "occ_code": "0503",
+          "title": "FINANCIAL CLERICAL AND ASSISTANCE",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "CLERICAL",
+          "employees": 980,
+          "percentage": 1.6
+        },
+        {
+          "rank": 12,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 950,
+          "percentage": 1.6
+        },
+        {
+          "rank": 13,
+          "occ_code": "1315",
+          "title": "HYDROLOGY",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 946,
+          "percentage": 1.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 937,
+          "percentage": 1.6
+        },
+        {
+          "rank": 15,
+          "occ_code": "0810",
+          "title": "CIVIL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 910,
+          "percentage": 1.5
+        }
+      ]
+    },
+    "SZ": {
+      "code": "SZ",
+      "name": "Social Security Administration",
+      "total_employees": 49457,
+      "unique_occupations": 94,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0105",
+          "title": "SOCIAL INSURANCE ADMINISTRATION",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 24242,
+          "percentage": 49.0
+        },
+        {
+          "rank": 2,
+          "occ_code": "0962",
+          "title": "CONTACT REPRESENTATIVE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "TECHNICAL",
+          "employees": 8402,
+          "percentage": 17.0
+        },
+        {
+          "rank": 3,
+          "occ_code": "0901",
+          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3058,
+          "percentage": 6.2
+        },
+        {
+          "rank": 4,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2976,
+          "percentage": 6.0
+        },
+        {
+          "rank": 5,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 2696,
+          "percentage": 5.5
+        },
+        {
+          "rank": 6,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1880,
+          "percentage": 3.8
+        },
+        {
+          "rank": 7,
+          "occ_code": "0986",
+          "title": "LEGAL ASSISTANCE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "CLERICAL",
+          "employees": 1425,
+          "percentage": 2.9
+        },
+        {
+          "rank": 8,
+          "occ_code": "0935",
+          "title": "ADMINISTRATIVE LAW JUDGE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 974,
+          "percentage": 2.0
+        },
+        {
+          "rank": 9,
+          "occ_code": "0998",
+          "title": "CLAIMS ASSISTANCE AND EXAMINING",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "CLERICAL",
+          "employees": 595,
+          "percentage": 1.2
+        },
+        {
+          "rank": 10,
+          "occ_code": "0950",
+          "title": "PARALEGAL SPECIALIST",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 519,
+          "percentage": 1.0
+        },
+        {
+          "rank": 11,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 425,
+          "percentage": 0.9
+        },
+        {
+          "rank": 12,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 391,
+          "percentage": 0.8
+        },
+        {
+          "rank": 13,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 373,
+          "percentage": 0.8
+        },
+        {
+          "rank": 14,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 180,
+          "percentage": 0.4
+        },
+        {
+          "rank": 15,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 160,
+          "percentage": 0.3
+        }
+      ]
+    },
+    "TD": {
+      "code": "TD",
+      "name": "Department of Transportation",
+      "total_employees": 52791,
+      "unique_occupations": 205,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "2152",
+          "title": "AIR TRAFFIC CONTROL",
+          "family": "TRANSPORTATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 19834,
+          "percentage": 37.6
+        },
+        {
+          "rank": 2,
+          "occ_code": "2101",
+          "title": "TRANSPORTATION SPECIALIST",
+          "family": "TRANSPORTATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 6577,
+          "percentage": 12.5
+        },
+        {
+          "rank": 3,
+          "occ_code": "1825",
+          "title": "AVIATION SAFETY",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4136,
+          "percentage": 7.8
+        },
+        {
+          "rank": 4,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2396,
+          "percentage": 4.5
+        },
+        {
+          "rank": 5,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1488,
+          "percentage": 2.8
+        },
+        {
+          "rank": 6,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1487,
+          "percentage": 2.8
+        },
+        {
+          "rank": 7,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1335,
+          "percentage": 2.5
+        },
+        {
+          "rank": 8,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1136,
+          "percentage": 2.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1022,
+          "percentage": 1.9
+        },
+        {
+          "rank": 10,
+          "occ_code": "0810",
+          "title": "CIVIL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 982,
+          "percentage": 1.9
+        },
+        {
+          "rank": 11,
+          "occ_code": "0861",
+          "title": "AEROSPACE ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 842,
+          "percentage": 1.6
+        },
+        {
+          "rank": 12,
+          "occ_code": "2186",
+          "title": "TECHNICAL SYSTEMS PROGRAM MANAGER",
+          "family": "TRANSPORTATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 664,
+          "percentage": 1.3
+        },
+        {
+          "rank": 13,
+          "occ_code": "0344",
+          "title": "MANAGEMENT AND PROGRAM CLERICAL AND ASSISTANCE",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 590,
+          "percentage": 1.1
+        },
+        {
+          "rank": 14,
+          "occ_code": "0802",
+          "title": "ENGINEERING TECHNICAL",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "TECHNICAL",
+          "employees": 566,
+          "percentage": 1.1
+        },
+        {
+          "rank": 15,
+          "occ_code": "0855",
+          "title": "ELECTRONICS ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 560,
+          "percentage": 1.1
+        }
+      ]
+    },
+    "VA": {
+      "code": "VA",
+      "name": "Department of Veterans Affairs",
+      "total_employees": 447225,
+      "unique_occupations": 290,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0610",
+          "title": "NURSE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 92229,
+          "percentage": 20.6
+        },
+        {
+          "rank": 2,
+          "occ_code": "0679",
+          "title": "MEDICAL SUPPORT ASSISTANCE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "CLERICAL",
+          "employees": 35844,
+          "percentage": 8.0
+        },
+        {
+          "rank": 3,
+          "occ_code": "0602",
+          "title": "MEDICAL OFFICER",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 28578,
+          "percentage": 6.4
+        },
+        {
+          "rank": 4,
+          "occ_code": "0185",
+          "title": "SOCIAL WORK",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 20709,
+          "percentage": 4.6
+        },
+        {
+          "rank": 5,
+          "occ_code": "0996",
+          "title": "VETERANS CLAIMS EXAMINING",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 17825,
+          "percentage": 4.0
+        },
+        {
+          "rank": 6,
+          "occ_code": "0620",
+          "title": "PRACTICAL NURSE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "TECHNICAL",
+          "employees": 14285,
+          "percentage": 3.2
+        },
+        {
+          "rank": 7,
+          "occ_code": "0621",
+          "title": "NURSING ASSISTANT",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "TECHNICAL",
+          "employees": 13740,
+          "percentage": 3.1
+        },
+        {
+          "rank": 8,
+          "occ_code": "0660",
+          "title": "PHARMACIST",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 12581,
+          "percentage": 2.8
+        },
+        {
+          "rank": 9,
+          "occ_code": "3566",
+          "title": "CUSTODIAL WORKING",
+          "family": "GENERAL SERVICES AND SUPPORT WORK FAMILY",
+          "type": "BLUE COLLAR",
+          "employees": 10878,
+          "percentage": 2.4
+        },
+        {
+          "rank": 10,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 8806,
+          "percentage": 2.0
+        },
+        {
+          "rank": 11,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 8431,
+          "percentage": 1.9
+        },
+        {
+          "rank": 12,
+          "occ_code": "0640",
+          "title": "HEALTH AID AND TECHNICIAN",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "TECHNICAL",
+          "employees": 8141,
+          "percentage": 1.8
+        },
+        {
+          "rank": 13,
+          "occ_code": "0601",
+          "title": "GENERAL HEALTH SCIENCE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 8115,
+          "percentage": 1.8
+        },
+        {
+          "rank": 14,
+          "occ_code": "0180",
+          "title": "PSYCHOLOGY",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 8111,
+          "percentage": 1.8
+        },
+        {
+          "rank": 15,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 7397,
+          "percentage": 1.7
+        }
+      ]
+    },
+    "NN": {
+      "code": "NN",
+      "name": "National Aeronautics and Space Administration",
+      "total_employees": 15387,
+      "unique_occupations": 104,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0861",
+          "title": "AEROSPACE ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3752,
+          "percentage": 24.4
+        },
+        {
+          "rank": 2,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3337,
+          "percentage": 21.7
+        },
+        {
+          "rank": 3,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 827,
+          "percentage": 5.4
+        },
+        {
+          "rank": 4,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 786,
+          "percentage": 5.1
+        },
+        {
+          "rank": 5,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 742,
+          "percentage": 4.8
+        },
+        {
+          "rank": 6,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 617,
+          "percentage": 4.0
+        },
+        {
+          "rank": 7,
+          "occ_code": "0855",
+          "title": "ELECTRONICS ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 506,
+          "percentage": 3.3
+        },
+        {
+          "rank": 8,
+          "occ_code": "0854",
+          "title": "COMPUTER ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 434,
+          "percentage": 2.8
+        },
+        {
+          "rank": 9,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 385,
+          "percentage": 2.5
+        },
+        {
+          "rank": 10,
+          "occ_code": "0802",
+          "title": "ENGINEERING TECHNICAL",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "TECHNICAL",
+          "employees": 325,
+          "percentage": 2.1
+        },
+        {
+          "rank": 11,
+          "occ_code": "1330",
+          "title": "ASTRONOMY AND SPACE SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 287,
+          "percentage": 1.9
+        },
+        {
+          "rank": 12,
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 270,
+          "percentage": 1.8
+        },
+        {
+          "rank": 13,
+          "occ_code": "0850",
+          "title": "ELECTRICAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 269,
+          "percentage": 1.7
+        },
+        {
+          "rank": 14,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 259,
+          "percentage": 1.7
+        },
+        {
+          "rank": 15,
+          "occ_code": "0806",
+          "title": "MATERIALS ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 246,
+          "percentage": 1.6
+        }
+      ]
+    },
+    "SB": {
+      "code": "SB",
+      "name": "Small Business Administration",
+      "total_employees": 5032,
+      "unique_occupations": 50,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 1395,
+          "percentage": 27.7
+        },
+        {
+          "rank": 2,
+          "occ_code": "1165",
+          "title": "LOAN SPECIALIST",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1114,
+          "percentage": 22.1
+        },
+        {
+          "rank": 3,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 412,
+          "percentage": 8.2
+        },
+        {
+          "rank": 4,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 382,
+          "percentage": 7.6
+        },
+        {
+          "rank": 5,
+          "occ_code": "0828",
+          "title": "CONSTRUCTION ANALYST",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 297,
+          "percentage": 5.9
+        },
+        {
+          "rank": 6,
+          "occ_code": "0950",
+          "title": "PARALEGAL SPECIALIST",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 190,
+          "percentage": 3.8
+        },
+        {
+          "rank": 7,
+          "occ_code": "1035",
+          "title": "PUBLIC AFFAIRS",
+          "family": "INFORMATION AND ARTS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 190,
+          "percentage": 3.8
+        },
+        {
+          "rank": 8,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 166,
+          "percentage": 3.3
+        },
+        {
+          "rank": 9,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 164,
+          "percentage": 3.3
+        },
+        {
+          "rank": 10,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 122,
+          "percentage": 2.4
+        },
+        {
+          "rank": 11,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 96,
+          "percentage": 1.9
+        },
+        {
+          "rank": 12,
+          "occ_code": "1160",
+          "title": "FINANCIAL ANALYSIS",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 60,
+          "percentage": 1.2
+        },
+        {
+          "rank": 13,
+          "occ_code": "0986",
+          "title": "LEGAL ASSISTANCE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "CLERICAL",
+          "employees": 53,
+          "percentage": 1.1
+        },
+        {
+          "rank": 14,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 47,
+          "percentage": 0.9
+        },
+        {
+          "rank": 15,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 46,
+          "percentage": 0.9
+        }
+      ]
+    },
+    "ST": {
+      "code": "ST",
+      "name": "Department of State",
+      "total_employees": 11252,
+      "unique_occupations": 127,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0967",
+          "title": "PASSPORT AND VISA EXAMINING",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2005,
+          "percentage": 17.8
+        },
+        {
+          "rank": 2,
+          "occ_code": "0130",
+          "title": "FOREIGN AFFAIRS",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1946,
+          "percentage": 17.3
+        },
+        {
+          "rank": 3,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1232,
+          "percentage": 10.9
+        },
+        {
+          "rank": 4,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 826,
+          "percentage": 7.3
+        },
+        {
+          "rank": 5,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 777,
+          "percentage": 6.9
+        },
+        {
+          "rank": 6,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 377,
+          "percentage": 3.4
+        },
+        {
+          "rank": 7,
+          "occ_code": "0080",
+          "title": "SECURITY ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 293,
+          "percentage": 2.6
+        },
+        {
+          "rank": 8,
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 259,
+          "percentage": 2.3
+        },
+        {
+          "rank": 9,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 249,
+          "percentage": 2.2
+        },
+        {
+          "rank": 10,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 226,
+          "percentage": 2.0
+        },
+        {
+          "rank": 11,
+          "occ_code": "0132",
+          "title": "INTELLIGENCE",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 221,
+          "percentage": 2.0
+        },
+        {
+          "rank": 12,
+          "occ_code": "1712",
+          "title": "TRAINING INSTRUCTION",
+          "family": "EDUCATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 212,
+          "percentage": 1.9
+        },
+        {
+          "rank": 13,
+          "occ_code": "0341",
+          "title": "ADMINISTRATIVE OFFICER",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 177,
+          "percentage": 1.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 176,
+          "percentage": 1.6
+        },
+        {
+          "rank": 15,
+          "occ_code": "1035",
+          "title": "PUBLIC AFFAIRS",
+          "family": "INFORMATION AND ARTS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 175,
+          "percentage": 1.6
+        }
+      ]
+    },
+    "HU": {
+      "code": "HU",
+      "name": "Department of Housing and Urban Development",
+      "total_employees": 5841,
+      "unique_occupations": 75,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 1700,
+          "percentage": 29.1
+        },
+        {
+          "rank": 2,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 870,
+          "percentage": 14.9
+        },
+        {
+          "rank": 3,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 808,
+          "percentage": 13.8
+        },
+        {
+          "rank": 4,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 269,
+          "percentage": 4.6
+        },
+        {
+          "rank": 5,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 214,
+          "percentage": 3.7
+        },
+        {
+          "rank": 6,
+          "occ_code": "0511",
+          "title": "AUDITING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 200,
+          "percentage": 3.4
+        },
+        {
+          "rank": 7,
+          "occ_code": "0360",
+          "title": "EQUAL OPPORTUNITY COMPLIANCE",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 198,
+          "percentage": 3.4
+        },
+        {
+          "rank": 8,
+          "occ_code": "1160",
+          "title": "FINANCIAL ANALYSIS",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 197,
+          "percentage": 3.4
+        },
+        {
+          "rank": 9,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 121,
+          "percentage": 2.1
+        },
+        {
+          "rank": 10,
+          "occ_code": "0510",
+          "title": "ACCOUNTING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 120,
+          "percentage": 2.1
+        },
+        {
+          "rank": 11,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 98,
+          "percentage": 1.7
+        },
+        {
+          "rank": 12,
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 96,
+          "percentage": 1.6
+        },
+        {
+          "rank": 13,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 82,
+          "percentage": 1.4
+        },
+        {
+          "rank": 14,
+          "occ_code": "1171",
+          "title": "APPRAISING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 75,
+          "percentage": 1.3
+        },
+        {
+          "rank": 15,
+          "occ_code": "1109",
+          "title": "GRANTS MANAGEMENT",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 71,
+          "percentage": 1.2
+        }
+      ]
+    },
+    "NF": {
+      "code": "NF",
+      "name": "National Science Foundation",
+      "total_employees": 1119,
+      "unique_occupations": 63,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 203,
+          "percentage": 18.1
+        },
+        {
+          "rank": 2,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 113,
+          "percentage": 10.1
+        },
+        {
+          "rank": 3,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 89,
+          "percentage": 8.0
+        },
+        {
+          "rank": 4,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 64,
+          "percentage": 5.7
+        },
+        {
+          "rank": 5,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 59,
+          "percentage": 5.3
+        },
+        {
+          "rank": 6,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 53,
+          "percentage": 4.7
+        },
+        {
+          "rank": 7,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 47,
+          "percentage": 4.2
+        },
+        {
+          "rank": 8,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 41,
+          "percentage": 3.7
+        },
+        {
+          "rank": 9,
+          "occ_code": "1701",
+          "title": "GENERAL EDUCATION AND TRAINING",
+          "family": "EDUCATION GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 40,
+          "percentage": 3.6
+        },
+        {
+          "rank": 10,
+          "occ_code": "1109",
+          "title": "GRANTS MANAGEMENT",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 39,
+          "percentage": 3.5
+        },
+        {
+          "rank": 11,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 38,
+          "percentage": 3.4
+        },
+        {
+          "rank": 12,
+          "occ_code": "0101",
+          "title": "SOCIAL SCIENCE",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 38,
+          "percentage": 3.4
+        },
+        {
+          "rank": 13,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 26,
+          "percentage": 2.3
+        },
+        {
+          "rank": 14,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 23,
+          "percentage": 2.1
+        },
+        {
+          "rank": 15,
+          "occ_code": "1530",
+          "title": "STATISTICS",
+          "family": "MATHEMATICS AND STATISTICS GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 21,
+          "percentage": 1.9
+        }
+      ]
+    },
+    "OM": {
+      "code": "OM",
+      "name": "Office of Personnel Management",
+      "total_employees": 2017,
+      "unique_occupations": 57,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0901",
+          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 300,
+          "percentage": 14.9
+        },
+        {
+          "rank": 2,
+          "occ_code": "0962",
+          "title": "CONTACT REPRESENTATIVE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "TECHNICAL",
+          "employees": 294,
+          "percentage": 14.6
+        },
+        {
+          "rank": 3,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 292,
+          "percentage": 14.5
+        },
+        {
+          "rank": 4,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 223,
+          "percentage": 11.1
+        },
+        {
+          "rank": 5,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 210,
+          "percentage": 10.4
+        },
+        {
+          "rank": 6,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 150,
+          "percentage": 7.4
+        },
+        {
+          "rank": 7,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 116,
+          "percentage": 5.8
+        },
+        {
+          "rank": 8,
+          "occ_code": "0080",
+          "title": "SECURITY ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 55,
+          "percentage": 2.7
+        },
+        {
+          "rank": 9,
+          "occ_code": "0950",
+          "title": "PARALEGAL SPECIALIST",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 46,
+          "percentage": 2.3
+        },
+        {
+          "rank": 10,
+          "occ_code": "0511",
+          "title": "AUDITING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 41,
+          "percentage": 2.0
+        },
+        {
+          "rank": 11,
+          "occ_code": "0180",
+          "title": "PSYCHOLOGY",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 31,
+          "percentage": 1.5
+        },
+        {
+          "rank": 12,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 28,
+          "percentage": 1.4
+        },
+        {
+          "rank": 13,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 24,
+          "percentage": 1.2
+        },
+        {
+          "rank": 14,
+          "occ_code": "0601",
+          "title": "GENERAL HEALTH SCIENCE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 21,
+          "percentage": 1.0
+        },
+        {
+          "rank": 15,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 18,
+          "percentage": 0.9
+        }
+      ]
+    },
+    "NU": {
+      "code": "NU",
+      "name": "Nuclear Regulatory Commission",
+      "total_employees": 2451,
+      "unique_occupations": 83,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 718,
+          "percentage": 29.3
+        },
+        {
+          "rank": 2,
+          "occ_code": "0840",
+          "title": "NUCLEAR ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 247,
+          "percentage": 10.1
+        },
+        {
+          "rank": 3,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 142,
+          "percentage": 5.8
+        },
+        {
+          "rank": 4,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 126,
+          "percentage": 5.1
+        },
+        {
+          "rank": 5,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 117,
+          "percentage": 4.8
+        },
+        {
+          "rank": 6,
+          "occ_code": "1306",
+          "title": "HEALTH PHYSICS",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 110,
+          "percentage": 4.5
+        },
+        {
+          "rank": 7,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 82,
+          "percentage": 3.3
+        },
+        {
+          "rank": 8,
+          "occ_code": "0080",
+          "title": "SECURITY ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 81,
+          "percentage": 3.3
+        },
+        {
+          "rank": 9,
+          "occ_code": "0318",
+          "title": "SECRETARY",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 77,
+          "percentage": 3.1
+        },
+        {
+          "rank": 10,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 71,
+          "percentage": 2.9
+        },
+        {
+          "rank": 11,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 68,
+          "percentage": 2.8
+        },
+        {
+          "rank": 12,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 56,
+          "percentage": 2.3
+        },
+        {
+          "rank": 13,
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "CLERICAL",
+          "employees": 45,
+          "percentage": 1.8
+        },
+        {
+          "rank": 14,
+          "occ_code": "0806",
+          "title": "MATERIALS ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 44,
+          "percentage": 1.8
+        },
+        {
+          "rank": 15,
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 35,
+          "percentage": 1.4
+        }
+      ]
+    },
+    "DL": {
+      "code": "DL",
+      "name": "Department of Labor",
+      "total_employees": 11112,
+      "unique_occupations": 115,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0110",
+          "title": "ECONOMIST",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1001,
+          "percentage": 9.0
+        },
+        {
+          "rank": 2,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 987,
+          "percentage": 8.9
+        },
+        {
+          "rank": 3,
+          "occ_code": "1849",
+          "title": "WAGE AND HOUR INVESTIGATION SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 878,
+          "percentage": 7.9
+        },
+        {
+          "rank": 4,
+          "occ_code": "1822",
+          "title": "MINE SAFETY AND HEALTH INSPECTION SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 871,
+          "percentage": 7.8
+        },
+        {
+          "rank": 5,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 820,
+          "percentage": 7.4
+        },
+        {
+          "rank": 6,
+          "occ_code": "0991",
+          "title": "WORKER'S COMPENSATION CLAIMS EXAMINING",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 817,
+          "percentage": 7.4
+        },
+        {
+          "rank": 7,
+          "occ_code": "0018",
+          "title": "SAFETY AND OCCUPATIONAL HEALTH MANAGEMENT",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 745,
+          "percentage": 6.7
+        },
+        {
+          "rank": 8,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 581,
+          "percentage": 5.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 498,
+          "percentage": 4.5
+        },
+        {
+          "rank": 10,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 448,
+          "percentage": 4.0
+        },
+        {
+          "rank": 11,
+          "occ_code": "0119",
+          "title": "ECONOMICS ASSISTANT",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "TECHNICAL",
+          "employees": 280,
+          "percentage": 2.5
+        },
+        {
+          "rank": 12,
+          "occ_code": "0690",
+          "title": "INDUSTRIAL HYGIENE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 271,
+          "percentage": 2.4
+        },
+        {
+          "rank": 13,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 221,
+          "percentage": 2.0
+        },
+        {
+          "rank": 14,
+          "occ_code": "1802",
+          "title": "COMPLIANCE INSPECTION AND SUPPORT",
+          "family": "INVESTIGATION GROUP",
+          "type": "CLERICAL",
+          "employees": 213,
+          "percentage": 1.9
+        },
+        {
+          "rank": 15,
+          "occ_code": "0142",
+          "title": "WORKFORCE DEVELOPMENT",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 156,
+          "percentage": 1.4
+        }
+      ]
+    },
+    "HE": {
+      "code": "HE",
+      "name": "Department of Health and Human Services",
+      "total_employees": 72783,
+      "unique_occupations": 264,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0601",
+          "title": "GENERAL HEALTH SCIENCE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 7911,
+          "percentage": 10.9
+        },
+        {
+          "rank": 2,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 4785,
+          "percentage": 6.6
+        },
+        {
+          "rank": 3,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4755,
+          "percentage": 6.5
+        },
+        {
+          "rank": 4,
+          "occ_code": "0610",
+          "title": "NURSE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3994,
+          "percentage": 5.5
+        },
+        {
+          "rank": 5,
+          "occ_code": "0602",
+          "title": "MEDICAL OFFICER",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3961,
+          "percentage": 5.4
+        },
+        {
+          "rank": 6,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3694,
+          "percentage": 5.1
+        },
+        {
+          "rank": 7,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3149,
+          "percentage": 4.3
+        },
+        {
+          "rank": 8,
+          "occ_code": "0685",
+          "title": "PUBLIC HEALTH PROGRAM SPECIALIST",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3081,
+          "percentage": 4.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "0696",
+          "title": "CONSUMER SAFETY",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3059,
+          "percentage": 4.2
+        },
+        {
+          "rank": 10,
+          "occ_code": "0107",
+          "title": "HEALTH INSURANCE ADMINISTRATION",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2445,
+          "percentage": 3.4
+        },
+        {
+          "rank": 11,
+          "occ_code": "0101",
+          "title": "SOCIAL SCIENCE",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1721,
+          "percentage": 2.4
+        },
+        {
+          "rank": 12,
+          "occ_code": "1320",
+          "title": "CHEMISTRY",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1438,
+          "percentage": 2.0
+        },
+        {
+          "rank": 13,
+          "occ_code": "0640",
+          "title": "HEALTH AID AND TECHNICIAN",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "type": "TECHNICAL",
+          "employees": 1297,
+          "percentage": 1.8
+        },
+        {
+          "rank": 14,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1087,
+          "percentage": 1.5
+        },
+        {
+          "rank": 15,
+          "occ_code": "0403",
+          "title": "MICROBIOLOGY",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 964,
+          "percentage": 1.3
+        }
+      ]
+    },
+    "DN": {
+      "code": "DN",
+      "name": "Department of Energy",
+      "total_employees": 13413,
+      "unique_occupations": 172,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1265,
+          "percentage": 9.4
+        },
+        {
+          "rank": 2,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1053,
+          "percentage": 7.9
+        },
+        {
+          "rank": 3,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 757,
+          "percentage": 5.6
+        },
+        {
+          "rank": 4,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 723,
+          "percentage": 5.4
+        },
+        {
+          "rank": 5,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 612,
+          "percentage": 4.6
+        },
+        {
+          "rank": 6,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 591,
+          "percentage": 4.4
+        },
+        {
+          "rank": 7,
+          "occ_code": "2810",
+          "title": "HIGH VOLTAGE ELECTRICIAN",
+          "family": "ELECTRICAL INSTALLATION AND MAINTENANCE FAMILY",
+          "type": "BLUE COLLAR",
+          "employees": 582,
+          "percentage": 4.3
+        },
+        {
+          "rank": 8,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 568,
+          "percentage": 4.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 519,
+          "percentage": 3.9
+        },
+        {
+          "rank": 10,
+          "occ_code": "0850",
+          "title": "ELECTRICAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 517,
+          "percentage": 3.9
+        },
+        {
+          "rank": 11,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 461,
+          "percentage": 3.4
+        },
+        {
+          "rank": 12,
+          "occ_code": "1130",
+          "title": "PUBLIC UTILITIES SPECIALIST",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 418,
+          "percentage": 3.1
+        },
+        {
+          "rank": 13,
+          "occ_code": "0080",
+          "title": "SECURITY ADMINISTRATION",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 350,
+          "percentage": 2.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0084",
+          "title": "NUCLEAR MATERIALS COURIER",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "OTHER WHITE COLLAR",
+          "employees": 294,
+          "percentage": 2.2
+        },
+        {
+          "rank": 15,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 283,
+          "percentage": 2.1
+        }
+      ]
+    },
+    "EP": {
+      "code": "EP",
+      "name": "Environmental Protection Agency",
+      "total_employees": 12397,
+      "unique_occupations": 128,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 2025,
+          "percentage": 16.3
+        },
+        {
+          "rank": 2,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1860,
+          "percentage": 15.0
+        },
+        {
+          "rank": 3,
+          "occ_code": "0028",
+          "title": "ENVIRONMENTAL PROTECTION SPECIALIST",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1148,
+          "percentage": 9.3
+        },
+        {
+          "rank": 4,
+          "occ_code": "0819",
+          "title": "ENVIRONMENTAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1061,
+          "percentage": 8.6
+        },
+        {
+          "rank": 5,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 942,
+          "percentage": 7.6
+        },
+        {
+          "rank": 6,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 831,
+          "percentage": 6.7
+        },
+        {
+          "rank": 7,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 572,
+          "percentage": 4.6
+        },
+        {
+          "rank": 8,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 352,
+          "percentage": 2.8
+        },
+        {
+          "rank": 9,
+          "occ_code": "1320",
+          "title": "CHEMISTRY",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 332,
+          "percentage": 2.7
+        },
+        {
+          "rank": 10,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 254,
+          "percentage": 2.0
+        },
+        {
+          "rank": 11,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 221,
+          "percentage": 1.8
+        },
+        {
+          "rank": 12,
+          "occ_code": "1035",
+          "title": "PUBLIC AFFAIRS",
+          "family": "INFORMATION AND ARTS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 204,
+          "percentage": 1.6
+        },
+        {
+          "rank": 13,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 199,
+          "percentage": 1.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 193,
+          "percentage": 1.6
+        },
+        {
+          "rank": 15,
+          "occ_code": "1109",
+          "title": "GRANTS MANAGEMENT",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 149,
+          "percentage": 1.2
+        }
+      ]
+    },
+    "GS": {
+      "code": "GS",
+      "name": "General Services Administration",
+      "total_employees": 8236,
+      "unique_occupations": 83,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1684,
+          "percentage": 20.4
+        },
+        {
+          "rank": 2,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 1369,
+          "percentage": 16.6
+        },
+        {
+          "rank": 3,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 885,
+          "percentage": 10.7
+        },
+        {
+          "rank": 4,
+          "occ_code": "1176",
+          "title": "BUILDING MANAGEMENT",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 661,
+          "percentage": 8.0
+        },
+        {
+          "rank": 5,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 602,
+          "percentage": 7.3
+        },
+        {
+          "rank": 6,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 514,
+          "percentage": 6.2
+        },
+        {
+          "rank": 7,
+          "occ_code": "1170",
+          "title": "REALTY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 309,
+          "percentage": 3.8
+        },
+        {
+          "rank": 8,
+          "occ_code": "2150",
+          "title": "TRANSPORTATION OPERATIONS",
+          "family": "TRANSPORTATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 252,
+          "percentage": 3.1
+        },
+        {
+          "rank": 9,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 196,
+          "percentage": 2.4
+        },
+        {
+          "rank": 10,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 155,
+          "percentage": 1.9
+        },
+        {
+          "rank": 11,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 126,
+          "percentage": 1.5
+        },
+        {
+          "rank": 12,
+          "occ_code": "0510",
+          "title": "ACCOUNTING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 123,
+          "percentage": 1.5
+        },
+        {
+          "rank": 13,
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 123,
+          "percentage": 1.5
+        },
+        {
+          "rank": 14,
+          "occ_code": "0511",
+          "title": "AUDITING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 114,
+          "percentage": 1.4
+        },
+        {
+          "rank": 15,
+          "occ_code": "0809",
+          "title": "CONSTRUCTION CONTROL TECHNICAL",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "type": "TECHNICAL",
+          "employees": 114,
+          "percentage": 1.4
+        }
+      ]
+    },
+    "ED": {
+      "code": "ED",
+      "name": "Department of Education",
+      "total_employees": 2294,
+      "unique_occupations": 51,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 469,
+          "percentage": 20.4
+        },
+        {
+          "rank": 2,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 339,
+          "percentage": 14.8
+        },
+        {
+          "rank": 3,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 284,
+          "percentage": 12.4
+        },
+        {
+          "rank": 4,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 183,
+          "percentage": 8.0
+        },
+        {
+          "rank": 5,
+          "occ_code": "1720",
+          "title": "EDUCATION PROGRAM",
+          "family": "EDUCATION GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 167,
+          "percentage": 7.3
+        },
+        {
+          "rank": 6,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 119,
+          "percentage": 5.2
+        },
+        {
+          "rank": 7,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 98,
+          "percentage": 4.3
+        },
+        {
+          "rank": 8,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 62,
+          "percentage": 2.7
+        },
+        {
+          "rank": 9,
+          "occ_code": "0511",
+          "title": "AUDITING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 55,
+          "percentage": 2.4
+        },
+        {
+          "rank": 10,
+          "occ_code": "0510",
+          "title": "ACCOUNTING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 55,
+          "percentage": 2.4
+        },
+        {
+          "rank": 11,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 36,
+          "percentage": 1.6
+        },
+        {
+          "rank": 12,
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 36,
+          "percentage": 1.6
+        },
+        {
+          "rank": 13,
+          "occ_code": "0360",
+          "title": "EQUAL OPPORTUNITY COMPLIANCE",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 33,
+          "percentage": 1.4
+        },
+        {
+          "rank": 14,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 30,
+          "percentage": 1.3
+        },
+        {
+          "rank": 15,
+          "occ_code": "1730",
+          "title": "EDUCATION RESEARCH",
+          "family": "EDUCATION GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 30,
+          "percentage": 1.3
+        }
+      ]
+    },
+    "AG": {
+      "code": "AG",
+      "name": "Department of Agriculture",
+      "total_employees": 77496,
+      "unique_occupations": 276,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0462",
+          "title": "FORESTRY TECHNICIAN",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "TECHNICAL",
+          "employees": 9933,
+          "percentage": 12.8
+        },
+        {
+          "rank": 2,
+          "occ_code": "0456",
+          "title": "WILDLAND FIRE MANAGEMENT",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "TECHNICAL",
+          "employees": 6169,
+          "percentage": 8.0
+        },
+        {
+          "rank": 3,
+          "occ_code": "1862",
+          "title": "CONSUMER SAFETY INSPECTION",
+          "family": "INVESTIGATION GROUP",
+          "type": "TECHNICAL",
+          "employees": 5271,
+          "percentage": 6.8
+        },
+        {
+          "rank": 4,
+          "occ_code": "0401",
+          "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 4762,
+          "percentage": 6.1
+        },
+        {
+          "rank": 5,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4621,
+          "percentage": 6.0
+        },
+        {
+          "rank": 6,
+          "occ_code": "0457",
+          "title": "SOIL CONSERVATION",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 4071,
+          "percentage": 5.3
+        },
+        {
+          "rank": 7,
+          "occ_code": "0404",
+          "title": "BIOLOGICAL SCIENCE TECHNICIAN",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "TECHNICAL",
+          "employees": 3063,
+          "percentage": 4.0
+        },
+        {
+          "rank": 8,
+          "occ_code": "1165",
+          "title": "LOAN SPECIALIST",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2376,
+          "percentage": 3.1
+        },
+        {
+          "rank": 9,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2077,
+          "percentage": 2.7
+        },
+        {
+          "rank": 10,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 1790,
+          "percentage": 2.3
+        },
+        {
+          "rank": 11,
+          "occ_code": "1101",
+          "title": "GENERAL BUSINESS AND INDUSTRY",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "CLERICAL",
+          "employees": 1706,
+          "percentage": 2.2
+        },
+        {
+          "rank": 12,
+          "occ_code": "1980",
+          "title": "AGRICULTURAL COMMODITY GRADING",
+          "family": "QUALITY ASSURANCE, INSPECTION, AND GRADING GROUP",
+          "type": "TECHNICAL",
+          "employees": 1541,
+          "percentage": 2.0
+        },
+        {
+          "rank": 13,
+          "occ_code": "0460",
+          "title": "FORESTRY",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1267,
+          "percentage": 1.6
+        },
+        {
+          "rank": 14,
+          "occ_code": "0701",
+          "title": "VETERINARY MEDICAL SCIENCE",
+          "family": "VETERINARY MEDICAL SCIENCE GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1134,
+          "percentage": 1.5
+        },
+        {
+          "rank": 15,
+          "occ_code": "0486",
+          "title": "WILDLIFE BIOLOGY",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 1104,
+          "percentage": 1.4
+        }
+      ]
+    },
+    "AM": {
+      "code": "AM",
+      "name": "U.S. Agency for International Development",
+      "total_employees": 229,
+      "unique_occupations": 22,
+      "top_occupations": [
+        {
+          "rank": 1,
+          "occ_code": "0511",
+          "title": "AUDITING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 54,
+          "percentage": 23.6
+        },
+        {
+          "rank": 2,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 30,
+          "percentage": 13.1
+        },
+        {
+          "rank": 3,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 29,
+          "percentage": 12.7
+        },
+        {
+          "rank": 4,
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 22,
+          "percentage": 9.6
+        },
+        {
+          "rank": 5,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 19,
+          "percentage": 8.3
+        },
+        {
+          "rank": 6,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 16,
+          "percentage": 7.0
+        },
+        {
+          "rank": 7,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 14,
+          "percentage": 6.1
+        },
+        {
+          "rank": 8,
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 8,
+          "percentage": 3.5
+        },
+        {
+          "rank": 9,
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 8,
+          "percentage": 3.5
+        },
+        {
+          "rank": 10,
+          "occ_code": "0341",
+          "title": "ADMINISTRATIVE OFFICER",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 7,
+          "percentage": 3.1
+        },
+        {
+          "rank": 11,
+          "occ_code": "1810",
+          "title": "GENERAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 4,
+          "percentage": 1.7
+        },
+        {
+          "rank": 12,
+          "occ_code": "0510",
+          "title": "ACCOUNTING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "PROFESSIONAL",
+          "employees": 3,
+          "percentage": 1.3
+        },
+        {
+          "rank": 13,
+          "occ_code": "1082",
+          "title": "WRITING AND EDITING",
+          "family": "INFORMATION AND ARTS GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3,
+          "percentage": 1.3
+        },
+        {
+          "rank": 14,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 3,
+          "percentage": 1.3
+        },
+        {
+          "rank": 15,
+          "occ_code": "1805",
+          "title": "INVESTIGATIVE ANALYSIS",
+          "family": "INVESTIGATION GROUP",
+          "type": "ADMINISTRATIVE",
+          "employees": 2,
+          "percentage": 0.9
+        }
+      ]
+    }
+  }
+}

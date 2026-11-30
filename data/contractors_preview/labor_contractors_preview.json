@@ -1,0 +1,83 @@
+{
+  "agency": "labor",
+  "agency_name": "Department of Labor",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "MANAGEMENT & TRAINING CORPORATION",
+      "recipient_id": null,
+      "amount": 189121738.41,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ADAMS AND ASSOCIATES INC",
+      "recipient_id": null,
+      "amount": 153293189.86,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CAREER SYSTEMS DEVELOPMENT CORPORATION",
+      "recipient_id": null,
+      "amount": 88549364.08,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "EDUCATION & TRAINING RESOURCES LLC",
+      "recipient_id": null,
+      "amount": 83903001.18,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ARBOR E & T LLC",
+      "recipient_id": null,
+      "amount": 81824129.52,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "recipient_id": null,
+      "amount": 75345673.39,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SERRATO CORPORATION",
+      "recipient_id": null,
+      "amount": 62803316.29,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ODLE MANAGEMENT GROUP, L.L.C.",
+      "recipient_id": null,
+      "amount": 52757142.53,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+      "recipient_id": null,
+      "amount": 51526195.41,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "STRATEGIX MANAGEMENT LLC",
+      "recipient_id": null,
+      "amount": 43020585.61,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:57:27.775536",
+  "cached": false
+}

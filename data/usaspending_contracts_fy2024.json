@@ -1,0 +1,4039 @@
+{
+  "fetched_at": "2026-02-13T06:19:35.581876",
+  "source": "USASpending.gov API (FY2024)",
+  "fiscal_year": 2024,
+  "agencies": {
+    "state": {
+      "agency_name": "Department of State",
+      "agency_code": "019",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 1499162240.96
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRANSPORTATION: AIR CHARTER",
+          "code": "V121",
+          "amount": 1117114387.04
+        },
+        {
+          "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+          "code": "Y1AA",
+          "amount": 1065203249.27
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 521742860.92
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PHYSICAL SECURITY AND BADGING",
+          "code": "R430",
+          "amount": 487795962.08
+        },
+        {
+          "name": "HOUSEKEEPING- GUARD",
+          "code": "S206",
+          "amount": 421504677.63
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 386138623.01
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 352216953.87
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+          "code": "R706",
+          "amount": 222011155.65
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 221920188.31
+        },
+        {
+          "name": "PASSENGER MOTOR VEHICLES",
+          "code": "2310",
+          "amount": 200005572.47
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+          "code": "DF10",
+          "amount": 187462315.76
+        },
+        {
+          "name": "MAINT/REPAIR/REBUILD OF EQUIPMENT- AIRCRAFT AND AIRFRAME STRUCTURAL COMPONENTS",
+          "code": "J015",
+          "amount": 178602096.14
+        },
+        {
+          "name": "HOUSEKEEPING- FACILITIES OPERATIONS SUPPORT",
+          "code": "S216",
+          "amount": 160263162.2
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 157921927.21
+        },
+        {
+          "name": "COMBAT, ASSAULT, AND TACTICAL VEHICLES, WHEELED",
+          "code": "2355",
+          "amount": 145945556.03
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 138859365.46
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT",
+          "code": "R707",
+          "amount": 136845140.97
+        },
+        {
+          "name": "IT AND TELECOM- HELP DESK",
+          "code": "D321",
+          "amount": 135594494.19
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: LODGING, HOTEL/MOTEL",
+          "code": "V231",
+          "amount": 125791335.34
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "XATOR LLC",
+          "amount": 1114796664.12,
+          "id": null
+        },
+        {
+          "name": "CADDELL CONSTRUCTION CO. (DE), LLC",
+          "amount": 966423323.65,
+          "id": null
+        },
+        {
+          "name": "CGI FEDERAL INC.",
+          "amount": 456248820.88,
+          "id": null
+        },
+        {
+          "name": "PAE GOVERNMENT SERVICES, INC.",
+          "amount": 294772614.64,
+          "id": null
+        },
+        {
+          "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "amount": 269290999.3,
+          "id": null
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 261021658.36,
+          "id": null
+        },
+        {
+          "name": "MISCELLANEOUS FOREIGN AWARDEES",
+          "amount": 258438165.37,
+          "id": null
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 240683346.17,
+          "id": null
+        },
+        {
+          "name": "PECKHAM VOCATIONAL INDUSTRIES, INC.",
+          "amount": 210594494.2,
+          "id": null
+        },
+        {
+          "name": "INTER-CON SECURITY SYSTEMS, INC.",
+          "amount": 169145650.67,
+          "id": null
+        }
+      ]
+    },
+    "va": {
+      "agency_name": "Department of Veterans Affairs",
+      "agency_code": "036",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "MEDICAL- MANAGED HEALTHCARE",
+          "code": "Q201",
+          "amount": 20508442537.08
+        },
+        {
+          "name": "DRUGS AND BIOLOGICALS",
+          "code": "6505",
+          "amount": 8829969396.65
+        },
+        {
+          "name": "SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS",
+          "code": "G007",
+          "amount": 7983353548.55
+        },
+        {
+          "name": "MEDICAL- EVALUATION/SCREENING",
+          "code": "Q403",
+          "amount": 4781529846.91
+        },
+        {
+          "name": "MEDICAL AND SURGICAL INSTRUMENTS, EQUIPMENT, AND SUPPLIES",
+          "code": "6515",
+          "amount": 3398643990.97
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 3026741599.65
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 1489158653.32
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 1065275549.37
+        },
+        {
+          "name": "CONSTRUCTION OF HOSPITALS AND INFIRMARIES",
+          "code": "Y1DA",
+          "amount": 958857985.01
+        },
+        {
+          "name": "NURSING HOME, LONG-TERM & ADULT DAY CARE SERVICES",
+          "code": "Q402",
+          "amount": 826857779.56
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 649939738.92
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 596085284.82
+        },
+        {
+          "name": "MAINTENANCE OF HOSPITALS AND INFIRMARIES",
+          "code": "Z1DA",
+          "amount": 573755014.57
+        },
+        {
+          "name": "MAINT/REPAIR/REBUILD OF EQUIPMENT- MEDICAL, DENTAL, AND VETERINARY EQUIPMENT AND SUPPLIES",
+          "code": "J065",
+          "amount": 563704177.12
+        },
+        {
+          "name": "REPAIR OR ALTERATION OF HOSPITALS AND INFIRMARIES",
+          "code": "Z2DA",
+          "amount": 522299881.03
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: MAILING/DISTRIBUTION",
+          "code": "R604",
+          "amount": 517242924.54
+        },
+        {
+          "name": "IMAGING EQUIPMENT AND SUPPLIES: MEDICAL, DENTAL, VETERINARY",
+          "code": "6525",
+          "amount": 473264249.44
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 428273371.49
+        },
+        {
+          "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+          "code": "D318",
+          "amount": 419552670.24
+        },
+        {
+          "name": "IT AND TELECOM- TELECOMMUNICATIONS AND TRANSMISSION",
+          "code": "D304",
+          "amount": 410898983.71
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+          "amount": 20142964983.85,
+          "id": null
+        },
+        {
+          "name": "MCKESSON CORPORATION",
+          "amount": 8608918824.79,
+          "id": null
+        },
+        {
+          "name": "TRIWEST HEALTHCARE ALLIANCE CORP",
+          "amount": 8255039844.16,
+          "id": null
+        },
+        {
+          "name": "QTC MEDICAL SERVICES INC",
+          "amount": 1803818057.37,
+          "id": null
+        },
+        {
+          "name": "OPTUMSERVE HEALTH SERVICES, INC.",
+          "amount": 1573874007.71,
+          "id": null
+        },
+        {
+          "name": "VETERANS EVALUATION SERVICES, INC",
+          "amount": 1137966519.71,
+          "id": null
+        },
+        {
+          "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+          "amount": 887759679.87,
+          "id": null
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 826716158.22,
+          "id": null
+        },
+        {
+          "name": "DELL FEDERAL SYSTEMS L.P",
+          "amount": 546383711.22,
+          "id": null
+        },
+        {
+          "name": "LIBERTY IT SOLUTIONS LLC",
+          "amount": 510650029.85,
+          "id": null
+        }
+      ]
+    },
+    "doj": {
+      "agency_name": "Department of Justice",
+      "agency_code": "015",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 746239700.56
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- CONSTRUCTION: OFFICE BUILDINGS",
+          "code": "C1AA",
+          "amount": 612058264.66
+        },
+        {
+          "name": "HOUSEKEEPING- GUARD",
+          "code": "S206",
+          "amount": 595447123.65
+        },
+        {
+          "name": "SOCIAL- SOCIAL REHABILITATION",
+          "code": "G004",
+          "amount": 442960130.17
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 429432895.96
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 407164990.07
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: LEGAL",
+          "code": "R418",
+          "amount": 377132078.72
+        },
+        {
+          "name": "MEDICAL- MANAGED HEALTHCARE",
+          "code": "Q201",
+          "amount": 329710212.6
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 245655141.15
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 239187525.04
+        },
+        {
+          "name": "DRUGS AND BIOLOGICALS",
+          "code": "6505",
+          "amount": 217949238.61
+        },
+        {
+          "name": "MEDICAL- OTHER",
+          "code": "Q999",
+          "amount": 196568444.06
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 186542162.28
+        },
+        {
+          "name": "IT AND TELECOM - SECURITY AND COMPLIANCE PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7J20",
+          "amount": 177666847.71
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 161898341.03
+        },
+        {
+          "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A20",
+          "amount": 140628155.87
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: TRANSLATION AND INTERPRETING",
+          "code": "R608",
+          "amount": 133150964.47
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 131510560.22
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools (HW/Perp SW)",
+          "code": "7E20",
+          "amount": 127521692.68
+        },
+        {
+          "name": "OPERATION OF PENAL FACILITIES",
+          "code": "M1FF",
+          "amount": 125172638.8
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "BRASFIELD & GORRIE LLC",
+          "amount": 554034727.27,
+          "id": null
+        },
+        {
+          "name": "METROPOLITAN SECURITY SERVICES, INC.",
+          "amount": 487149756.59,
+          "id": null
+        },
+        {
+          "name": "MCKESSON CORPORATION",
+          "amount": 224147037.25,
+          "id": null
+        },
+        {
+          "name": "THE GEO GROUP, INC.",
+          "amount": 182138908.68,
+          "id": null
+        },
+        {
+          "name": "BL HARBERT INTERNATIONAL LLC",
+          "amount": 174782472.03,
+          "id": null
+        },
+        {
+          "name": "CGI FEDERAL INC.",
+          "amount": 160922540.71,
+          "id": null
+        },
+        {
+          "name": "NAPHCARE INC",
+          "amount": 151513067.69,
+          "id": null
+        },
+        {
+          "name": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
+          "amount": 137776932.53,
+          "id": null
+        },
+        {
+          "name": "MINBURN TECHNOLOGY GROUP, LLC",
+          "amount": 136609106.16,
+          "id": null
+        },
+        {
+          "name": "AT&T ENTERPRISES, LLC",
+          "amount": 135506660.4,
+          "id": null
+        }
+      ]
+    },
+    "ag": {
+      "agency_name": "Department of Agriculture",
+      "agency_code": "012",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "FRUITS AND VEGETABLES",
+          "code": "8915",
+          "amount": 1631832208.58
+        },
+        {
+          "name": "NATURAL RESOURCES/CONSERVATION- FOREST-RANGE FIRE SUPPRESSION/PRESUPPRESSION",
+          "code": "F003",
+          "amount": 1608544101.01
+        },
+        {
+          "name": "MEAT, POULTRY, AND FISH",
+          "code": "8905",
+          "amount": 1595985973.69
+        },
+        {
+          "name": "DAIRY FOODS AND EGGS",
+          "code": "8910",
+          "amount": 503865503.42
+        },
+        {
+          "name": "FOOD, OILS AND FATS",
+          "code": "8945",
+          "amount": 453881456.74
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 435802953.35
+        },
+        {
+          "name": "BAKERY AND CEREAL PRODUCTS",
+          "code": "8920",
+          "amount": 432934775.15
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 346112002.29
+        },
+        {
+          "name": "NATURAL RESOURCES/CONSERVATION- OTHER",
+          "code": "F099",
+          "amount": 295489243.38
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 228124269.26
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 213030253.51
+        },
+        {
+          "name": "MISCELLANEOUS CHEMICAL SPECIALTIES",
+          "code": "6850",
+          "amount": 204060359.02
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 183751689.61
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRANSPORTATION: OTHER",
+          "code": "V119",
+          "amount": 150008402.84
+        },
+        {
+          "name": "CONSTRUCTION OF HIGHWAYS, ROADS, STREETS, BRIDGES, AND RAILWAYS",
+          "code": "Y1LB",
+          "amount": 121277726.31
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 113547290.37
+        },
+        {
+          "name": "INFORMATION TECHNOLOGY SOFTWARE",
+          "code": "7030",
+          "amount": 100771186.8
+        },
+        {
+          "name": "LEASE OR RENTAL OF EQUIPMENT- CONSTRUCTION, MINING, EXCAVATING, AND HIGHWAY MAINTENANCE EQUIPMENT",
+          "code": "W038",
+          "amount": 88893070.3
+        },
+        {
+          "name": "IT AND TELECOM - NETWORK AS A SERVICE",
+          "code": "DG10",
+          "amount": 82701686.24
+        },
+        {
+          "name": "LABORATORY EQUIPMENT AND SUPPLIES",
+          "code": "6640",
+          "amount": 72743171.91
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "TYSON FOODS INC.",
+          "amount": 238450869.51,
+          "id": null
+        },
+        {
+          "name": "PERIMETER SOLUTIONS LP",
+          "amount": 188629701.87,
+          "id": null
+        },
+        {
+          "name": "DAWSON'S REALTY & MORTGAGES, INC.",
+          "amount": 118881779.43,
+          "id": null
+        },
+        {
+          "name": "BONGARDS CREAMERIES",
+          "amount": 112384511.43,
+          "id": null
+        },
+        {
+          "name": "STUTZ PACKING COMPANY",
+          "amount": 104916738.79,
+          "id": null
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 102733978.23,
+          "id": null
+        },
+        {
+          "name": "ARCHER-DANIELS-MIDLAND COMPANY",
+          "amount": 99335985.61,
+          "id": null
+        },
+        {
+          "name": "CHS INC.",
+          "amount": 97333901.15,
+          "id": null
+        },
+        {
+          "name": "CARAHSOFT TECHNOLOGY CORP",
+          "amount": 96687565.75,
+          "id": null
+        },
+        {
+          "name": "DIDION, INC.",
+          "amount": 96572027.68,
+          "id": null
+        }
+      ]
+    },
+    "commerce": {
+      "agency_name": "Department of Commerce",
+      "agency_code": "013",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 487109706.24
+        },
+        {
+          "name": "MISCELLANEOUS AIRCRAFT ACCESSORIES AND COMPONENTS",
+          "code": "1680",
+          "amount": 413105808.16
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 347958874.64
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 334629799.88
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 256914748.73
+        },
+        {
+          "name": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)",
+          "code": "DD01",
+          "amount": 219739573.32
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 200272274.15
+        },
+        {
+          "name": "PHOTO/MAP/PRINT/PUBLICATION- OTHER",
+          "code": "T099",
+          "amount": 192213046.44
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 140569469.62
+        },
+        {
+          "name": "IT AND TELECOM - HIGH PERFORMANCE COMPUTE (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7B20",
+          "amount": 139278468.01
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+          "code": "DF10",
+          "amount": 122005589.1
+        },
+        {
+          "name": "IT and Telecom - Network: Satellite Communications and Telecom Access Services",
+          "code": "DG11",
+          "amount": 117979582.84
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER AS A SERVICE",
+          "code": "DC10",
+          "amount": 102139167.09
+        },
+        {
+          "name": "MAINTENANCE OF MISCELLANEOUS BUILDINGS",
+          "code": "Z1JZ",
+          "amount": 88272148.72
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+          "code": "C219",
+          "amount": 86897580.38
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
+          "code": "AJ12",
+          "amount": 80559328.03
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 78037908.84
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+          "code": "R431",
+          "amount": 74082830.51
+        },
+        {
+          "name": "IT and Telecom - End User as a Service: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools",
+          "code": "DE10",
+          "amount": 73058300.62
+        },
+        {
+          "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+          "code": "D318",
+          "amount": 71586533.96
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "LOCKHEED MARTIN CORPORATION",
+          "amount": 294247361.0,
+          "id": null
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 229498566.79,
+          "id": null
+        },
+        {
+          "name": "REED TECHNOLOGY AND INFORMATION SERVICES LLC",
+          "amount": 198514497.05,
+          "id": null
+        },
+        {
+          "name": "EARTH RESOURCES TECHNOLOGY, LLC",
+          "amount": 122970238.35,
+          "id": null
+        },
+        {
+          "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "amount": 120054996.06,
+          "id": null
+        },
+        {
+          "name": "L3HARRIS TECHNOLOGIES, INC.",
+          "amount": 118411113.49,
+          "id": null
+        },
+        {
+          "name": "GULFSTREAM AEROSPACE CORPORATION",
+          "amount": 107578452.46,
+          "id": null
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "amount": 93117344.73,
+          "id": null
+        },
+        {
+          "name": "LYNKER CORPORATION",
+          "amount": 90409881.06,
+          "id": null
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 88701283.49,
+          "id": null
+        }
+      ]
+    },
+    "hhs": {
+      "agency_name": "Department of Health and Human Services",
+      "agency_code": "075",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 5947667615.28
+        },
+        {
+          "name": "HEALTH R&D SERVICES; HEALTH CARE - OTHER; APPLIED RESEARCH",
+          "code": "AN42",
+          "amount": 3116499313.11
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 2336331181.52
+        },
+        {
+          "name": "HEALTH R&D SERVICES; HEALTH CARE SERVICES; APPLIED RESEARCH",
+          "code": "AN12",
+          "amount": 1679258446.82
+        },
+        {
+          "name": "DRUGS AND BIOLOGICALS",
+          "code": "6505",
+          "amount": 1504865320.71
+        },
+        {
+          "name": "SOCIAL- GOVERNMENT HEALTH INSURANCE PROGRAMS",
+          "code": "G007",
+          "amount": 1187126698.29
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 759178840.32
+        },
+        {
+          "name": "MEDICAL- DEPENDENT MEDICARE",
+          "code": "Q101",
+          "amount": 636425466.76
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: COMMUNICATIONS",
+          "code": "R426",
+          "amount": 632862623.22
+        },
+        {
+          "name": "HEALTH R&D SERVICES; HEALTH CARE SERVICES; EXPERIMENTAL DEVELOPMENT",
+          "code": "AN13",
+          "amount": 563502051.2
+        },
+        {
+          "name": "CONSTRUCTION OF MISCELLANEOUS BUILDINGS",
+          "code": "Y1JZ",
+          "amount": 543024129.64
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 504268501.03
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 437114643.83
+        },
+        {
+          "name": "HEALTH R&D SERVICES; HEALTH CARE SERVICES; BASIC RESEARCH",
+          "code": "AN11",
+          "amount": 412083931.74
+        },
+        {
+          "name": "HOSPITAL AND SURGICAL CLOTHING AND RELATED SPECIAL PURPOSE ITEMS",
+          "code": "6532",
+          "amount": 362855301.02
+        },
+        {
+          "name": "MEDICAL- OTHER",
+          "code": "Q999",
+          "amount": 329486607.99
+        },
+        {
+          "name": "R&D- DEFENSE OTHER: CONSTRUCTION (BASIC RESEARCH)",
+          "code": "AD61",
+          "amount": 311476307.0
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 310952822.87
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 278898103.51
+        },
+        {
+          "name": "IT AND TELECOM \u2013 TELEPROCESSING, TIMESHARE, CLOUD COMPUTING, AND HIGH PERFORMANCE COMPUTING",
+          "code": "D305",
+          "amount": 270161474.54
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "ADVANCED TECHNOLOGY INTERNATIONAL",
+          "amount": 2587193257.46,
+          "id": null
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 872233909.91,
+          "id": null
+        },
+        {
+          "name": "LEIDOS BIOMEDICAL RESEARCH INC",
+          "amount": 869311933.01,
+          "id": null
+        },
+        {
+          "name": "MAXIMUS FEDERAL SERVICES, INC.",
+          "amount": 758430848.12,
+          "id": null
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "amount": 560534582.28,
+          "id": null
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 472393803.22,
+          "id": null
+        },
+        {
+          "name": "GENENTECH USA, INC",
+          "amount": 448999426.94,
+          "id": null
+        },
+        {
+          "name": "RESEARCH TRIANGLE INSTITUTE",
+          "amount": 379844350.12,
+          "id": null
+        },
+        {
+          "name": "SEQIRUS INC",
+          "amount": 337168787.76,
+          "id": null
+        },
+        {
+          "name": "CARAHSOFT TECHNOLOGY CORP",
+          "amount": 321586367.89,
+          "id": null
+        }
+      ]
+    },
+    "education": {
+      "agency_name": "Department of Education",
+      "agency_code": "091",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 1443523838.73
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 320462183.14
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: TECHNOLOGY SHARING/UTILIZATION",
+          "code": "R415",
+          "amount": 126010863.78
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 100667496.06
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- EDUCATIONAL",
+          "code": "B542",
+          "amount": 98308735.01
+        },
+        {
+          "name": "IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE",
+          "code": "D301",
+          "amount": 91446198.28
+        },
+        {
+          "name": "IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE",
+          "code": "DJ10",
+          "amount": 90910502.87
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- DATA (OTHER THAN SCIENTIFIC)",
+          "code": "B506",
+          "amount": 64946317.68
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 44873954.95
+        },
+        {
+          "name": "EDUCATION, TRAINING, EMPLOYMENT, & SOCIAL SVCS R&D SVCS; EDUCATION SVCS R&D; BASIC RESEARCH",
+          "code": "AF11",
+          "amount": 36938034.39
+        },
+        {
+          "name": "IT AND TELECOM- COMPUTER AIDED DESIGN/COMPUTER AIDED MANUFACTURING (CAD/CAM)",
+          "code": "D313",
+          "amount": 27312477.18
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 25563780.41
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 22945036.38
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+          "code": "R410",
+          "amount": 22238325.59
+        },
+        {
+          "name": "IT AND TELECOM- TELECOMMUNICATIONS AND TRANSMISSION",
+          "code": "D304",
+          "amount": 21304392.52
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+          "code": "DF10",
+          "amount": 17974389.43
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 16677747.66
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 13918508.32
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 12958384.66
+        },
+        {
+          "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A20",
+          "amount": 10383811.72
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "NELNET SERVICING LLC",
+          "amount": 407359351.66,
+          "id": null
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 293199489.98,
+          "id": null
+        },
+        {
+          "name": "MAXIMUS EDUCATION LLC",
+          "amount": 270700628.9,
+          "id": null
+        },
+        {
+          "name": "MISSOURI HIGHER EDUCATION LOAN AUTHORITY",
+          "amount": 224613038.07,
+          "id": null
+        },
+        {
+          "name": "EDFINANCIAL SERVICES LLC",
+          "amount": 185542191.78,
+          "id": null
+        },
+        {
+          "name": "MAXIMUS FEDERAL SERVICES, INC.",
+          "amount": 137806272.87,
+          "id": null
+        },
+        {
+          "name": "WESTAT, INC.",
+          "amount": 123501523.52,
+          "id": null
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 92736365.4,
+          "id": null
+        },
+        {
+          "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+          "amount": 91577168.02,
+          "id": null
+        },
+        {
+          "name": "AMERICAN INSTITUTES FOR RESEARCH IN THE BEHAVIORAL SCIENCES",
+          "amount": 70580368.56,
+          "id": null
+        }
+      ]
+    },
+    "dhs": {
+      "agency_name": "Department of Homeland Security",
+      "agency_code": "070",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "HOUSEKEEPING- GUARD",
+          "code": "S206",
+          "amount": 3051050498.37
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 1611835082.56
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 1459380232.99
+        },
+        {
+          "name": "LEASE OR RENTAL OF EQUIPMENT- PREFABRICATED STRUCTURES AND SCAFFOLDING",
+          "code": "W054",
+          "amount": 901149303.23
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 599025873.52
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 587162387.63
+        },
+        {
+          "name": "OPERATION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+          "code": "M1AZ",
+          "amount": 577651521.33
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 544686888.01
+        },
+        {
+          "name": "MAINT/REPAIR/REBUILD OF EQUIPMENT- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+          "code": "J063",
+          "amount": 497731016.81
+        },
+        {
+          "name": "COMBAT SHIPS AND LANDING VESSELS",
+          "code": "1905",
+          "amount": 447728568.55
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 437755294.63
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: AIR PASSENGER",
+          "code": "V211",
+          "amount": 430612789.19
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 398466105.84
+        },
+        {
+          "name": "CONSTRUCTION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+          "code": "Y1AZ",
+          "amount": 341442552.45
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 288816498.7
+        },
+        {
+          "name": "MEDICAL- EVALUATION/SCREENING",
+          "code": "Q403",
+          "amount": 286193386.24
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: EMERGENCY RESPONSE/DISASTER PLANNING/PREPAREDNESS SUPPORT",
+          "code": "R429",
+          "amount": 278443774.73
+        },
+        {
+          "name": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)",
+          "code": "DD01",
+          "amount": 272012768.51
+        },
+        {
+          "name": "MISCELLANEOUS ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+          "code": "6350",
+          "amount": 249322214.85
+        },
+        {
+          "name": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+          "code": "DJ01",
+          "amount": 247814249.46
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "DEPLOYED RESOURCES LLC",
+          "amount": 1559950628.85,
+          "id": null
+        },
+        {
+          "name": "PARAGON SYSTEMS INC",
+          "amount": 511204694.4,
+          "id": null
+        },
+        {
+          "name": "THE GEO GROUP, INC.",
+          "amount": 459450458.35,
+          "id": null
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "amount": 412412268.22,
+          "id": null
+        },
+        {
+          "name": "CSI AVIATION, INC",
+          "amount": 344730018.03,
+          "id": null
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 329292747.16,
+          "id": null
+        },
+        {
+          "name": "AUSTAL USA, LLC",
+          "amount": 309624083.0,
+          "id": null
+        },
+        {
+          "name": "B.I. INCORPORATED",
+          "amount": 288316597.74,
+          "id": null
+        },
+        {
+          "name": "BCCG A JOINT VENTURE",
+          "amount": 287037592.0,
+          "id": null
+        },
+        {
+          "name": "LOYAL SOURCE GOVERNMENT SERVICES LLC",
+          "amount": 281519325.12,
+          "id": null
+        }
+      ]
+    },
+    "defense": {
+      "agency_name": "Department of Defense",
+      "agency_code": "097",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 23571750460.05
+        },
+        {
+          "name": "AIRCRAFT, FIXED WING",
+          "code": "1510",
+          "amount": 22743462956.69
+        },
+        {
+          "name": "COMBAT SHIPS AND LANDING VESSELS",
+          "code": "1905",
+          "amount": 22568249469.3
+        },
+        {
+          "name": "MEDICAL- MANAGED HEALTHCARE",
+          "code": "Q201",
+          "amount": 14599277494.92
+        },
+        {
+          "name": "GUIDED MISSILES",
+          "code": "1410",
+          "amount": 13481893526.16
+        },
+        {
+          "name": "LIQUID PROPELLANTS AND FUELS, PETROLEUM BASE",
+          "code": "9130",
+          "amount": 9577448456.55
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 9509844792.45
+        },
+        {
+          "name": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
+          "code": "AC13",
+          "amount": 8769278952.92
+        },
+        {
+          "name": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+          "code": "AC32",
+          "amount": 6665198421.98
+        },
+        {
+          "name": "MARINE LIFESAVING AND DIVING EQUIPMENT",
+          "code": "4220",
+          "amount": 6616831993.51
+        },
+        {
+          "name": "DRUGS AND BIOLOGICALS",
+          "code": "6505",
+          "amount": 6532337145.69
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 6498173154.64
+        },
+        {
+          "name": "MAINT/REPAIR/REBUILD OF EQUIPMENT- AIRCRAFT AND AIRFRAME STRUCTURAL COMPONENTS",
+          "code": "J015",
+          "amount": 6475311733.77
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+          "code": "R706",
+          "amount": 6434137466.66
+        },
+        {
+          "name": "AIRCRAFT, ROTARY WING",
+          "code": "1520",
+          "amount": 6368144118.95
+        },
+        {
+          "name": "NATIONAL DEFENSE R&D SERVICES; ATOMIC ENERGY DEFENSE ACTIVITIES; R&D ADMINISTRATIVE EXPENSES",
+          "code": "AC24",
+          "amount": 5488664185.05
+        },
+        {
+          "name": "MISCELLANEOUS AIRCRAFT ACCESSORIES AND COMPONENTS",
+          "code": "1680",
+          "amount": 5367949706.82
+        },
+        {
+          "name": "GAS TURBINES AND JET ENGINES, AIRCRAFT, PRIME MOVING; AND COMPONENTS",
+          "code": "2840",
+          "amount": 5297219414.25
+        },
+        {
+          "name": "CONSTRUCTION OF MISCELLANEOUS BUILDINGS",
+          "code": "Y1JZ",
+          "amount": 5097901462.55
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 4333877932.73
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "LOCKHEED MARTIN CORPORATION",
+          "amount": 14356651900.58,
+          "id": null
+        },
+        {
+          "name": "THE BOEING COMPANY",
+          "amount": 8599726194.57,
+          "id": null
+        },
+        {
+          "name": "ELECTRIC BOAT CORPORATION",
+          "amount": 8584959335.3,
+          "id": null
+        },
+        {
+          "name": "HUMANA GOVERNMENT BUSINESS INC",
+          "amount": 8029206899.38,
+          "id": null
+        },
+        {
+          "name": "RAYTHEON COMPANY",
+          "amount": 7750173035.34,
+          "id": null
+        },
+        {
+          "name": "LOCKHEED MARTIN CORPORATION",
+          "amount": 7250485019.76,
+          "id": null
+        },
+        {
+          "name": "AMERISOURCEBERGEN DRUG CORP",
+          "amount": 6079640935.43,
+          "id": null
+        },
+        {
+          "name": "RTX CORPORATION",
+          "amount": 5033125001.46,
+          "id": null
+        },
+        {
+          "name": "THE BOEING COMPANY",
+          "amount": 4969601621.71,
+          "id": null
+        },
+        {
+          "name": "LOCKHEED MARTIN CORPORATION",
+          "amount": 4832263310.73,
+          "id": null
+        }
+      ]
+    },
+    "treasury": {
+      "agency_name": "Department of the Treasury",
+      "agency_code": "020",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "PRECIOUS METALS PRIMARY FORMS",
+          "code": "9660",
+          "amount": 2281936659.71
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 997780693.32
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk; Tier 1-2, Workspace, Print, Output, Productivity Tools (Labor)",
+          "code": "DE01",
+          "amount": 724098690.85
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 699308045.54
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 428876368.27
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools (HW/Perp SW)",
+          "code": "7E20",
+          "amount": 315708876.11
+        },
+        {
+          "name": "PRINTING, DUPLICATING, AND BOOKBINDING EQUIPMENT",
+          "code": "3610",
+          "amount": 271707855.82
+        },
+        {
+          "name": "PLATE, SHEET, STRIP, AND FOIL; NONFERROUS BASE METAL",
+          "code": "9535",
+          "amount": 254882469.66
+        },
+        {
+          "name": "IT AND TELECOM - COMPUTE: MAINFRAME (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7B21",
+          "amount": 238812089.64
+        },
+        {
+          "name": "CHEMICALS",
+          "code": "6810",
+          "amount": 230842557.05
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 163558573.98
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 141342815.63
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 141240280.79
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 134980259.07
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 109012185.18
+        },
+        {
+          "name": "MISCELLANEOUS SPECIAL INDUSTRY MACHINERY",
+          "code": "3695",
+          "amount": 104057609.67
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 99316573.84
+        },
+        {
+          "name": "IT AND TELECOM- PROGRAMMING",
+          "code": "D308",
+          "amount": 86341645.16
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: EXPERT WITNESS",
+          "code": "R424",
+          "amount": 80015739.32
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER AS A SERVICE",
+          "code": "DC10",
+          "amount": 72494943.0
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "STONEX FINANCIAL LTD",
+          "amount": 702552477.71,
+          "id": null
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "amount": 497569816.17,
+          "id": null
+        },
+        {
+          "name": "COINS 'N THINGS, INC.",
+          "amount": 382697539.83,
+          "id": null
+        },
+        {
+          "name": "FCN, INC.",
+          "amount": 376022896.45,
+          "id": null
+        },
+        {
+          "name": "KOENIG & BAUER BANKNOTE SOLUTIONS SA",
+          "amount": 364375182.05,
+          "id": null
+        },
+        {
+          "name": "ASAHI REFINING USA INC",
+          "amount": 355423039.68,
+          "id": null
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 349998406.19,
+          "id": null
+        },
+        {
+          "name": "A-MARK PRECIOUS METALS, INC.",
+          "amount": 326491584.06,
+          "id": null
+        },
+        {
+          "name": "THE TORONTO-DOMINION BANK",
+          "amount": 317511407.11,
+          "id": null
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 189040047.43,
+          "id": null
+        }
+      ]
+    },
+    "labor": {
+      "agency_name": "Department of Labor",
+      "agency_code": "1601",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "EDUCATION/TRAINING- VOCATIONAL/TECHNICAL",
+          "code": "U006",
+          "amount": 1235166416.46
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 162104985.05
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 140377936.79
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 66396766.48
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 59936332.66
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 52433500.77
+        },
+        {
+          "name": "IT AND TELECOM- FACILITY OPERATION AND MAINTENANCE",
+          "code": "D301",
+          "amount": 51292545.21
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: DATA COLLECTION",
+          "code": "R702",
+          "amount": 29674846.35
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 27906691.0
+        },
+        {
+          "name": "REPAIR OR ALTERATION OF OTHER EDUCATIONAL BUILDINGS",
+          "code": "Z2CZ",
+          "amount": 24880567.74
+        },
+        {
+          "name": "COMMUNITY AND REGIONAL DEVELOPMENT R&D SERVICES; COMMUNITY DEVELOPMENT; BASIC RESEARCH",
+          "code": "AB11",
+          "amount": 23183913.9
+        },
+        {
+          "name": "EDUCATION/TRAINING- OTHER",
+          "code": "U099",
+          "amount": 16913036.9
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PHYSICAL SECURITY AND BADGING",
+          "code": "R430",
+          "amount": 15611062.6
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT AS A SERVICE",
+          "code": "DF10",
+          "amount": 15142865.76
+        },
+        {
+          "name": "IT AND TELECOM - NETWORK AS A SERVICE",
+          "code": "DG10",
+          "amount": 13078459.82
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: POLICY REVIEW/DEVELOPMENT",
+          "code": "R406",
+          "amount": 12160923.83
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+          "code": "R410",
+          "amount": 12051325.33
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: TECHNOLOGY SHARING/UTILIZATION",
+          "code": "R415",
+          "amount": 11306108.55
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 11116835.34
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 10725386.15
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "MANAGEMENT & TRAINING CORPORATION",
+          "amount": 189121738.41,
+          "id": null
+        },
+        {
+          "name": "ADAMS AND ASSOCIATES INC",
+          "amount": 153293189.86,
+          "id": null
+        },
+        {
+          "name": "CAREER SYSTEMS DEVELOPMENT CORPORATION",
+          "amount": 88549364.08,
+          "id": null
+        },
+        {
+          "name": "EDUCATION & TRAINING RESOURCES LLC",
+          "amount": 83903001.18,
+          "id": null
+        },
+        {
+          "name": "ARBOR E & T LLC",
+          "amount": 81824129.52,
+          "id": null
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 75345673.39,
+          "id": null
+        },
+        {
+          "name": "SERRATO CORPORATION",
+          "amount": 62803316.29,
+          "id": null
+        },
+        {
+          "name": "ODLE MANAGEMENT GROUP, L.L.C.",
+          "amount": 52757142.53,
+          "id": null
+        },
+        {
+          "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+          "amount": 51526195.41,
+          "id": null
+        },
+        {
+          "name": "STRATEGIX MANAGEMENT LLC",
+          "amount": 43020585.61,
+          "id": null
+        }
+      ]
+    },
+    "energy": {
+      "agency_name": "Department of Energy",
+      "agency_code": "089",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "OPERATION OF MISCELLANEOUS BUILDINGS",
+          "code": "M1JZ",
+          "amount": 16759286980.74
+        },
+        {
+          "name": "OPER OF GOVT R&D GOCO FACILITIES",
+          "code": "M181",
+          "amount": 11632458407.6
+        },
+        {
+          "name": "R&D- OTHER RESEARCH AND DEVELOPMENT (BASIC RESEARCH)",
+          "code": "AZ11",
+          "amount": 3166514253.56
+        },
+        {
+          "name": "OPERATION OF GOVERNMENT-OWNED CONTRACTOR-OPERATED (GOCO) R&D FACILITIES",
+          "code": "M1HA",
+          "amount": 2648167522.74
+        },
+        {
+          "name": "OPER OF GOVT OTHER INDUSTRIAL BLDG",
+          "code": "M159",
+          "amount": 2102222216.29
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 1376847162.3
+        },
+        {
+          "name": "OTHER ENVIRONMENTAL SERVICES",
+          "code": "F999",
+          "amount": 1367458176.25
+        },
+        {
+          "name": "CONSTRUCT/R&D - GOCO FACILITIES",
+          "code": "Y181",
+          "amount": 874599598.57
+        },
+        {
+          "name": "OPER OF GOVT RESTORATION",
+          "code": "M300",
+          "amount": 772758353.5
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 656707843.03
+        },
+        {
+          "name": "MAINTENANCE OF WASTE TREATMENT AND STORAGE FACILITIES",
+          "code": "Z1PD",
+          "amount": 531748086.83
+        },
+        {
+          "name": "SALVAGE- DEMOLITION OF STRUCTURES/FACILITIES (OTHER THAN BUILDINGS)",
+          "code": "P500",
+          "amount": 511662346.06
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
+          "code": "AJ12",
+          "amount": 370141739.67
+        },
+        {
+          "name": "EDUCATION/TRAINING- OTHER",
+          "code": "U099",
+          "amount": 352466082.65
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 308676922.9
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 271551969.93
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 192525769.62
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 186947823.66
+        },
+        {
+          "name": "OPERATION OF WASTE TREATMENT AND STORAGE FACILITIES",
+          "code": "M1PD",
+          "amount": 131041285.83
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 125968818.27
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "TRIAD NATIONAL SECURITY, LLC",
+          "amount": 5162951247.26,
+          "id": null
+        },
+        {
+          "name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
+          "amount": 5011800882.83,
+          "id": null
+        },
+        {
+          "name": "CONSOLIDATED NUCLEAR SECURITY, LLC",
+          "amount": 3649011084.1,
+          "id": null
+        },
+        {
+          "name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+          "amount": 3166514253.56,
+          "id": null
+        },
+        {
+          "name": "UT-BATTELLE LLC",
+          "amount": 2546284448.45,
+          "id": null
+        },
+        {
+          "name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+          "amount": 2102222216.29,
+          "id": null
+        },
+        {
+          "name": "BATTELLE ENERGY ALLIANCE, LLC",
+          "amount": 1859681003.38,
+          "id": null
+        },
+        {
+          "name": "FLUOR MARINE PROPULSION, LLC",
+          "amount": 1851015907.74,
+          "id": null
+        },
+        {
+          "name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
+          "amount": 1809117671.88,
+          "id": null
+        },
+        {
+          "name": "BATTELLE MEMORIAL INSTITUTE",
+          "amount": 1619342568.27,
+          "id": null
+        }
+      ]
+    },
+    "transportation": {
+      "agency_name": "Department of Transportation",
+      "agency_code": "069",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 905603398.65
+        },
+        {
+          "name": "CONSTRUCTION OF HIGHWAYS, ROADS, STREETS, BRIDGES, AND RAILWAYS",
+          "code": "Y1LB",
+          "amount": 713500638.79
+        },
+        {
+          "name": "OPERATION OF OTHER NON-BUILDING FACILITIES",
+          "code": "M1PZ",
+          "amount": 629745980.21
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 588300509.6
+        },
+        {
+          "name": "IT and Telecom - Network: Satellite Communications and Telecom Access Services",
+          "code": "DG11",
+          "amount": 398812524.04
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 374691712.43
+        },
+        {
+          "name": "TECHNICAL REPRESENTATIVE- SHIPS, SMALL CRAFT, PONTOONS, AND FLOATING DOCKS",
+          "code": "L019",
+          "amount": 351427590.25
+        },
+        {
+          "name": "MODIFICATION OF EQUIPMENT- AIRCRAFT LAUNCHING, LANDING, AND GROUND HANDLING EQUIPMENT",
+          "code": "K017",
+          "amount": 347752702.05
+        },
+        {
+          "name": "OPERATION OF AIR TRAFFIC CONTROL TOWERS",
+          "code": "M1BA",
+          "amount": 220155397.94
+        },
+        {
+          "name": "TELEPHONE AND-OR COMMUNICATIONS SER",
+          "code": "S113",
+          "amount": 204836914.88
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 171550288.8
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- CONSTRUCTION: OTHER AIRFIELD STRUCTURES",
+          "code": "C1BZ",
+          "amount": 146980351.72
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 139711326.12
+        },
+        {
+          "name": "CONSTRUCTION OF RADAR AND NAVIGATIONAL FACILITIES",
+          "code": "Y1BC",
+          "amount": 130788170.12
+        },
+        {
+          "name": "INSTALLATION OF EQUIPMENT- ELECTRICAL AND ELECTRONIC EQUIPMENT COMPONENTS",
+          "code": "N059",
+          "amount": 96202854.9
+        },
+        {
+          "name": "MAINTENANCE OF AIR TRAFFIC CONTROL TOWERS",
+          "code": "Z1BA",
+          "amount": 93511823.11
+        },
+        {
+          "name": "IT AND TELECOM - HIGH PERFORMANCE COMPUTE (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7B20",
+          "amount": 83651476.57
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: ADVERTISING",
+          "code": "R701",
+          "amount": 83478337.81
+        },
+        {
+          "name": "TRANSPORTATION R&D SERVICES; SURFACE TRANSPORTATION, PUBLIC TRANSIT, AND RAIL; BASIC RESEARCH",
+          "code": "AS11",
+          "amount": 81380641.85
+        },
+        {
+          "name": "TRANSPORTATION R&D SERVICES; AEROSPACE RESEARCH; APPLIED RESEARCH",
+          "code": "AS22",
+          "amount": 76124845.81
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "HARRIS CORPORATION",
+          "amount": 459041647.84,
+          "id": null
+        },
+        {
+          "name": "CROWLEY GOVERNMENT SERVICES, INC.",
+          "amount": 391250759.07,
+          "id": null
+        },
+        {
+          "name": "LEIDOS, INC.",
+          "amount": 205653546.67,
+          "id": null
+        },
+        {
+          "name": "CDW GOVERNMENT LLC",
+          "amount": 186755522.94,
+          "id": null
+        },
+        {
+          "name": "THE MITRE CORPORATION",
+          "amount": 167002476.28,
+          "id": null
+        },
+        {
+          "name": "PATRIOT CONTRACT SERVICES, LLC",
+          "amount": 157808228.38,
+          "id": null
+        },
+        {
+          "name": "PTSI MANAGED SERVICES INC",
+          "amount": 146980351.72,
+          "id": null
+        },
+        {
+          "name": "VERIZON BUSINESS NETWORK SERVICES LLC",
+          "amount": 134919041.59,
+          "id": null
+        },
+        {
+          "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "amount": 129661207.07,
+          "id": null
+        },
+        {
+          "name": "RAYTHEON COMPANY",
+          "amount": 123960900.25,
+          "id": null
+        }
+      ]
+    },
+    "hud": {
+      "agency_name": "Department of Housing and Urban Development",
+      "agency_code": "086",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 872250945.33
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 135724529.78
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 126713287.54
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER SUPPORT SERVICES (LABOR)",
+          "code": "DC01",
+          "amount": 56312110.11
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 50960909.85
+        },
+        {
+          "name": "IT AND TELECOM - COMPUTE: SERVERS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7B22",
+          "amount": 42270995.04
+        },
+        {
+          "name": "IT and Telecom - Network: Satellite Communications and Telecom Access Services",
+          "code": "DG11",
+          "amount": 41628434.08
+        },
+        {
+          "name": "IT AND TELECOM- ANNUAL SOFTWARE MAINTENANCE SERVICE PLANS",
+          "code": "D319",
+          "amount": 24983048.23
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: AUDITING",
+          "code": "R704",
+          "amount": 23335581.71
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE:- PERSONAL PROPERTY MANAGEMENT",
+          "code": "R610",
+          "amount": 21562378.55
+        },
+        {
+          "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+          "code": "Y111",
+          "amount": 19291105.89
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools (HW/Perp SW)",
+          "code": "7E20",
+          "amount": 16752435.49
+        },
+        {
+          "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A20",
+          "amount": 10472122.9
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: REAL ESTATE BROKERAGE",
+          "code": "R402",
+          "amount": 9888542.24
+        },
+        {
+          "name": "SUPPORT \u2013 ADMINISTRATIVE: ELECTRONIC RECORDS MANAGEMENT SERVICES",
+          "code": "R617",
+          "amount": 8663682.48
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+          "code": "R410",
+          "amount": 7988109.08
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- ACCOUNTING/FINANCIAL MANAGEMENT",
+          "code": "B547",
+          "amount": 7909979.85
+        },
+        {
+          "name": "HOUSEKEEPING- CUSTODIAL JANITORIAL",
+          "code": "S201",
+          "amount": 7431688.19
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- HOUSING/COMMUNITY DEVELOPMENT",
+          "code": "B545",
+          "amount": 7402764.2
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- TRADE ISSUE",
+          "code": "B548",
+          "amount": 6989115.95
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "CARRINGTON MORTGAGE SERVICES LLC",
+          "amount": 731003449.69,
+          "id": null
+        },
+        {
+          "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+          "amount": 60045778.11,
+          "id": null
+        },
+        {
+          "name": "SELENE FINANCE LP",
+          "amount": 58805968.49,
+          "id": null
+        },
+        {
+          "name": "COMPU-LINK CORP",
+          "amount": 57304206.0,
+          "id": null
+        },
+        {
+          "name": "24 ASSET MANAGEMENT CORP",
+          "amount": 51045736.0,
+          "id": null
+        },
+        {
+          "name": "MINBURN TECHNOLOGY GROUP, LLC",
+          "amount": 42270995.04,
+          "id": null
+        },
+        {
+          "name": "AT&T ENTERPRISES, LLC",
+          "amount": 40626761.89,
+          "id": null
+        },
+        {
+          "name": "RAINE & COMPANY, LLC",
+          "amount": 40027423.91,
+          "id": null
+        },
+        {
+          "name": "LEIDOS, INC.",
+          "amount": 33313961.0,
+          "id": null
+        },
+        {
+          "name": "J G M PROPERTY GROUP, INC.",
+          "amount": 32056966.0,
+          "id": null
+        }
+      ]
+    },
+    "usaid": {
+      "agency_name": "U.S. Agency for International Development",
+      "agency_code": "072",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 2125875811.94
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 1949607350.39
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 1478777495.79
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 260866616.19
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PERSONAL SERVICES CONTRACTS",
+          "code": "R497",
+          "amount": 195205278.66
+        },
+        {
+          "name": "FOOD, OILS AND FATS",
+          "code": "8945",
+          "amount": 164620727.07
+        },
+        {
+          "name": "TECHNICAL REPRESENTATIVE- MISCELLANEOUS",
+          "code": "L099",
+          "amount": 98577890.59
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+          "code": "R410",
+          "amount": 79746620.09
+        },
+        {
+          "name": "MEDICAL AND SURGICAL INSTRUMENTS, EQUIPMENT, AND SUPPLIES",
+          "code": "6515",
+          "amount": 77172607.61
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: EMERGENCY RESPONSE/DISASTER PLANNING/PREPAREDNESS SUPPORT",
+          "code": "R429",
+          "amount": 64377347.8
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT",
+          "code": "R707",
+          "amount": 53510208.08
+        },
+        {
+          "name": "R&D- ECONOMIC GROWTH: OTHER (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)",
+          "code": "AE92",
+          "amount": 51180733.28
+        },
+        {
+          "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A20",
+          "amount": 50519880.26
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+          "code": "C219",
+          "amount": 47916736.95
+        },
+        {
+          "name": "CONSTRUCTION OF WATER SUPPLY FACILITIES",
+          "code": "Y1NE",
+          "amount": 39143752.3
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 39139149.49
+        },
+        {
+          "name": "R&D- MEDICAL: HEALTH SERVICES (MANAGEMENT/SUPPORT)",
+          "code": "AN46",
+          "amount": 38221995.0
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRANSPORTATION: VESSEL FREIGHT",
+          "code": "V115",
+          "amount": 38187701.54
+        },
+        {
+          "name": "EDUCATION/TRAINING- OTHER",
+          "code": "U099",
+          "amount": 37677276.09
+        },
+        {
+          "name": "EDUCATION/TRAINING- GENERAL",
+          "code": "U009",
+          "amount": 36726565.64
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "CHEMONICS INTERNATIONAL, INC.",
+          "amount": 1510318163.08,
+          "id": null,
+          "uei": "DSUSFJFR9A33",
+          "recipient_id": "71710641-1c0a-d4c7-a593-1c039ee88fa2-C"
+        },
+        {
+          "name": "DOMESTIC AWARDEES (UNDISCLOSED)",
+          "amount": 1234847394.74,
+          "id": null,
+          "uei": "KA5HQCLKUVW1",
+          "recipient_id": "b34cb2e3-60c2-69e0-9288-a94226437041-C"
+        },
+        {
+          "name": "DAI GLOBAL LLC",
+          "amount": 502569527.82,
+          "id": null,
+          "uei": "JKMEF5QVJK24",
+          "recipient_id": "f5131cc3-19f5-1683-c880-bdc9614ba308-C"
+        },
+        {
+          "name": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+          "amount": 347655762.82,
+          "id": null,
+          "uei": "FZNCSKF4X6D9",
+          "recipient_id": "421be47b-ffc8-a394-1f62-a25955938c63-C"
+        },
+        {
+          "name": "ABT GLOBAL LLC",
+          "amount": 181405371.99,
+          "id": null,
+          "uei": "C9S1NLQ67626",
+          "recipient_id": "4b2f02c9-273a-8c69-ef1f-2e98bf47f78b-C"
+        },
+        {
+          "name": "RESEARCH TRIANGLE INSTITUTE",
+          "amount": 152169343.44,
+          "id": null,
+          "uei": "JJHCMK4NT5N3",
+          "recipient_id": "8303ed9b-9fb4-3e90-ca81-50bbcf400948-C"
+        },
+        {
+          "name": "ARD, INC.",
+          "amount": 149631403.19,
+          "id": null,
+          "uei": "VHLHREH8Y7R4",
+          "recipient_id": "55a19c14-2f82-31dd-9643-80a659c49fb0-C"
+        },
+        {
+          "name": "TETRA TECH ES, INC.",
+          "amount": 132482421.51,
+          "id": null,
+          "uei": "UJN1EN56WZ66",
+          "recipient_id": "9e454421-2465-358f-bf5f-90cd039d2c54-C"
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "amount": 103773744.36,
+          "id": null,
+          "uei": "CKV2L9GZKJK3",
+          "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C"
+        },
+        {
+          "name": "PALLADIUM INTERNATIONAL LLC",
+          "amount": 90337615.79,
+          "id": null,
+          "uei": "DFVMS8LMNX65",
+          "recipient_id": "6750b6a4-d055-4130-6008-bb1253d835fe-C"
+        }
+      ]
+    },
+    "interior": {
+      "agency_name": "Department of the Interior",
+      "agency_code": "014",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 1188582677.5
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 486117385.87
+        },
+        {
+          "name": "CONSTRUCTION OF WATER SUPPLY FACILITIES",
+          "code": "Y1NE",
+          "amount": 481785304.77
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: LEGAL",
+          "code": "R418",
+          "amount": 325763138.94
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+          "code": "C219",
+          "amount": 218609651.52
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 189904730.76
+        },
+        {
+          "name": "CONSTRUCTION OF SCHOOLS",
+          "code": "Y1CA",
+          "amount": 175758505.45
+        },
+        {
+          "name": "REPAIR OR ALTERATION OF DAMS",
+          "code": "Z2KA",
+          "amount": 161430140.95
+        },
+        {
+          "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+          "code": "Y1AA",
+          "amount": 157245302.61
+        },
+        {
+          "name": "CONSTRUCTION OF OTHER NON-BUILDING FACILITIES",
+          "code": "Y1PZ",
+          "amount": 129475715.43
+        },
+        {
+          "name": "NATURAL RESOURCES/CONSERVATION- FOREST-RANGE FIRE SUPPRESSION/PRESUPPRESSION",
+          "code": "F003",
+          "amount": 117289951.74
+        },
+        {
+          "name": "SOCIAL- OTHER",
+          "code": "G099",
+          "amount": 115481642.13
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRAVEL/LODGING/RECRUITMENT: PASSENGER AIR CHARTER",
+          "code": "V221",
+          "amount": 110892782.22
+        },
+        {
+          "name": "CONSTRUCTION OF GOVERNMENT-OWNED GOVERNMENT-OPERATED (GOGO) ENVIRONMENTAL LABORATORIES",
+          "code": "Y1HZ",
+          "amount": 107508314.0
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 103723751.22
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 102914397.34
+        },
+        {
+          "name": "CONSTRUCTION OF MISCELLANEOUS BUILDINGS",
+          "code": "Y1JZ",
+          "amount": 88536392.47
+        },
+        {
+          "name": "REPAIR OR ALTERATION OF RESTORATION OF REAL PROPERTY (PUBLIC OR PRIVATE)",
+          "code": "Z2QA",
+          "amount": 87283256.5
+        },
+        {
+          "name": "CONSTRUCTION OF RESTORATION OF REAL PROPERTY (PUBLIC OR PRIVATE)",
+          "code": "Y1QA",
+          "amount": 77310676.52
+        },
+        {
+          "name": "CONSTRUCTION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+          "code": "Y1AZ",
+          "amount": 76987214.05
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "FAMILY ENDEAVORS, INC.",
+          "amount": 357854800.16,
+          "id": null,
+          "uei": "PC1AM3TAQXD8",
+          "recipient_id": "145a4154-d747-d57b-bd6a-5c438e9f82d5-C"
+        },
+        {
+          "name": "ACACIA CENTER FOR JUSTICE",
+          "amount": 324588742.71,
+          "id": null,
+          "uei": "CAJ4W5QGNKK9",
+          "recipient_id": "495d2928-798d-131c-100e-b49633d4814e-C"
+        },
+        {
+          "name": "TEPA EC, LLC",
+          "amount": 179381381.97,
+          "id": null,
+          "uei": "EZMNZ2HYHFB7",
+          "recipient_id": "4b8e00aa-a1d6-5a4e-f421-1306b34b15db-C"
+        },
+        {
+          "name": "CDM CONSTRUCTORS INC",
+          "amount": 175284992.0,
+          "id": null,
+          "uei": "LLB7TD5CJZN4",
+          "recipient_id": "fb16f5d3-1f86-2544-5fc8-93a13c16d210-C"
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 166177719.75,
+          "id": null,
+          "uei": "SMNWM6HN79X5",
+          "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C"
+        },
+        {
+          "name": "GUIDEHOUSE INC.",
+          "amount": 153545043.87,
+          "id": null,
+          "uei": "N9NJK877QJK9",
+          "recipient_id": "a0cb5664-8703-c7dc-a188-4a96f90a16c9-C"
+        },
+        {
+          "name": "OSCAR RENDA CONTRACTING INC",
+          "amount": 131770566.41,
+          "id": null,
+          "uei": "G1L8ZF4SL2Z9",
+          "recipient_id": "a66a75ec-20cc-e22e-ec3c-c8ce1e087aca-C"
+        },
+        {
+          "name": "JACOBS PROJECT MANAGEMENT CO.",
+          "amount": 130000000.0,
+          "id": null,
+          "uei": "WEBHVDKSC4T5",
+          "recipient_id": "5521702c-202f-629f-0a01-680223d0224a-C"
+        },
+        {
+          "name": "THE PROVIDENCIA GROUP LLC",
+          "amount": 114811023.93,
+          "id": null,
+          "uei": "J351QRK6L4J1",
+          "recipient_id": "b617c119-a6de-433d-fbd9-4e833a52b3bf-C"
+        },
+        {
+          "name": "HENSEL PHELPS CONSTRUCTION CO",
+          "amount": 107508314.0,
+          "id": null,
+          "uei": "LA5LXK1PHJB5",
+          "recipient_id": "763e50aa-1cb8-d4ba-8295-da2833e5769c-C"
+        }
+      ]
+    },
+    "epa": {
+      "agency_name": "Environmental Protection Agency",
+      "agency_code": "068",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "ENVIRONMENTAL SYSTEMS PROTECTION- ENVIRONMENTAL REMEDIATION",
+          "code": "F108",
+          "amount": 876690333.12
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 304217618.85
+        },
+        {
+          "name": "OTHER ENVIRONMENTAL SERVICES",
+          "code": "F999",
+          "amount": 171897097.74
+        },
+        {
+          "name": "ENVIRONMENTAL SYSTEMS PROTECTION- ENVIRONMENTAL CONSULTING AND LEGAL SUPPORT",
+          "code": "F115",
+          "amount": 73665515.8
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: EMERGENCY RESPONSE/DISASTER PLANNING/PREPAREDNESS SUPPORT",
+          "code": "R429",
+          "amount": 71450892.16
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 71200833.08
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 44423045.52
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- GENERAL: OTHER",
+          "code": "C219",
+          "amount": 43562329.07
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- ENVIRONMENTAL ASSESSMENTS",
+          "code": "B510",
+          "amount": 40654751.79
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 37846066.69
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 31663633.39
+        },
+        {
+          "name": "LABORATORY EQUIPMENT AND SUPPLIES",
+          "code": "6640",
+          "amount": 19046961.26
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; BASIC RESEARCH",
+          "code": "AJ11",
+          "amount": 17953728.12
+        },
+        {
+          "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+          "code": "Y1AA",
+          "amount": 16760713.76
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 16181433.66
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- CHEMICAL/BIOLOGICAL",
+          "code": "B504",
+          "amount": 15832982.24
+        },
+        {
+          "name": "NATURAL RESOURCES/CONSERVATION- SITE PREPARATION",
+          "code": "F021",
+          "amount": 15072269.37
+        },
+        {
+          "name": "ARCHITECT AND ENGINEERING- GENERAL: MANAGEMENT ENGINEERING",
+          "code": "C214",
+          "amount": 12011206.99
+        },
+        {
+          "name": "IT AND TELECOM - PLATFORM AS A SERVICE: DATABASE, MAINFRAME, MIDDLEWARE",
+          "code": "DH10",
+          "amount": 11887574.64
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: DATA COLLECTION",
+          "code": "R702",
+          "amount": 11602046.51
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "EA ENGINEERING, SCIENCE, AND TECHNOLOGY, INC., PBC",
+          "amount": 173760652.3,
+          "id": null,
+          "uei": "LEEMJD9WKDC9",
+          "recipient_id": "42601b59-6dd7-26e8-b6d4-4cd7795103de-C"
+        },
+        {
+          "name": "EASTERN RESEARCH GROUP INC",
+          "amount": 118751854.36,
+          "id": null,
+          "uei": "DK4TBEJRAR56",
+          "recipient_id": "c49e7764-e766-a510-906f-28a765951109-C"
+        },
+        {
+          "name": "HYDROGEOLOGIC, INC.",
+          "amount": 89569278.59,
+          "id": null,
+          "uei": "S7Q4GKNGGA81",
+          "recipient_id": "f3a56e43-7214-5772-23bf-fb0af2d16eb0-C"
+        },
+        {
+          "name": "AECOM TECHNICAL SERVICES, INC.",
+          "amount": 75133416.28,
+          "id": null,
+          "uei": "EPUXNLX5EYC4",
+          "recipient_id": "5613b50e-28cb-41f8-331e-2fc18e08b0ae-C"
+        },
+        {
+          "name": "ENVIRONMENTAL RESTORATION LLC",
+          "amount": 70624980.43,
+          "id": null,
+          "uei": "MHMPN3F73NX3",
+          "recipient_id": "c54948f8-df87-d7af-c857-f488f3707061-C"
+        },
+        {
+          "name": "LEISNOI DIVERSIFIED-KEMRON 8A JV, LLC",
+          "amount": 66216484.44,
+          "id": null,
+          "uei": "MM66NU2DVT77",
+          "recipient_id": "008a1be6-6574-a1e6-220e-03152266deb0-C"
+        },
+        {
+          "name": "KEMRON/ARROWHEAD JV, LLC",
+          "amount": 61049637.04,
+          "id": null,
+          "uei": "JQYTHZ2C8L69",
+          "recipient_id": "b2956c82-4ef1-87ec-0658-9154e05fbe57-C"
+        },
+        {
+          "name": "CH2M HILL, INC",
+          "amount": 56813383.69,
+          "id": null,
+          "uei": "NBG7N3TRX7K4",
+          "recipient_id": "dc0fcb13-4321-5205-e8c5-83821fb199bd-C"
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 50164779.59,
+          "id": null,
+          "uei": "SMNWM6HN79X5",
+          "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C"
+        },
+        {
+          "name": "CDM FEDERAL PROGRAMS CORPORATION",
+          "amount": 49948067.28,
+          "id": null,
+          "uei": "DHS5ZJSFCSH9",
+          "recipient_id": "ddc9803c-9900-af05-a30d-faa53e4e80a2-C"
+        }
+      ]
+    },
+    "nasa": {
+      "agency_name": "National Aeronautics and Space Administration",
+      "agency_code": "080",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SPACE R&D SERVICES; SPACE FLIGHT, RESEARCH AND SUPPORTING ACTIVITIES; BASIC RESEARCH",
+          "code": "AR11",
+          "amount": 1856473324.23
+        },
+        {
+          "name": "R&D- SPACE: SCIENCE/APPLICATIONS (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)",
+          "code": "AR22",
+          "amount": 1560689962.86
+        },
+        {
+          "name": "SPACE R&D SERVICES; SPACE FLIGHT, RESEARCH AND SUPPORTING ACTIVITIES; APPLIED RESEARCH",
+          "code": "AR12",
+          "amount": 1313745244.05
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 1247535549.84
+        },
+        {
+          "name": "TRANSPORTATION/TRAVEL/RELOCATION- TRANSPORTATION: SPACE TRANSPORTATION/LAUNCH",
+          "code": "V126",
+          "amount": 926278021.94
+        },
+        {
+          "name": "R&D- SPACE: FLIGHT (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)",
+          "code": "AR32",
+          "amount": 624950077.69
+        },
+        {
+          "name": "SPACE R&D SVCS; SPACE FLIGHT, RESEARCH & SUPPORTING ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
+          "code": "AR15",
+          "amount": 612512840.19
+        },
+        {
+          "name": "SPACE VEHICLE COMPONENTS",
+          "code": "1675",
+          "amount": 441769124.87
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 416597158.86
+        },
+        {
+          "name": "R&D- SPACE: FLIGHT (ADVANCED DEVELOPMENT)",
+          "code": "AR33",
+          "amount": 402285249.46
+        },
+        {
+          "name": "R&D- SPACE: STATION (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)",
+          "code": "AR62",
+          "amount": 379447075.67
+        },
+        {
+          "name": "SPACE R&D SERVICES; SPACE FLIGHT, RESEARCH AND SUPPORTING ACTIVITIES; R&D ADMINISTRATIVE EXPENSES",
+          "code": "AR14",
+          "amount": 263898721.5
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; R&D ADMINISTRATIVE EXPENSES",
+          "code": "AJ14",
+          "amount": 260592262.92
+        },
+        {
+          "name": "SPACE VEHICLE COMPONENTS",
+          "code": "1820",
+          "amount": 255521204.05
+        },
+        {
+          "name": "R&D- SPACE: SCIENCE/APPLICATIONS (BASIC RESEARCH)",
+          "code": "AR21",
+          "amount": 255074437.61
+        },
+        {
+          "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+          "code": "D318",
+          "amount": 198069707.12
+        },
+        {
+          "name": "R&D- SPACE: OPERATIONS, TRACKING AND DATA ACQUISITION (OPERATIONAL SYSTEMS DEVELOPMENT)",
+          "code": "AR45",
+          "amount": 190185673.17
+        },
+        {
+          "name": "OPERATION OF GOVERNMENT-OWNED GOVERNMENT-OPERATED (GOGO) R&D FACILITIES",
+          "code": "M1HB",
+          "amount": 183693217.5
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 177913556.87
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 173050799.93
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+          "amount": 2175598667.68,
+          "id": null,
+          "uei": "YC1YP79BFD19",
+          "recipient_id": "6e76fa33-2d96-c636-941c-bca1997db076-C"
+        },
+        {
+          "name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "amount": 1589359577.73,
+          "id": null,
+          "uei": "C6M7C2FLKER5",
+          "recipient_id": "8a3a5525-3218-a488-db0e-4823241ceb90-C"
+        },
+        {
+          "name": "THE BOEING COMPANY",
+          "amount": 1123735127.0,
+          "id": null,
+          "uei": "SML4NN2CT556",
+          "recipient_id": "3632dc26-45b8-9d0e-1128-63e866708c8f-C"
+        },
+        {
+          "name": "LOCKHEED MARTIN CORP",
+          "amount": 570859902.61,
+          "id": null,
+          "uei": "FYHNA5WC8XD7",
+          "recipient_id": "6e7a895c-aa57-8600-2a8a-4e237f6213f6-C"
+        },
+        {
+          "name": "BLUE ORIGIN WASHINGTON, LLC",
+          "amount": 502942297.0,
+          "id": null,
+          "uei": "SH2ER4W6LH13",
+          "recipient_id": "0347a12c-6b74-43ee-1e94-4986e09d6a5e-C"
+        },
+        {
+          "name": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+          "amount": 430250003.56,
+          "id": null,
+          "uei": "C1HBCJ9RMBV3",
+          "recipient_id": "4eae43e5-e1f1-0e77-b2fe-09a12a9a552c-C"
+        },
+        {
+          "name": "THE BOEING COMPANY",
+          "amount": 379447075.67,
+          "id": null,
+          "uei": "HLWWEH2CCXW5",
+          "recipient_id": "690fafd3-ecd8-1228-92a0-07aa28dd1ee2-C"
+        },
+        {
+          "name": "PERATON INC.",
+          "amount": 370551675.47,
+          "id": null,
+          "uei": "ZBPQEJVECCT4",
+          "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C"
+        },
+        {
+          "name": "AEROJET ROCKETDYNE OF DE, INC",
+          "amount": 368003876.92,
+          "id": null,
+          "uei": "JCZYYYQ7JGF5",
+          "recipient_id": "f87ea7aa-b645-2932-36c2-e89cb4e9a016-C"
+        },
+        {
+          "name": "KBR WYLE SERVICES, LLC",
+          "amount": 343937593.63,
+          "id": null,
+          "uei": "HYBLSJAMM2F4",
+          "recipient_id": "eb13e842-2068-e3ee-0453-d02b9582e5cd-C"
+        }
+      ]
+    },
+    "gsa": {
+      "agency_name": "General Services Administration",
+      "agency_code": "047",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 4928745447.19
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 3130175235.34
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 1916724757.99
+        },
+        {
+          "name": "PASSENGER MOTOR VEHICLES",
+          "code": "2310",
+          "amount": 1841524187.24
+        },
+        {
+          "name": "REPAIR OR ALTERATION OF OFFICE BUILDINGS",
+          "code": "Z2AA",
+          "amount": 1229255255.41
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 756773904.97
+        },
+        {
+          "name": "CONSTRUCTION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS",
+          "code": "Y1AZ",
+          "amount": 646226722.63
+        },
+        {
+          "name": "CONSTRUCTION OF OFFICE BUILDINGS",
+          "code": "Y1AA",
+          "amount": 592833573.11
+        },
+        {
+          "name": "HAND TOOLS, NONEDGED, NONPOWERED",
+          "code": "5120",
+          "amount": 580716161.37
+        },
+        {
+          "name": "SOCIAL- OTHER",
+          "code": "G099",
+          "amount": 565114991.8
+        },
+        {
+          "name": "IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR)",
+          "code": "DG01",
+          "amount": 562417703.07
+        },
+        {
+          "name": "MAINTENANCE OF OFFICE BUILDINGS",
+          "code": "Z1AA",
+          "amount": 516583940.59
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+          "code": "R706",
+          "amount": 469806086.98
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 427027768.19
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 358190659.2
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 327643720.68
+        },
+        {
+          "name": "R&D- DEFENSE OTHER: SERVICES (ENGINEERING DEVELOPMENT)",
+          "code": "AD24",
+          "amount": 319463074.59
+        },
+        {
+          "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+          "code": "D318",
+          "amount": 269740479.14
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: ADVERTISING",
+          "code": "R701",
+          "amount": 238687383.96
+        },
+        {
+          "name": "NATIONAL DEFENSE R&D SERVICES; ATOMIC ENERGY DEFENSE ACTIVITIES; BASIC RESEARCH",
+          "code": "AC21",
+          "amount": 227904359.57
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 2902531321.12,
+          "id": null,
+          "uei": "JCBMLGPE6Z71",
+          "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C"
+        },
+        {
+          "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+          "amount": 1108054880.53,
+          "id": null,
+          "uei": "MMLKPW9JLX64",
+          "recipient_id": "20af0683-f17d-1f8f-38ee-2f11bd124559-C"
+        },
+        {
+          "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+          "amount": 1057959214.71,
+          "id": null,
+          "uei": "SMNWM6HN79X5",
+          "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C"
+        },
+        {
+          "name": "CACI, INC. - FEDERAL",
+          "amount": 969400664.52,
+          "id": null,
+          "uei": "N3PBJAVNKF61",
+          "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C"
+        },
+        {
+          "name": "HII MISSION TECHNOLOGIES CORP",
+          "amount": 816479274.7,
+          "id": null,
+          "uei": "G5H7HWC4L2R5",
+          "recipient_id": "af71a671-8628-cf92-9d09-39fda820ddac-C"
+        },
+        {
+          "name": "PERATON INC.",
+          "amount": 710935893.15,
+          "id": null,
+          "uei": "ZBPQEJVECCT4",
+          "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C"
+        },
+        {
+          "name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+          "amount": 582391643.24,
+          "id": null,
+          "uei": "JY2BDT2K58Z6",
+          "recipient_id": "ceac1920-9ceb-17a6-9bf7-026817a02917-C"
+        },
+        {
+          "name": "FORD MOTOR CO",
+          "amount": 580425837.2,
+          "id": null,
+          "uei": "QD3MLADL7366",
+          "recipient_id": "4a8a3973-3640-6b1b-95a5-c93d26884389-C"
+        },
+        {
+          "name": "CLARK CONSTRUCTION GROUP LLC",
+          "amount": 523649999.04,
+          "id": null,
+          "uei": "QQBXQR679KM9",
+          "recipient_id": "8470bfbc-50af-251d-d192-3059c5b82618-C"
+        },
+        {
+          "name": "HENSEL PHELPS CONSTRUCTION CO.",
+          "amount": 495785722.6,
+          "id": null,
+          "uei": "KC87NGP2E9N7",
+          "recipient_id": "9262b3d2-ea80-6b39-2c52-48e4def231dd-C"
+        }
+      ]
+    },
+    "nsf": {
+      "agency_name": "National Science Foundation",
+      "agency_code": "049",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "OPERATION OF GOVERNMENT-OWNED CONTRACTOR-OPERATED (GOCO) R&D FACILITIES",
+          "code": "M1HA",
+          "amount": 303930250.86
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 97611271.39
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 56488942.68
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: LOGISTICS SUPPORT",
+          "code": "R706",
+          "amount": 49568954.13
+        },
+        {
+          "name": "IT AND TELECOM- INTEGRATED HARDWARE/SOFTWARE/SERVICES SOLUTIONS, PREDOMINANTLY SERVICES",
+          "code": "D318",
+          "amount": 34792795.82
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 33370039.31
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+          "code": "R410",
+          "amount": 28106504.72
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 18354239.77
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; BASIC RESEARCH",
+          "code": "AJ11",
+          "amount": 15866237.48
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 10564114.96
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- EDUCATIONAL",
+          "code": "B542",
+          "amount": 10014487.5
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools (HW/Perp SW)",
+          "code": "7E20",
+          "amount": 9725841.75
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 8918582.62
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- SCIENTIFIC DATA",
+          "code": "B529",
+          "amount": 8604300.38
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+          "code": "R431",
+          "amount": 8421936.9
+        },
+        {
+          "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A20",
+          "amount": 8260603.59
+        },
+        {
+          "name": "R&D- GENERAL SCIENCE/TECHNOLOGY: OTHER (MANAGEMENT/SUPPORT)",
+          "code": "AJ96",
+          "amount": 5350000.0
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk; Tier 1-2, Workspace, Print, Output, Productivity Tools (Labor)",
+          "code": "DE01",
+          "amount": 5125682.45
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 5018870.64
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 4862751.0
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "LEIDOS, INC.",
+          "amount": 303930250.86,
+          "id": null,
+          "uei": "X38JVP4R72E1",
+          "recipient_id": "15534848-08a8-1966-50fd-042be5191faa-C"
+        },
+        {
+          "name": "BOOZ ALLEN HAMILTON INC",
+          "amount": 60768249.96,
+          "id": null,
+          "uei": "JCBMLGPE6Z71",
+          "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C"
+        },
+        {
+          "name": "BATTELLE MEMORIAL INSTITUTE",
+          "amount": 51568953.13,
+          "id": null,
+          "uei": "F125YU6SWK59",
+          "recipient_id": "d035b043-1694-6193-563e-4e6b32dbf656-C"
+        },
+        {
+          "name": "BY LIGHT PROFESSIONAL IT SERVICES LLC",
+          "amount": 14156318.76,
+          "id": null,
+          "uei": "NKKQE6FG4C28",
+          "recipient_id": "f22eaf09-af96-bea0-f0c3-2876676ec949-C"
+        },
+        {
+          "name": "RESEARCH TRIANGLE INSTITUTE",
+          "amount": 14037362.63,
+          "id": null,
+          "uei": "JJHCMK4NT5N3",
+          "recipient_id": "8303ed9b-9fb4-3e90-ca81-50bbcf400948-C"
+        },
+        {
+          "name": "DIRECTVIZ SOLUTIONS, LLC",
+          "amount": 13282490.29,
+          "id": null,
+          "uei": "YXH4AGD2LGF5",
+          "recipient_id": "3ddbaf72-144e-f93c-6729-72003a9b1b88-C"
+        },
+        {
+          "name": "SYNECTICS FOR MANAGEMENT DECISIONS, INC.",
+          "amount": 12290369.48,
+          "id": null,
+          "uei": "VNMWLBY2K1E5",
+          "recipient_id": "3a2600bf-5db4-2dd8-77b4-cf1f1189186f-C"
+        },
+        {
+          "name": "APTIVE RESOURCES LLC",
+          "amount": 11332013.26,
+          "id": null,
+          "uei": "CP2JANC9NLK1",
+          "recipient_id": "8fd7e07a-60b0-cb41-25f5-10784c4b61ef-C"
+        },
+        {
+          "name": "FEDERAL MANAGEMENT PARTNERS, LLC",
+          "amount": 10545534.43,
+          "id": null,
+          "uei": "PLSZM1MAB7Y8",
+          "recipient_id": "ab3051ae-be91-5e63-12b8-31c055350f7e-C"
+        },
+        {
+          "name": "NATIONAL OPINION RESEARCH CENTER",
+          "amount": 10369619.25,
+          "id": null,
+          "uei": "MPYFY5UMSDP4",
+          "recipient_id": "5e7406f6-85c5-7077-5ebb-789745b75e2d-C"
+        }
+      ]
+    },
+    "nrc": {
+      "agency_name": "Nuclear Regulatory Commission",
+      "agency_code": "031",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)",
+          "code": "DD01",
+          "amount": 23325645.12
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 21209389.98
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 15479313.99
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 13036163.01
+        },
+        {
+          "name": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+          "code": "DJ01",
+          "amount": 9878269.56
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk; Tier 1-2, Workspace, Print, Output, Productivity Tools (Labor)",
+          "code": "DE01",
+          "amount": 9680134.73
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 8429615.77
+        },
+        {
+          "name": "IT AND TELECOM- IT STRATEGY AND ARCHITECTURE",
+          "code": "D307",
+          "amount": 8303661.65
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 7344179.06
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 6709205.3
+        },
+        {
+          "name": "GENERAL SCIENCE & TECHNOLOGY R&D SVCS; GENERAL SCIENCE & TECHNOLOGY; R&D FACILITIES & MAJ EQUIP",
+          "code": "AJ15",
+          "amount": 4945509.26
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 4582516.02
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools (HW/Perp SW)",
+          "code": "7E20",
+          "amount": 3005333.87
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; BASIC RESEARCH",
+          "code": "AJ11",
+          "amount": 2750871.8
+        },
+        {
+          "name": "OPERATION OF MAINTENANCE BUILDINGS",
+          "code": "M1EB",
+          "amount": 2638519.92
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 2153122.5
+        },
+        {
+          "name": "MAINT/REPAIR/REBUILD OF EQUIPMENT- ALARM, SIGNAL, AND SECURITY DETECTION SYSTEMS",
+          "code": "J063",
+          "amount": 2138316.0
+        },
+        {
+          "name": "HOUSEKEEPING- CUSTODIAL JANITORIAL",
+          "code": "S201",
+          "amount": 2015088.76
+        },
+        {
+          "name": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
+          "code": "AJ12",
+          "amount": 1974509.21
+        },
+        {
+          "name": "INFORMATION TECHNOLOGY SOFTWARE",
+          "code": "7030",
+          "amount": 1951060.88
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "TEKSYNAP CORPORATION",
+          "amount": 26210586.99,
+          "id": null,
+          "uei": "C2T2JWN1D2K4",
+          "recipient_id": "bf8c69f8-88f5-8c87-a3f1-229dde3c0af4-C"
+        },
+        {
+          "name": "LEIDOS, INC.",
+          "amount": 17151971.1,
+          "id": null,
+          "uei": "MYKLJHTX3MM7",
+          "recipient_id": "32109085-1976-8da6-d5cd-7c8077389b75-C"
+        },
+        {
+          "name": "CGI FEDERAL INC.",
+          "amount": 12019379.34,
+          "id": null,
+          "uei": "TRKEP1HEBNS5",
+          "recipient_id": "d86df7af-f6c1-a07a-ccc4-ec74331bafc5-C"
+        },
+        {
+          "name": "ASTRION GROUP, LLC",
+          "amount": 6767268.91,
+          "id": null,
+          "uei": "JFFMS6D9JNC6",
+          "recipient_id": "fb0538c5-199f-69f8-9e3c-d40c49d6d6ce-C"
+        },
+        {
+          "name": "FOUR LLC",
+          "amount": 6413700.19,
+          "id": null,
+          "uei": "X1JJYEW4HAN9",
+          "recipient_id": "c07a6919-cdf9-7d1f-a566-40a65f12479b-C"
+        },
+        {
+          "name": "SOUTHWEST RESEARCH INSTITUTE",
+          "amount": 5245363.09,
+          "id": null,
+          "uei": "PB11V1KH3KV4",
+          "recipient_id": "445af2f9-543d-9e63-c6fd-0feebf238d59-C"
+        },
+        {
+          "name": "AEGIS.NET, INC.",
+          "amount": 5050941.22,
+          "id": null,
+          "uei": "URMLLRJ3E6H3",
+          "recipient_id": "0c228445-9902-6442-d572-84450e288922-C"
+        },
+        {
+          "name": "NORTHRAMP LLC",
+          "amount": 3921916.44,
+          "id": null,
+          "uei": "EB7XW4128N89",
+          "recipient_id": "a1ae70f5-8bdb-5d1a-c268-6c157d93937f-C"
+        },
+        {
+          "name": "DELL FEDERAL SYSTEMS L.P",
+          "amount": 3900255.84,
+          "id": null,
+          "uei": "N1C5QLNPJLS4",
+          "recipient_id": "3612de0a-9635-3846-a5a1-7f555fba52df-C"
+        },
+        {
+          "name": "VERIZON BUSINESS NETWORK SERVICES LLC",
+          "amount": 3708177.04,
+          "id": null,
+          "uei": "GEYFS4D96R55",
+          "recipient_id": "0341544e-23d8-fe98-3d76-1cdbc8b37e2f-C"
+        }
+      ]
+    },
+    "opm": {
+      "agency_name": "Office of Personnel Management",
+      "agency_code": "024",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 99246919.25
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 51709588.8
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 34328340.2
+        },
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 31230699.43
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 28742324.95
+        },
+        {
+          "name": "EDUCATION/TRAINING- GENERAL",
+          "code": "U009",
+          "amount": 27989601.56
+        },
+        {
+          "name": "IT AND TELECOM- PROGRAMMING",
+          "code": "D308",
+          "amount": 27975460.32
+        },
+        {
+          "name": "IT AND TELECOM - OTHER DATA CENTER FACILITIES PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7C21",
+          "amount": 23793328.7
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: HUMAN RESOURCES",
+          "code": "R431",
+          "amount": 20200429.56
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 19283176.08
+        },
+        {
+          "name": "IT AND TELECOM- INFORMATION AND DATA BROADCASTING OR DATA DISTRIBUTION",
+          "code": "D309",
+          "amount": 18416692.92
+        },
+        {
+          "name": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)",
+          "code": "DD01",
+          "amount": 15248499.76
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM EVALUATION/REVIEW/DEVELOPMENT",
+          "code": "R410",
+          "amount": 11779335.89
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- DATA (OTHER THAN SCIENTIFIC)",
+          "code": "B506",
+          "amount": 11699463.02
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 11394739.05
+        },
+        {
+          "name": "EDUCATION/TRAINING- TRAINING/CURRICULUM DEVELOPMENT",
+          "code": "U008",
+          "amount": 10624522.18
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: OTHER",
+          "code": "R799",
+          "amount": 9063171.0
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7C20",
+          "amount": 8755280.48
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: BANKING",
+          "code": "R711",
+          "amount": 8524131.92
+        },
+        {
+          "name": "IT AND TELECOM- TELECOMMUNICATIONS AND TRANSMISSION",
+          "code": "D304",
+          "amount": 6450374.72
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "IDENTITY THEFT GUARD SOLUTIONS, INC.",
+          "amount": 99246919.25,
+          "id": null,
+          "uei": "W87HKT8TQJP5",
+          "recipient_id": "43cf95c8-3df9-187a-5864-c4190780d99d-C"
+        },
+        {
+          "name": "POWERTRAIN, INC.",
+          "amount": 51392877.35,
+          "id": null,
+          "uei": "FFFBN9JMAKK3",
+          "recipient_id": "94477b02-5db7-922d-609b-06645c13c20c-C"
+        },
+        {
+          "name": "RESEARCH MANAGEMENT CONSULTANTS INC",
+          "amount": 35820262.95,
+          "id": null,
+          "uei": "LREZCR4GTFM5",
+          "recipient_id": "13ea41b8-1c06-b6ec-8623-47806a121a80-C"
+        },
+        {
+          "name": "CARAHSOFT TECHNOLOGY CORP",
+          "amount": 25315897.2,
+          "id": null,
+          "uei": "DT8KJHZXVJH5",
+          "recipient_id": "4e74aeb5-dd21-20a7-63bd-e9f934d69583-C"
+        },
+        {
+          "name": "ACCENTURE FEDERAL SERVICES LLC",
+          "amount": 22796673.55,
+          "id": null,
+          "uei": "C47BNA8GM833",
+          "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C"
+        },
+        {
+          "name": "PBG CONSULTING, LLC",
+          "amount": 19796697.68,
+          "id": null,
+          "uei": "T52YD1L9GCA8",
+          "recipient_id": "e9c021a5-565c-6f2a-21af-9e4fa5c90c34-C"
+        },
+        {
+          "name": "DELOITTE CONSULTING LLP",
+          "amount": 19497841.05,
+          "id": null,
+          "uei": "CKV2L9GZKJK3",
+          "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C"
+        },
+        {
+          "name": "BERING GLOBAL SOLUTIONS, LLC",
+          "amount": 18416692.92,
+          "id": null,
+          "uei": "P5GKBX8FR3M3",
+          "recipient_id": "5c905d7b-49b6-e74e-d65e-434b9fc05c94-C"
+        },
+        {
+          "name": "FEDERAL MANAGEMENT PARTNERS, LLC",
+          "amount": 17976456.89,
+          "id": null,
+          "uei": "PLSZM1MAB7Y8",
+          "recipient_id": "ab3051ae-be91-5e63-12b8-31c055350f7e-C"
+        },
+        {
+          "name": "MAXIMUS FEDERAL SERVICES, INC.",
+          "amount": 12028567.4,
+          "id": null,
+          "uei": "TREKW6J3QSF5",
+          "recipient_id": "f87b435f-0b05-95c9-7c0e-e60df7cdff50-C"
+        }
+      ]
+    },
+    "sba": {
+      "agency_name": "Small Business Administration",
+      "agency_code": "073",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 102786921.89
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: OTHER",
+          "code": "R499",
+          "amount": 82647481.25
+        },
+        {
+          "name": "IT AND TELECOM - SERVICE DELIVERY SUPPORT SERVICES: ITSM, OPERATIONS CENTER, PROJECT/PM (LABOR)",
+          "code": "DD01",
+          "amount": 32618710.84
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+          "code": "DA10",
+          "amount": 13308580.64
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 12340594.43
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: CREDIT REPORTING",
+          "code": "R611",
+          "amount": 11619774.32
+        },
+        {
+          "name": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+          "code": "DJ01",
+          "amount": 9927063.97
+        },
+        {
+          "name": "IT AND TELECOM- TELECOMMUNICATIONS AND TRANSMISSION",
+          "code": "D304",
+          "amount": 9522789.72
+        },
+        {
+          "name": "IT AND TELECOM - COMPUTE: MAINFRAME (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7B21",
+          "amount": 7454772.91
+        },
+        {
+          "name": "IT AND TELECOM - COMPUTE AS A SERVICE: MAINFRAME/SERVERS",
+          "code": "DB10",
+          "amount": 6506487.44
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: AUDITING",
+          "code": "R704",
+          "amount": 6369955.96
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+          "code": "R425",
+          "amount": 4927013.49
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: OTHER",
+          "code": "R699",
+          "amount": 4572289.6
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT",
+          "code": "R408",
+          "amount": 4318834.02
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: FINANCIAL",
+          "code": "R710",
+          "amount": 4241496.12
+        },
+        {
+          "name": "SUPPORT- PROFESSIONAL: COMMUNICATIONS",
+          "code": "R426",
+          "amount": 2997094.13
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: CONTRACT/PROCUREMENT/ACQUISITION SUPPORT",
+          "code": "R707",
+          "amount": 2895350.17
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER SUPPORT SERVICES (LABOR)",
+          "code": "DC01",
+          "amount": 2675047.38
+        },
+        {
+          "name": "LEASE OR RENTAL OF EQUIPMENT- OFFICE MACHINES, TEXT PROCESSING SYSTEMS, AND VISIBLE RECORD EQUIPMENT",
+          "code": "W074",
+          "amount": 1301907.05
+        },
+        {
+          "name": "SPECIAL STUDIES/ANALYSIS- ACCOUNTING/FINANCIAL MANAGEMENT",
+          "code": "B547",
+          "amount": 1164726.82
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "GOLDSCHMITT AND ASSOCIATES LLC",
+          "amount": 56071974.42,
+          "id": null,
+          "uei": "UA16ZXLPQWY6",
+          "recipient_id": "a5819e43-f5f3-d9d4-2253-f2f966141b3c-C"
+        },
+        {
+          "name": "ADVANCED TECHNOLOGY LEADERS, INC.",
+          "amount": 38112304.16,
+          "id": null,
+          "uei": "JKNLLBMXNKV3",
+          "recipient_id": "78229f43-7380-5b26-5b4d-6e11ab4bfcdd-C"
+        },
+        {
+          "name": "REGAN TECHNOLOGIES CORP",
+          "amount": 14237327.87,
+          "id": null,
+          "uei": "PJ2BS3KYWKS5",
+          "recipient_id": "b8e9bca3-d236-b6e9-1384-a45afa5d9e98-C"
+        },
+        {
+          "name": "RP PROFESSIONAL SERVICES, LLC",
+          "amount": 12384350.08,
+          "id": null,
+          "uei": "NY5CBEXJJL16",
+          "recipient_id": "4cf0c055-b8cd-fb45-ab38-a769620ec259-C"
+        },
+        {
+          "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+          "amount": 10706568.45,
+          "id": null,
+          "uei": "H1KHJPJH9R51",
+          "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C"
+        },
+        {
+          "name": "EXPERIAN INFORMATION SOLUTIONS, INC.",
+          "amount": 9720798.16,
+          "id": null,
+          "uei": "E17NYCW47M57",
+          "recipient_id": "a731fbe3-61d7-6b62-be78-a6eb6732756a-C"
+        },
+        {
+          "name": "CHENEGA SYSTEMS, LLC",
+          "amount": 9683175.25,
+          "id": null,
+          "uei": "KGZRMN8E8ZK6",
+          "recipient_id": "cfad8fc1-bc23-3354-0e8d-6c0419714bbf-C"
+        },
+        {
+          "name": "AT&T ENTERPRISES, LLC",
+          "amount": 9639394.0,
+          "id": null,
+          "uei": "MX89BGD5FK75",
+          "recipient_id": "d96f3486-0fa5-045a-5da7-9cffc0b4a114-C"
+        },
+        {
+          "name": "OASYS INTERNATIONAL LLC",
+          "amount": 8029927.08,
+          "id": null,
+          "uei": "FJX9CNNLEM21",
+          "recipient_id": "6af98270-88cf-9039-dbb4-e995aa131968-C"
+        },
+        {
+          "name": "GOVSMART, INC.",
+          "amount": 7649783.9,
+          "id": null,
+          "uei": "DJACUETFQUL8",
+          "recipient_id": "a4ce814d-f601-2150-98bf-6f203db0ea2f-C"
+        }
+      ]
+    },
+    "ssa": {
+      "agency_name": "Social Security Administration",
+      "agency_code": "028",
+      "fiscal_year": 2024,
+      "spending_by_category": [
+        {
+          "name": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+          "code": "DF01",
+          "amount": 326102448.92
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A21",
+          "amount": 215560628.19
+        },
+        {
+          "name": "INFORMATION TECHNOLOGY SOFTWARE",
+          "code": "7030",
+          "amount": 163991669.82
+        },
+        {
+          "name": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+          "code": "DA01",
+          "amount": 118838588.18
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7C20",
+          "amount": 118219075.02
+        },
+        {
+          "name": "IT AND TELECOM - STORAGE AS A SERVICE",
+          "code": "DK10",
+          "amount": 75064416.0
+        },
+        {
+          "name": "SUPPORT- ADMINISTRATIVE: INFORMATION RETRIEVAL",
+          "code": "R612",
+          "amount": 51529270.82
+        },
+        {
+          "name": "IT AND TELECOM - NETWORK SUPPORT SERVICES (LABOR)",
+          "code": "DG01",
+          "amount": 49922908.16
+        },
+        {
+          "name": "IT AND TELECOM - SECURITY AND COMPLIANCE SUPPORT SERVICES (LABOR)",
+          "code": "DJ01",
+          "amount": 47519632.32
+        },
+        {
+          "name": "IT AND TELECOM - OTHER DATA CENTER FACILITIES PRODUCTS (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7C21",
+          "amount": 40615043.03
+        },
+        {
+          "name": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
+          "code": "7A20",
+          "amount": 40541552.46
+        },
+        {
+          "name": "MEDICAL- OTHER",
+          "code": "Q999",
+          "amount": 38496919.04
+        },
+        {
+          "name": "IT AND TELECOM - COMPUTE: MAINFRAME (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
+          "code": "7B21",
+          "amount": 36147065.2
+        },
+        {
+          "name": "IT AND TELECOM- TELECOMMUNICATIONS AND TRANSMISSION",
+          "code": "D304",
+          "amount": 35656894.98
+        },
+        {
+          "name": "IT AND TELECOM - DATA CENTER SUPPORT SERVICES (LABOR)",
+          "code": "DC01",
+          "amount": 32537975.18
+        },
+        {
+          "name": "IT AND TELECOM- SYSTEM ACQUISITION SUPPORT",
+          "code": "D314",
+          "amount": 30000000.0
+        },
+        {
+          "name": "IT and Telecom - End User: Help Desk;Tier 1-2,Workspace,Print,Output,Productivity Tools (HW/Perp SW)",
+          "code": "7E20",
+          "amount": 28773878.38
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: ADVERTISING",
+          "code": "R701",
+          "amount": 25228642.88
+        },
+        {
+          "name": "SUPPORT- MANAGEMENT: DATA COLLECTION",
+          "code": "R702",
+          "amount": 24386409.09
+        },
+        {
+          "name": "IT AND TELECOM- OTHER IT AND TELECOMMUNICATIONS",
+          "code": "D399",
+          "amount": 22537964.73
+        }
+      ],
+      "top_contractors": [
+        {
+          "name": "LEIDOS, INC.",
+          "amount": 315944878.3,
+          "id": null,
+          "uei": "MYKLJHTX3MM7",
+          "recipient_id": "32109085-1976-8da6-d5cd-7c8077389b75-C"
+        },
+        {
+          "name": "IT CONCEPTS, INC.",
+          "amount": 98012113.57,
+          "id": null,
+          "uei": "GJ5YALPQMCH1",
+          "recipient_id": "06a58e22-1667-d970-e0c2-078eacc221ed-C"
+        },
+        {
+          "name": "CARAHSOFT TECHNOLOGY CORP",
+          "amount": 95672088.18,
+          "id": null,
+          "uei": "DT8KJHZXVJH5",
+          "recipient_id": "4e74aeb5-dd21-20a7-63bd-e9f934d69583-C"
+        },
+        {
+          "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+          "amount": 89564716.38,
+          "id": null,
+          "uei": "VV9KH3L99VE3",
+          "recipient_id": "6ffc4386-853e-ef89-67e8-22c28ddcf15c-C"
+        },
+        {
+          "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+          "amount": 80141989.33,
+          "id": null,
+          "uei": "H1KHJPJH9R51",
+          "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C"
+        },
+        {
+          "name": "CA, INC.",
+          "amount": 62343419.96,
+          "id": null,
+          "uei": "K51UG4BJGE68",
+          "recipient_id": "31e6032f-fc55-8fb9-3a00-9172a505474c-C"
+        },
+        {
+          "name": "COLOSSAL CONTRACTING LLC",
+          "amount": 58805547.42,
+          "id": null,
+          "uei": "F4M9NB1HD785",
+          "recipient_id": "decd8e4d-0c57-0c5c-0a05-c76dce02e356-C"
+        },
+        {
+          "name": "DELL FEDERAL SYSTEMS L.P",
+          "amount": 53507734.82,
+          "id": null,
+          "uei": "N1C5QLNPJLS4",
+          "recipient_id": "3612de0a-9635-3846-a5a1-7f555fba52df-C"
+        },
+        {
+          "name": "DELL MARKETING L.P.",
+          "amount": 45903369.38,
+          "id": null,
+          "uei": "HJLSY7RZV8X6",
+          "recipient_id": "d49f36ae-b747-42e3-5257-6787a69e51e9-C"
+        },
+        {
+          "name": "BMC SOFTWARE, INC.",
+          "amount": 40424325.0,
+          "id": null,
+          "uei": "N2TKCKTA3MH3",
+          "recipient_id": "00d1d926-04c0-0828-90fd-592d221daf86-C"
+        }
+      ]
+    }
+  },
+  "cfo24_additions": {
+    "added": [
+      "interior",
+      "epa",
+      "nasa",
+      "usaid",
+      "gsa",
+      "nsf",
+      "nrc",
+      "opm",
+      "sba",
+      "ssa"
+    ],
+    "fetched": "2026-10-04",
+    "note": "Agencies in `added` were fetched from api.usaspending.gov on 2026-10-04 by [internal script, not in this copy] (plan [internal note, not in this copy], batch B5) to complete the 24 CFO Act agencies; every other agency is unchanged from the earlier fetch. Raw responses: [private data repo]/usaspending/2026-10-04-cfo24-b5. Regenerate: uv run python3 [internal script, not in this copy]"
+  }
+}

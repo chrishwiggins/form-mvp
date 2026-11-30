@@ -1,0 +1,31 @@
+{
+  "description": "CFO Act agencies (statutory order) with both parent-UEI rollup files, data/contractors/<key>_contractors_fy2024_dedup2.json and _fy2025_dedup2.json. Read by js/contract-display.js for the Top Contractors coverage note.",
+  "regenerate": "uv run python3 [internal script, not in this copy]",
+  "agencies": [
+    "ag",
+    "commerce",
+    "defense",
+    "education",
+    "energy",
+    "hhs",
+    "dhs",
+    "hud",
+    "interior",
+    "doj",
+    "labor",
+    "state",
+    "transportation",
+    "treasury",
+    "va",
+    "epa",
+    "nasa",
+    "usaid",
+    "gsa",
+    "nsf",
+    "nrc",
+    "opm",
+    "sba",
+    "ssa"
+  ],
+  "missing": []
+}

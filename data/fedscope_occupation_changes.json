@@ -1,0 +1,181 @@
+{
+  "version": "1.0.0",
+  "created": "2026-11-04T11:23:52.150658",
+  "source": "FORM-computed from OPM FedScope record-level cubes (2025-01 to 2026-08)",
+  "periods": [
+    "2025-01",
+    "2026-08"
+  ],
+  "scope": "all_agencies",
+  "description": "Top 15 occupational series by magnitude of headcount change, federal-wide (all agencies), 2025-01 to 2026-08.",
+  "baseline_total": 2304585,
+  "current_total": 2024832,
+  "top_n": 15,
+  "top_changes": [
+    {
+      "occ_code": "0301",
+      "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+      "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+      "category": "ADMINISTRATIVE",
+      "baseline": 112587,
+      "current": 87202,
+      "change": -25385,
+      "pct": -22.5,
+      "rank": 1
+    },
+    {
+      "occ_code": "0343",
+      "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+      "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+      "category": "ADMINISTRATIVE",
+      "baseline": 98358,
+      "current": 77250,
+      "change": -21108,
+      "pct": -21.5,
+      "rank": 2
+    },
+    {
+      "occ_code": "2210",
+      "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+      "family": "INFORMATION TECHNOLOGY GROUP",
+      "category": "ADMINISTRATIVE",
+      "baseline": 101968,
+      "current": 84652,
+      "change": -17316,
+      "pct": -17.0,
+      "rank": 3
+    },
+    {
+      "occ_code": "0303",
+      "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+      "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+      "category": "CLERICAL",
+      "baseline": 46689,
+      "current": 35678,
+      "change": -11011,
+      "pct": -23.6,
+      "rank": 4
+    },
+    {
+      "occ_code": "0962",
+      "title": "CONTACT REPRESENTATIVE",
+      "family": "LEGAL AND KINDRED GROUP",
+      "category": "TECHNICAL",
+      "baseline": 37449,
+      "current": 29418,
+      "change": -8031,
+      "pct": -21.4,
+      "rank": 5
+    },
+    {
+      "occ_code": "0456",
+      "title": "WILDLAND FIRE MANAGEMENT",
+      "family": "BIOLOGICAL SCIENCES GROUP",
+      "category": "TECHNICAL",
+      "baseline": 1627,
+      "current": 9657,
+      "change": 8030,
+      "pct": 493.5,
+      "rank": 6
+    },
+    {
+      "occ_code": "0905",
+      "title": "GENERAL ATTORNEY",
+      "family": "LEGAL AND KINDRED GROUP",
+      "category": "PROFESSIONAL",
+      "baseline": 44330,
+      "current": 36574,
+      "change": -7756,
+      "pct": -17.5,
+      "rank": 7
+    },
+    {
+      "occ_code": "0201",
+      "title": "HUMAN RESOURCES MANAGEMENT",
+      "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+      "category": "ADMINISTRATIVE",
+      "baseline": 42620,
+      "current": 35208,
+      "change": -7412,
+      "pct": -17.4,
+      "rank": 8
+    },
+    {
+      "occ_code": "1102",
+      "title": "CONTRACTING",
+      "family": "BUSINESS AND INDUSTRY GROUP",
+      "category": "PROFESSIONAL",
+      "baseline": 44563,
+      "current": 37316,
+      "change": -7247,
+      "pct": -16.3,
+      "rank": 9
+    },
+    {
+      "occ_code": "1101",
+      "title": "GENERAL BUSINESS AND INDUSTRY",
+      "family": "BUSINESS AND INDUSTRY GROUP",
+      "category": "CLERICAL",
+      "baseline": 33470,
+      "current": 26431,
+      "change": -7039,
+      "pct": -21.0,
+      "rank": 10
+    },
+    {
+      "occ_code": "1802",
+      "title": "COMPLIANCE INSPECTION AND SUPPORT",
+      "family": "INVESTIGATION GROUP",
+      "category": "CLERICAL",
+      "baseline": 59018,
+      "current": 53054,
+      "change": -5964,
+      "pct": -10.1,
+      "rank": 11
+    },
+    {
+      "occ_code": "0501",
+      "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+      "family": "ACCOUNTING AND BUDGET GROUP",
+      "category": "ADMINISTRATIVE",
+      "baseline": 33015,
+      "current": 27835,
+      "change": -5180,
+      "pct": -15.7,
+      "rank": 12
+    },
+    {
+      "occ_code": "0401",
+      "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
+      "family": "BIOLOGICAL SCIENCES GROUP",
+      "category": "PROFESSIONAL",
+      "baseline": 28612,
+      "current": 23692,
+      "change": -4920,
+      "pct": -17.2,
+      "rank": 13
+    },
+    {
+      "occ_code": "0592",
+      "title": "TAX EXAMINING",
+      "family": "ACCOUNTING AND BUDGET GROUP",
+      "category": "CLERICAL",
+      "baseline": 15152,
+      "current": 10640,
+      "change": -4512,
+      "pct": -29.8,
+      "rank": 14
+    },
+    {
+      "occ_code": "0801",
+      "title": "GENERAL ENGINEERING",
+      "family": "ENGINEERING AND ARCHITECTURE GROUP",
+      "category": "PROFESSIONAL",
+      "baseline": 34745,
+      "current": 30255,
+      "change": -4490,
+      "pct": -12.9,
+      "rank": 15
+    }
+  ]
+}

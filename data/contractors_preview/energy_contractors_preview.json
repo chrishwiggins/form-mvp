@@ -1,0 +1,83 @@
+{
+  "agency": "energy",
+  "agency_name": "Department of Energy",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "TRIAD NATIONAL SECURITY, LLC",
+      "recipient_id": null,
+      "amount": 5162951247.26,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
+      "recipient_id": null,
+      "amount": 5011800882.83,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CONSOLIDATED NUCLEAR SECURITY, LLC",
+      "recipient_id": null,
+      "amount": 3649011084.1,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+      "recipient_id": null,
+      "amount": 3166514253.56,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "UT-BATTELLE LLC",
+      "recipient_id": null,
+      "amount": 2546284448.45,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+      "recipient_id": null,
+      "amount": 2102222216.29,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BATTELLE ENERGY ALLIANCE, LLC",
+      "recipient_id": null,
+      "amount": 1859681003.38,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "FLUOR MARINE PROPULSION, LLC",
+      "recipient_id": null,
+      "amount": 1851015907.74,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
+      "recipient_id": null,
+      "amount": 1809117671.88,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BATTELLE MEMORIAL INSTITUTE",
+      "recipient_id": null,
+      "amount": 1619342568.27,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:58:05.380386",
+  "cached": false
+}

@@ -1,0 +1,83 @@
+{
+  "agency": "hhs",
+  "agency_name": "Department of Health and Human Services",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "ADVANCED TECHNOLOGY INTERNATIONAL",
+      "recipient_id": null,
+      "amount": 2587193257.46,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "recipient_id": null,
+      "amount": 872233909.91,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LEIDOS BIOMEDICAL RESEARCH INC",
+      "recipient_id": null,
+      "amount": 869311933.01,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MAXIMUS FEDERAL SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 758430848.12,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DELOITTE CONSULTING LLP",
+      "recipient_id": null,
+      "amount": 560534719.58,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "recipient_id": null,
+      "amount": 472393803.22,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENENTECH USA, INC",
+      "recipient_id": null,
+      "amount": 448999426.94,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "RESEARCH TRIANGLE INSTITUTE",
+      "recipient_id": null,
+      "amount": 379844350.12,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SEQIRUS INC",
+      "recipient_id": null,
+      "amount": 337168787.76,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CARAHSOFT TECHNOLOGY CORP",
+      "recipient_id": null,
+      "amount": 321586367.89,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:53:21.770792",
+  "cached": false
+}

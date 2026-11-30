@@ -1,0 +1,286 @@
+{
+  "source": "FY 2026 Congressional Budget Justification, Department of State, Foreign Operations, and Related Programs",
+  "source_url": "https://www.state.gov/wp-content/uploads/2025/05/FY-2026-State-CBJ-.pdf",
+  "source_pages": "19-24 (Ten-Year Appropriations History)",
+  "units": "thousands_usd",
+  "enacted_source": "Joint Explanatory Statement, FY2026 NSRP Appropriations (fy26_sfops_jes.pdf)",
+  "enacted_source_url": "https://www.appropriations.senate.gov/imo/media/doc/fy26_sfops_jes.pdf",
+  "note": "FY2017-2025 are enacted. FY2026 'fiscal_years' values are the REQUEST. FY2026 enacted values in 'fy2026_enacted' fields. Subtotals include OCO through FY2021.",
+  "department_of_state_total": {
+    "description": "Total Department of State Appropriations (excluding additional/emergency)",
+    "fiscal_years": {
+      "2017": 17169215,
+      "2018": 15301250,
+      "2019": 15215207,
+      "2020": 16122717,
+      "2021": 15557897,
+      "2022": 15570335,
+      "2023": 15857106,
+      "2024": 14745557,
+      "2025": 15942597,
+      "2026": 11293596
+    },
+    "fy2026_enacted": 15657031,
+    "fy2026_enacted_note": "Computed from JES: Admin of Foreign Affairs (12,722,212) + Intl Orgs (2,619,819) + NED (315,000)"
+  },
+  "additional_appropriations": {
+    "description": "Emergency/supplemental appropriations (Ukraine, Israel, etc.)",
+    "fiscal_years": {
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 654000,
+      "2022": 826200,
+      "2023": 65500,
+      "2024": 272000,
+      "2025": 250000,
+      "2026": 0
+    },
+    "fy2026_enacted": 0
+  },
+  "grand_total": {
+    "description": "Grand Total Department of State Appropriations (base + additional)",
+    "fiscal_years": {
+      "2017": 17169215,
+      "2018": 15301250,
+      "2019": 15215207,
+      "2020": 16122717,
+      "2021": 16211897,
+      "2022": 16396535,
+      "2023": 15922606,
+      "2024": 15017557,
+      "2025": 16192597,
+      "2026": 11293596
+    },
+    "fy2026_enacted": 15657031
+  },
+  "accounts": {
+    "diplomatic_programs": {
+      "description": "Diplomatic Programs (Ongoing Operations + Worldwide Security Protection)",
+      "fiscal_years": {
+        "2017": 9688043,
+        "2018": 8820094,
+        "2019": 8952746,
+        "2020": 9256867,
+        "2021": 8759141,
+        "2022": 9292139,
+        "2023": 9726613,
+        "2024": 9413107,
+        "2025": 9413107,
+        "2026": 8569529
+      },
+      "fy2026_enacted": 9358236
+    },
+    "ongoing_operations": {
+      "description": "Diplomatic Programs - Ongoing Operations (incl. OCO)",
+      "fiscal_years": {
+        "2017": 5046165,
+        "2018": 5063220,
+        "2019": 5158047,
+        "2020": 5410968,
+        "2021": 5215665,
+        "2022": 5503940,
+        "2023": 5912906,
+        "2024": 5599400,
+        "2025": 5599400,
+        "2026": 4831873
+      },
+      "fy2026_enacted": 5599400
+    },
+    "worldwide_security_protection": {
+      "description": "Worldwide Security Protection (incl. OCO)",
+      "fiscal_years": {
+        "2017": 4641878,
+        "2018": 3756874,
+        "2019": 3794699,
+        "2020": 3845899,
+        "2021": 3543476,
+        "2022": 3788199,
+        "2023": 3813707,
+        "2024": 3813707,
+        "2025": 3813707,
+        "2026": 3737656
+      },
+      "fy2026_enacted": 3758836
+    },
+    "embassy_security_construction": {
+      "description": "Embassy Security, Construction & Maintenance",
+      "fiscal_years": {
+        "2017": 3011070,
+        "2018": 2314474,
+        "2019": 1975449,
+        "2020": 1732987,
+        "2021": 1950449,
+        "2022": 1313149,
+        "2023": 1915821,
+        "2024": 1733821,
+        "2025": 1733821,
+        "2026": 2006692
+      },
+      "fy2026_enacted": 2012692
+    },
+    "educational_cultural_exchange": {
+      "description": "Educational and Cultural Exchange Programs",
+      "fiscal_years": {
+        "2017": 634143,
+        "2018": 646143,
+        "2019": 700946,
+        "2020": 735700,
+        "2021": 740300,
+        "2022": 753750,
+        "2023": 777500,
+        "2024": 741000,
+        "2025": 741000,
+        "2026": 50000
+      },
+      "fy2026_enacted": 667000
+    },
+    "international_organizations": {
+      "description": "International Organizations (CIO + CIPA)",
+      "fiscal_years": {
+        "2017": 3266670,
+        "2018": 2849388,
+        "2019": 2911170,
+        "2020": 3000089,
+        "2021": 2962142,
+        "2022": 3161442,
+        "2023": 2819915,
+        "2024": 2910859,
+        "2025": 2777596,
+        "2026": 263803
+      },
+      "fy2026_enacted": 2619819
+    },
+    "contributions_international_orgs": {
+      "description": "Contributions to International Organizations (CIO)",
+      "fiscal_years": {
+        "2017": 1359206,
+        "2018": 1467408,
+        "2019": 1360270,
+        "2020": 1473806,
+        "2021": 1505928,
+        "2022": 1662928,
+        "2023": 1438000,
+        "2024": 1543452,
+        "2025": 1543452,
+        "2026": 263803
+      },
+      "fy2026_enacted": 1389152
+    },
+    "international_peacekeeping": {
+      "description": "Contributions for International Peacekeeping Activities (CIPA)",
+      "fiscal_years": {
+        "2017": 1907464,
+        "2018": 1381980,
+        "2019": 1550900,
+        "2020": 1526283,
+        "2021": 1456214,
+        "2022": 1498514,
+        "2023": 1381915,
+        "2024": 1367407,
+        "2025": 1234144,
+        "2026": 0
+      },
+      "fy2026_enacted": 1230667
+    },
+    "office_of_inspector_general": {
+      "description": "Office of Inspector General (incl. OCO)",
+      "fiscal_years": {
+        "2017": 144469,
+        "2018": 145729,
+        "2019": 145729,
+        "2020": 145729,
+        "2021": 145729,
+        "2022": 131458,
+        "2023": 139200,
+        "2024": 131670,
+        "2025": 131670,
+        "2026": 134400
+      },
+      "fy2026_enacted": 135550
+    },
+    "national_endowment_democracy": {
+      "description": "National Endowment for Democracy",
+      "fiscal_years": {
+        "2017": 170000,
+        "2018": 170000,
+        "2019": 180000,
+        "2020": 300000,
+        "2021": 300000,
+        "2022": 315000,
+        "2023": 315000,
+        "2024": 315000,
+        "2025": 315000,
+        "2026": 0
+      },
+      "fy2026_enacted": 315000
+    }
+  },
+  "foreign_operations": {
+    "description": "Foreign Operations and Related Programs (FY2024-2026 only in this CBJ)",
+    "total": {
+      "fiscal_years": {
+        "2024": 44719097,
+        "2025": 42469417,
+        "2026": 18112033
+      }
+    },
+    "usaid_operating": {
+      "description": "USAID Operating Expenses + CIF + OIG",
+      "fiscal_years": {
+        "2024": 2039600,
+        "2025": 2039600,
+        "2026": 0
+      }
+    },
+    "global_health_programs": {
+      "description": "Global Health Programs (USAID and State)",
+      "fiscal_years": {
+        "2024": 10030450,
+        "2025": 10030450,
+        "2026": 3797000
+      }
+    },
+    "development_assistance": {
+      "description": "Development Assistance",
+      "fiscal_years": {
+        "2024": 3931000,
+        "2025": 3931000,
+        "2026": 0
+      }
+    },
+    "international_disaster_assistance": {
+      "description": "International Disaster Assistance",
+      "fiscal_years": {
+        "2024": 4779000,
+        "2025": 4029000,
+        "2026": 0
+      }
+    },
+    "migration_refugee_assistance": {
+      "description": "Migration and Refugee Assistance",
+      "fiscal_years": {
+        "2024": 3928000,
+        "2025": 3178000,
+        "2026": 0
+      }
+    },
+    "america_first_opportunity_fund": {
+      "description": "America First Opportunity Fund (new FY2026)",
+      "fiscal_years": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 2897160
+      }
+    },
+    "international_humanitarian_assistance": {
+      "description": "International Humanitarian Assistance (new FY2026, consolidates IDA+MRA)",
+      "fiscal_years": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 2500000
+      }
+    }
+  }
+}

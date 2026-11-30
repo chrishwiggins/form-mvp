@@ -1,0 +1,1266 @@
+/* ============================================================
+   FORM Bulletin Design System
+   ============================================================
+   ONE design system. ONE token set. ONE component library.
+   Used by:
+     - All public pages (via body.covid-theme override layer)
+     - Auth pages (login, reset, settings) via body.bulletin component
+       classes
+   Deprecates: auth-bulletin.css (merged in here on 2026-04-25).
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* PALETTE — single source of truth */
+  --paper: #fbf9f4;
+  --paper-warm: #f3ede0;
+  --paper-edge: #ece8de;
+  --paper-white: #ffffff;
+  --ink: #1a1a1a;
+  --ink-soft: #555555;
+  --ink-mute: #8a8580;
+  --rule: #1a2a3a;
+  --rule-soft: #d8d2c2;
+  --navy: #1a2a3a;
+  --accent: #b91c1c;
+  --accent-soft: #d63838;
+  --accent-tint: rgba(185, 28, 28, 0.08);
+  --mark: #d4a017;
+  --gain: #2e7d32;
+
+  /* TYPE */
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+
+/* ============================================================
+   PUBLIC PAGES — override layer for body.covid-theme
+   ============================================================ */
+
+body.covid-theme {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-feature-settings: 'kern' 1, 'liga' 1, 'onum' 1;
+}
+
+body.covid-theme h1,
+body.covid-theme h2,
+body.covid-theme h3 {
+  font-family: var(--font-display);
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+body.covid-theme a { color: var(--accent); }
+body.covid-theme a:hover { color: var(--accent-soft); }
+
+/* MASTHEAD on public pages */
+.covid-theme header {
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 4px solid var(--rule);
+  border-bottom: 3px double var(--rule);
+}
+
+.covid-theme .header-top {
+  background: var(--paper-warm);
+  border-bottom: 1px solid var(--rule-soft);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding: 6px 0;
+}
+
+.covid-theme .header-top,
+.covid-theme .header-top span {
+  color: var(--ink-soft) !important;
+}
+/* WALK.19: the full name "Federal Organization & Resource Monitor" already
+   renders as the .logo::after subtitle under the FORM wordmark. The header-top
+   strip repeated it verbatim (first span), so the expansion showed twice, stacked.
+   Hide the redundant header-top copy; keep the second span (user / Settings /
+   Logout). Single-point fix so it applies on every page. */
+.covid-theme .header-top .container > span:first-child {
+  display: none;
+}
+.covid-theme .header-top a {
+  color: var(--ink) !important;
+  background: var(--paper) !important;
+  text-decoration: none;
+  padding: 3px 10px;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  display: inline-block;
+  line-height: 1.3;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.covid-theme .header-top a:hover {
+  color: var(--paper) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+.covid-theme .header-main {
+  padding: 28px 0 18px;
+  border-bottom: 1px solid var(--rule-soft);
+  background: var(--paper);
+}
+
+.covid-theme .header-main .container { align-items: baseline; }
+
+.covid-theme .logo {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 34px;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.covid-theme .logo span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+/* REL.tgE.1: the logo is now a link home. Keep it looking like the
+   wordmark: a block like the old div, no underline, no link color. */
+body.covid-theme a.logo,
+body.covid-theme a.logo:hover,
+body.covid-theme a.logo:visited {
+  display: block;
+  color: var(--ink) !important; /* beats nsf-theme.css header a !important */
+  text-decoration: none;
+}
+
+.covid-theme .logo::after {
+  content: 'Federal Organization & Resource Monitor';
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+
+.covid-theme header nav { gap: 10px; }
+
+/* WALK.20: the hamburger toggle is injected by js/mobile-nav.js. It is hidden on
+ * desktop; the mobile @media block below shows it and collapses the nav rows. */
+.covid-theme .mobile-nav-toggle { display: none; }
+
+/* Primary nav: pill-shaped buttons so text reads clearly as
+ * clickable, not as inline editorial text. Always-visible border
+ * makes affordance unambiguous; hover/active fills the pill. */
+.covid-theme header nav a {
+  color: var(--ink) !important;
+  background: var(--paper) !important;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  display: inline-block;
+  line-height: 1;
+}
+
+.covid-theme header nav a:hover {
+  color: var(--paper) !important;
+  background: var(--rule) !important;
+  border-color: var(--rule) !important;
+}
+
+.covid-theme header nav a.active {
+  color: var(--paper) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+.covid-theme .header-sub {
+  background: var(--paper);
+  border-top: none;
+  border-bottom: 1px solid var(--rule-soft);
+  padding: 8px 0;
+}
+
+.covid-theme .header-sub nav { gap: 8px; }
+
+.covid-theme .header-sub nav a {
+  color: var(--ink-soft) !important;
+  background: transparent !important;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  display: inline-block;
+  line-height: 1;
+}
+
+.covid-theme .header-sub nav a:hover {
+  color: var(--paper) !important;
+  background: var(--rule) !important;
+  border-color: var(--rule) !important;
+}
+
+.covid-theme .header-sub nav a.active {
+  color: var(--paper) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+/* HERO on public pages */
+.covid-theme .hero {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 56px 0 48px;
+  text-align: left;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.covid-theme .hero .container { max-width: 920px; }
+
+.covid-theme .hero h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.covid-theme .hero p,
+.covid-theme .hero .subtitle {
+  color: var(--ink-soft);
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 64ch;
+  margin: 0 0 8px;
+}
+
+.covid-theme .hero .container::before {
+  content: '';
+  display: block;
+  width: 48px;
+  border-top: 3px solid var(--accent);
+  margin-bottom: 18px;
+}
+
+/* STATS / CARDS / TABLES / BUTTONS / FOOTER on public pages */
+.covid-theme .stats-section,
+.covid-theme .stat-card,
+.covid-theme .card {
+  background: var(--paper);
+  border: 1px solid var(--rule-soft);
+  box-shadow: none;
+}
+
+.covid-theme .stat-card {
+  padding: 20px 22px;
+  border-radius: 0;
+  border-left: 3px solid var(--accent);
+}
+
+.covid-theme .stat-card .stat-value,
+.covid-theme .stat-value {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.covid-theme .stat-card .stat-label,
+.covid-theme .stat-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+
+.covid-theme button,
+.covid-theme .btn {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+}
+
+/* View tabs (agency selector, view-mode toggle, etc.) — pills.
+ * Page markup uses class="view-tab" with .active on the selected one. */
+.covid-theme .view-tabs,
+.covid-theme .view-mode-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+  margin-bottom: 20px;
+}
+
+.covid-theme .view-tab {
+  padding: 8px 16px !important;
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  font-family: var(--font-mono);
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  margin-bottom: 0 !important;
+  line-height: 1;
+}
+
+.covid-theme .view-tab:hover {
+  color: var(--paper) !important;
+  background: var(--rule) !important;
+  border-color: var(--rule) !important;
+}
+
+.covid-theme .view-tab.active {
+  color: var(--paper) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+/* Generic action buttons that appear in content sections (Compare,
+ * Export, Expand All, Collapse All, etc.) — pill them too, ignoring
+ * the inline-style colors set in older HTML. */
+/* Toggles are excluded below: this :not() chain outranks the "-toggle"
+ * rules further down, and without the exclusion it forces the paper
+ * background onto .active toggles, making the selected state invisible. */
+.covid-theme .content-section button:not(.view-tab):not([class*="bulletin-"]):not(.btn-icon):not([class*="-toggle"]) {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  padding: 8px 16px !important;
+  font-family: var(--font-mono) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  line-height: 1 !important;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.covid-theme .content-section button:not(.view-tab):not([class*="bulletin-"]):not(.btn-icon):not([class*="-toggle"]):hover {
+  color: var(--paper) !important;
+  background: var(--rule) !important;
+  border-color: var(--rule) !important;
+}
+
+/* Primary action: filled red pill (e.g., Submit, Compare) */
+.covid-theme .content-section button.btn-primary,
+.covid-theme .content-section button#toggle-compare {
+  background: var(--accent) !important;
+  color: var(--paper) !important;
+  border-color: var(--accent) !important;
+}
+
+.covid-theme .content-section button.btn-primary:hover,
+.covid-theme .content-section button#toggle-compare:hover {
+  background: var(--rule) !important;
+  border-color: var(--rule) !important;
+}
+
+/* Page-specific toggle buttons (data-view tabs).
+ * Pages use class names ending in "-toggle" with .active for the
+ * selected state. Many shipped with hardcoded blue/grey inline
+ * styles; those have been stripped. Now they're pills like the
+ * masthead nav. */
+.covid-theme button[class*="-toggle"] {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  padding: 6px 14px !important;
+  font-family: var(--font-mono) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  line-height: 1 !important;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.covid-theme button[class*="-toggle"]:hover {
+  color: var(--paper) !important;
+  background: var(--rule) !important;
+  border-color: var(--rule) !important;
+}
+
+.covid-theme button[class*="-toggle"].active {
+  color: var(--paper) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+
+/* OIG-search pagination buttons (override page-embedded <style>) */
+.covid-theme .oig-pagination button {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  font-family: var(--font-mono) !important;
+  font-size: 12px !important;
+}
+.covid-theme .oig-pagination button.active {
+  background: var(--accent) !important;
+  color: var(--paper) !important;
+  border-color: var(--accent) !important;
+}
+.covid-theme .oig-pagination button:hover:not(.active):not(:disabled) {
+  background: var(--rule) !important;
+  color: var(--paper) !important;
+  border-color: var(--rule) !important;
+}
+.covid-theme .oig-title-link {
+  color: var(--accent) !important;
+}
+
+/* Source line directly below a chart, inside its white box. Same size and
+ * color as the Headcount source on workforce-changes.html (REL.drA.11).
+ * .bulletin-source-block is the older beige block, still on non-MVP pages. */
+.covid-theme .bulletin-source-note {
+  margin-top: 8px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.covid-theme .bulletin-source-note a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--rule-soft);
+}
+
+.covid-theme .bulletin-source-note a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.covid-theme .bulletin-source-block {
+  margin: 48px 0;
+  padding: 20px 24px;
+  background: var(--paper-warm);
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.covid-theme .bulletin-source-block::before {
+  content: 'Source';
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.covid-theme .bulletin-source-block a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--accent);
+}
+
+.covid-theme .bulletin-source-block a:hover {
+  color: var(--accent);
+}
+
+/* Export dropdown menu (anchored to the Export pill) */
+.export-menu-dropdown {
+  position: absolute;
+  right: 0;
+  margin-top: 6px;
+  width: 220px;
+  background: var(--paper) !important;
+  border: 1px solid var(--rule) !important;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  z-index: 10;
+  overflow: hidden;
+}
+
+.covid-theme .content-section button.export-menu-item,
+.export-menu-item {
+  width: 100% !important;
+  text-align: left !important;
+  padding: 10px 14px !important;
+  background: transparent !important;
+  color: var(--ink) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--rule-soft) !important;
+  border-radius: 0 !important;
+  font-family: var(--font-body) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  cursor: pointer;
+  line-height: 1.4 !important;
+}
+
+.covid-theme .content-section button.export-menu-item:last-child,
+.export-menu-item:last-child {
+  border-bottom: none !important;
+}
+
+.covid-theme .content-section button.export-menu-item:hover,
+.export-menu-item:hover {
+  background: var(--paper-warm) !important;
+  color: var(--ink) !important;
+}
+
+.covid-theme table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.covid-theme table th {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  border-bottom: 2px solid var(--rule);
+  text-align: left;
+  padding: 10px 12px;
+  background: var(--paper);
+}
+.covid-theme table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--rule-soft);
+  color: var(--ink);
+}
+
+.covid-theme footer {
+  background: var(--paper-warm) !important;
+  color: var(--ink-soft) !important;
+  border-top: 3px double var(--rule);
+  padding: 32px 0;
+  font-family: var(--font-body);
+  font-size: 13px;
+  letter-spacing: 0;
+}
+.covid-theme footer a {
+  color: var(--ink) !important;
+  background: var(--paper) !important;
+  text-decoration: none;
+  padding: 3px 10px;
+  border: 1px solid var(--rule-soft) !important;
+  border-radius: 999px !important;
+  display: inline-block;
+  line-height: 1.3;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.covid-theme footer a:hover {
+  color: var(--paper) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+}
+.covid-theme .footer-brand,
+.covid-theme .footer-brand span,
+.covid-theme .footer-text {
+  color: var(--ink) !important;
+}
+.covid-theme .footer-brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+.covid-theme .footer-brand span {
+  color: var(--accent) !important;
+  font-style: italic;
+}
+.covid-theme .footer-text {
+  color: var(--ink-soft) !important;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Override any inline color styles inside the footer (some pages
+ * shipped with style="color: rgba(255,255,255,...)" assuming dark bg).
+ * The :where() wrapper keeps specificity at zero so page-specific
+ * overrides still beat us if needed, but we beat inline styles via
+ * !important. */
+.covid-theme footer p,
+.covid-theme footer span,
+.covid-theme footer div,
+.covid-theme footer a {
+  color: var(--ink-soft) !important;
+}
+.covid-theme footer p[style],
+.covid-theme footer span[style],
+.covid-theme footer div[style] {
+  color: var(--ink-soft) !important;
+}
+.covid-theme footer a[style] {
+  color: var(--ink) !important;
+}
+/* REL.tgF.3 (PI (WashU) 2026-11-11): the footer buttons use the same font
+   and capitals as the top-row buttons (.header-top a above). */
+.covid-theme footer .site-footer-links a {
+  color: var(--ink) !important;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  /* Basis 0 keeps the toggle on the logo's row at 320 wide; the subtitle wraps. */
+  .covid-theme .logo { font-size: 26px; flex: 1 1 0; min-width: 0; }
+  .covid-theme .logo::after { font-size: 9px; letter-spacing: 0.14em; }
+  .covid-theme header nav { gap: 18px; }
+  .covid-theme header nav a { font-size: 11px; }
+
+  /* WALK.20 mobile nav collapse. Without this the main + sub nav rows wrap into
+   * a ~700px stack that eats the whole phone screen before any content shows.
+   * Collapse both nav rows behind the hamburger; the logo row stays visible. */
+
+  /* Logo row becomes a space-between bar: FORM wordmark left, hamburger right.
+   * flex-direction undoes the column rule for max-width 1024 in covid-theme.css.
+   * It wraps so the open menu, at full width, drops below the bar. */
+  .covid-theme .header-main .container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .covid-theme .header-main { padding: 14px 0; }
+
+  .covid-theme .mobile-nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;              /* 44px tap target */
+    flex: none;
+    padding: 0;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--rule-soft);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .covid-theme .mobile-nav-toggle:hover { background: var(--rule-soft); }
+
+  /* Collapsed by default: hide both nav rows until the toggle opens them. */
+  .covid-theme .header-main nav,
+  .covid-theme .header-sub {
+    display: none;
+  }
+
+  /* Opened: stack the links vertically, full-width, easy to tap. */
+  .covid-theme header.mobile-nav-open .header-main nav,
+  .covid-theme header.mobile-nav-open .header-sub {
+    display: block;
+  }
+  .covid-theme header.mobile-nav-open .header-main nav {
+    width: 100%;
+    padding: 10px 0 4px;
+  }
+  .covid-theme header.mobile-nav-open .header-main nav,
+  .covid-theme header.mobile-nav-open .header-sub nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .covid-theme header.mobile-nav-open .header-main nav a,
+  .covid-theme header.mobile-nav-open .header-sub nav a {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 13px;
+    padding: 12px 14px;        /* comfortable tap target */
+  }
+  .covid-theme header.mobile-nav-open .header-sub {
+    padding: 8px 0 12px;
+    border-top: 1px solid var(--rule-soft);
+  }
+
+  /* WALK.20: stop the page itself from scrolling sideways on mobile. Wide data
+   * tables already sit in their own overflow-x:auto wrapper and scroll
+   * internally, but the browser still lets that overflow bubble up to the page
+   * so the whole layout slides ~160px right on state-plum. Clipping the page
+   * containers in x pins the layout while leaving each table's own horizontal
+   * scroll intact (measured: state-plum body scrollWidth 545 -> 382 at 390px).
+   * Mobile-only: desktop keeps overflow visible. */
+  body.covid-theme,
+  body.covid-theme main {
+    overflow-x: hidden;
+  }
+
+  /* WALK.20 mobile-polish: folded in from the retired [internal file, not in this copy]
+   * (deleted 2026-08-09). That file targeted mostly-nonexistent classes and was
+   * linked on only 8 pages; these are the rules that matched real markup and are
+   * worth keeping, now on all 27 pages via bulletin-system.css. */
+
+  /* Stat card grids collapse to one column so cards are readable, not crushed.
+   * !important is required: several pages set grid-template-columns inline
+   * (repeat(4,1fr)); an author-sheet !important outranks a non-important inline
+   * declaration, so this wins. */
+  .stats-grid,
+  .hero-stats {
+    grid-template-columns: 1fr !important;
+    gap: 12px;
+  }
+
+  /* Wide tables scroll inside their own container rather than the page. */
+  .table-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Readable body text and comfortable container gutters on small screens. */
+  body.covid-theme { font-size: 16px; }
+  body.covid-theme .container { padding-left: 16px; padding-right: 16px; }
+
+  /* Footer stacks vertically. */
+  .footer-content { flex-direction: column; gap: 16px; text-align: center; }
+
+  /* WALK.20 mobile-polish: give the real in-page interactive controls a 44px
+   * minimum tap height (measured: view-tab/bubble-toggle/plum-cmp-btn/select all
+   * came in at 30px on federal-analysis, below the touch-target floor). Scoped to
+   * these control classes rather than a blanket a/button/input rule (the old dead
+   * file's approach), so inline text links and gloss-terms are not inflated. */
+  .covid-theme .view-tab,
+  .covid-theme .bubble-toggle,
+  .covid-theme .plum-cmp-btn,
+  .covid-theme .tab-button,
+  .covid-theme main select,
+  .covid-theme main input[type="search"] {
+    min-height: 44px;
+  }
+
+  /* 16px font on form controls stops iOS from zooming the page when the control
+   * is focused (Safari zooms any <16px form field on focus). !important beats
+   * the inline font-size some selects carry (e.g. plum-agency-select: 14px). */
+  .covid-theme main select,
+  .covid-theme main input[type="search"] {
+    font-size: 16px !important;
+  }
+}
+
+/* WALK.20 / VQA C2 (2026-07-19), folded in from the retired mobile-responsive.css.
+ * Chart cards use grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)).
+ * A grid item's default min-width:auto resolves to its content's min-content
+ * width, and a Chart.js canvas reports its own intrinsic width as that floor, so
+ * at 390px each column resolved to ~332px inside a ~270px container and the page
+ * scrolled sideways with the right card off screen. min-width:0 lets the item
+ * shrink below min-content so the responsive column count takes effect. Applies
+ * at all widths (not mobile-only), which is why it sits outside the media block.
+ * NOTE: this now also covers workforce-changes, which has .chart-grid but never
+ * linked the old mobile-responsive.css and so was missing the fix. */
+.chart-grid > *,
+#single-agency-view > * {
+  min-width: 0;
+}
+.chart-grid canvas,
+#single-agency-view canvas {
+  max-width: 100%;
+}
+
+/* ============================================================
+   AUTH / SETTINGS — body.bulletin
+   Same tokens, different layout (centered card or two-column)
+   ============================================================ */
+
+body.bulletin {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  font-family: var(--font-display);
+  font-feature-settings: 'kern', 'liga', 'onum';
+  line-height: 1.5;
+  background-image: linear-gradient(transparent 31px, rgba(26, 42, 58, 0.04) 32px);
+  background-size: 100% 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+body.bulletin a { color: var(--accent); }
+body.bulletin .hidden { display: none !important; }
+
+/* MASTHEAD (auth pages) */
+.bulletin-masthead {
+  border-top: 4px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 16px 32px 12px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  background: var(--paper);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.bulletin-masthead-left {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+}
+.bulletin-masthead-left strong { color: var(--ink); }
+.bulletin-masthead-left em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.bulletin-masthead-right {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-mute);
+}
+
+.bulletin-masthead a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted transparent;
+}
+.bulletin-masthead a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+
+/* MAIN — two columns (login) or single column (settings/reset) */
+.bulletin-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  align-items: stretch;
+  border-bottom: 1px solid var(--paper-edge);
+}
+
+.bulletin-main.bulletin-main-narrow {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: flex-start;
+  padding: 56px 24px;
+}
+
+/* LEFT: editorial column */
+.bulletin-editorial {
+  padding: 56px 48px 56px 32px;
+  border-right: 1px solid var(--rule);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--paper);
+}
+.bulletin-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  margin: 0 0 16px;
+}
+.bulletin-lede {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
+  color: var(--ink);
+  font-variation-settings: 'opsz' 96;
+}
+.bulletin-lede em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--navy);
+}
+.bulletin-standfirst {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0 0 28px;
+  max-width: 38ch;
+}
+.bulletin-byline {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-mute);
+  border-top: 1px solid var(--paper-edge);
+  padding-top: 14px;
+  max-width: 38ch;
+}
+
+/* RIGHT (or sole) form column */
+.bulletin-auth {
+  padding: 56px 32px 56px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--paper-white);
+  position: relative;
+}
+
+.bulletin-main-narrow .bulletin-auth {
+  width: 100%;
+  max-width: 480px;
+  padding: 48px 40px;
+  border: 1px solid var(--rule);
+  background: var(--paper-white);
+}
+
+.bulletin-tag {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--ink-mute);
+}
+.bulletin-tag::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--mark);
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.bulletin-auth h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 28px;
+  letter-spacing: -0.01em;
+  margin: 0 0 4px;
+  color: var(--ink);
+}
+.bulletin-auth-sub {
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--ink-soft);
+  margin-bottom: 36px;
+}
+
+/* MESSAGE bands (error / success) */
+.bulletin-error,
+.bulletin-success {
+  margin: 0 0 24px;
+  padding: 12px 16px;
+  font-family: var(--font-display);
+  font-size: 14px;
+}
+.bulletin-error {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+.bulletin-success {
+  border-left: 3px solid var(--gain);
+  background: rgba(46, 125, 50, 0.06);
+  color: var(--gain);
+}
+
+/* FIELD */
+.bulletin-field { margin-bottom: 24px; }
+.bulletin-field label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--ink-mute);
+  margin-bottom: 6px;
+}
+.bulletin-field label .num {
+  color: var(--navy);
+  font-weight: 600;
+  margin-right: 8px;
+}
+.bulletin-field input[type='text'],
+.bulletin-field input[type='password'] {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 1.5px solid var(--rule);
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 17px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.15s;
+  box-sizing: border-box;
+}
+.bulletin-field input[type='text']::placeholder,
+.bulletin-field input[type='password']::placeholder {
+  color: var(--ink-mute);
+  font-style: italic;
+  opacity: 1;
+}
+.bulletin-field input[type='text']:focus,
+.bulletin-field input[type='password']:focus,
+.bulletin-field textarea:focus {
+  border-bottom-color: var(--accent);
+}
+
+.bulletin-field textarea {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 1.5px solid var(--rule);
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 17px;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.15s;
+  box-sizing: border-box;
+  resize: vertical;
+}
+.bulletin-field textarea::placeholder {
+  color: var(--ink-mute);
+  font-style: italic;
+  opacity: 1;
+}
+.bulletin-field-help {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-mute);
+}
+
+/* PASSWORD field with show/hide toggle */
+.bulletin-password-wrap { position: relative; }
+.bulletin-password-wrap input[type='password'],
+.bulletin-password-wrap input[type='text'] { padding-right: 44px; }
+.bulletin-password-wrap button[type='button'] {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border: none;
+  color: var(--ink-mute);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s;
+}
+.bulletin-password-wrap button[type='button']:hover { color: var(--accent); }
+.bulletin-password-wrap button[type='button'] svg { width: 18px; height: 18px; }
+
+/* CHECKBOX */
+.bulletin-row {
+  display: flex;
+  align-items: center;
+  margin: 28px 0;
+}
+.bulletin-row label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-soft);
+  cursor: pointer;
+  user-select: none;
+}
+.bulletin-row input[type='checkbox'] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid var(--rule);
+  margin-right: 10px;
+  cursor: pointer;
+  position: relative;
+  background: transparent;
+  flex-shrink: 0;
+}
+.bulletin-row input[type='checkbox']:checked::after {
+  content: '\00d7';
+  position: absolute;
+  inset: -3px 0 0 1px;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1;
+}
+
+/* VERIFICATION */
+.bulletin-verify {
+  margin: 28px 0 32px;
+  padding-top: 18px;
+  border-top: 1px dotted var(--paper-edge);
+}
+.bulletin-verify-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--ink-mute);
+  margin-bottom: 12px;
+}
+.bulletin-verify-label .num {
+  color: var(--navy);
+  font-weight: 600;
+  margin-right: 8px;
+}
+#turnstile-widget { min-height: 65px; }
+
+/* SUBMIT — outline button */
+.bulletin-submit {
+  width: 100%;
+  padding: 16px 0;
+  border: 1.5px solid var(--rule);
+  background: transparent;
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, transform 0.06s;
+  box-sizing: border-box;
+}
+.bulletin-submit:hover {
+  background: var(--rule);
+  color: var(--paper);
+}
+.bulletin-submit:active { transform: translateY(1px); }
+.bulletin-submit::after {
+  content: ' \2192';
+  transition: margin-left 0.18s;
+  display: inline-block;
+}
+.bulletin-submit:hover::after { margin-left: 6px; }
+
+/* HELP / BACK link */
+.bulletin-help {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--paper-edge);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink-mute);
+}
+.bulletin-help a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px dotted var(--accent);
+}
+.bulletin-help a:hover { background: var(--accent-tint); }
+
+/* FOOTER */
+.bulletin-footer {
+  padding: 16px 32px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-mute);
+  background: var(--paper);
+}
+.bulletin-footer em {
+  font-family: var(--font-display);
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+
+/* Stack on narrow screens */
+@media (max-width: 720px) {
+  .bulletin-main { grid-template-columns: 1fr; }
+  .bulletin-editorial {
+    border-right: none;
+    border-bottom: 1px solid var(--rule);
+    padding: 32px;
+  }
+  .bulletin-auth { padding: 32px; }
+  .bulletin-lede { font-size: 32px; }
+  .bulletin-main-narrow { padding: 32px 16px; }
+  .bulletin-main-narrow .bulletin-auth { padding: 32px 24px; }
+}
+
+/* UX.9 (outside reviewer, 2026-11-21): no colored left bar on cards.
+   Cards keep their 1px rule on every side; callouts, alerts, badges and
+   severity rows keep their bars because the color carries meaning there. */
+body.covid-theme .stat-card,
+body.covid-theme .stat-card.highlight,
+body.covid-theme .stat-card.warning,
+body.covid-theme .ft-stat {
+  border-left: 1px solid var(--rule-soft);
+}
+body.covid-theme .source-card,
+body.covid-theme .source-card.tier-a,
+body.covid-theme .source-card.tier-b,
+body.covid-theme .source-card.tier-c,
+body.covid-theme .source-card.tier-d,
+body.covid-theme .scope-conflict-card,
+body.covid-theme .version-card {
+  border-left: none;
+}
+
+/* UX.10 (outside reviewer, 2026-11-21): room between the rule at the top
+   of the stats band and the cards inside it. */
+body.covid-theme .stats-section {
+  padding-top: 24px;
+}

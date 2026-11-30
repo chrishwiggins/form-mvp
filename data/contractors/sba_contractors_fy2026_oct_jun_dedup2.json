@@ -1,0 +1,135 @@
+{
+  "agency": "sba",
+  "agency_name": "Small Business Administration",
+  "fiscal_year": 2026,
+  "period": {
+    "window": "oct-jun",
+    "label": "October to June",
+    "start_date": "2025-10-01",
+    "end_date": "2026-06-30"
+  },
+  "contractors": [
+    {
+      "name": "SARA SOFTWARE SYSTEMS LLC",
+      "recipient_id": "ba34e738-2428-e355-d0bc-7725fe921889-C",
+      "uei": "TT8YATSYXGH8",
+      "amount": 0,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "NEAL R. GROSS AND COMPANY, INC.",
+      "recipient_id": "60c000c3-d945-7e82-02a5-0950ff05f4d9-C",
+      "uei": "ZGAUANE4ZJH5",
+      "amount": -2.78,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "MICROHEALTH LLC",
+      "recipient_id": "7db9cee9-fc9b-1639-3c5a-f90c99ae6dbf-C",
+      "uei": "C1RQANT6CG57",
+      "amount": -31.95,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ICATT PROFESSIONAL SERVICES, INC.",
+      "recipient_id": null,
+      "uei": "S3B3KLD8RK25",
+      "amount": -150.0,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "ECONOMETRICA, INC.",
+      "recipient_id": null,
+      "uei": "EHJKHN7FE8D7",
+      "amount": -157.34,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "BLOOMBERG FINANCE LP",
+      "recipient_id": null,
+      "uei": "PFDZJZ15N3R1",
+      "amount": -544.79,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "TRUETANDEM, LLC",
+      "recipient_id": "06849769-1028-6be3-9f9b-330a217be6b4-C",
+      "uei": "JJ8CN6XNE2J8",
+      "amount": -7886.5,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "SYSTEMS INTELLIGENCE, LLC",
+      "recipient_id": "1dc50ce1-d988-8c0c-32e0-0f2e5ef8bee1-C",
+      "uei": "EDL1ZNGUV8Y9",
+      "amount": -17970.32,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC",
+      "recipient_id": "e747e713-85fd-f6cf-888c-ad597b1c7a43-C",
+      "uei": "R649KR5942C3",
+      "amount": -22281.33,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "FI CONSULTING, INC.",
+      "recipient_id": "66b8510e-f4b9-fc81-345b-ad1d5fa5eade-C",
+      "uei": "KA1KEJ7MNSY1",
+      "amount": -88733.21,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "CONSULT DSA LLC",
+      "recipient_id": "659a859f-78dc-3533-95b9-467b923d7ca1-C",
+      "uei": "JLUYJ8S6MG19",
+      "amount": -167342.57,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "GENERAL DYNAMICS CORP",
+      "recipient_id": null,
+      "uei": "FAZSFFE6CST9",
+      "amount": -782022.7,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    },
+    {
+      "name": "AT&T INC",
+      "recipient_id": null,
+      "uei": "NT9TC1ZVV5N9",
+      "amount": -5806169.83,
+      "contracts": 0,
+      "fiscal_year": 2026,
+      "consolidation": "usaspending-parent-uei"
+    }
+  ],
+  "raw_fetched": 13,
+  "totalResults": 13,
+  "fetchedAt": "2026-11-09T09:31:05.924147",
+  "cached": false,
+  "entity_resolution_applied": true
+}

@@ -1,0 +1,83 @@
+{
+  "agency": "treasury",
+  "agency_name": "Department of the Treasury",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "STONEX FINANCIAL LTD",
+      "recipient_id": null,
+      "amount": 702552477.71,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "DELOITTE CONSULTING LLP",
+      "recipient_id": null,
+      "amount": 497569816.17,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "COINS 'N THINGS, INC.",
+      "recipient_id": null,
+      "amount": 382697539.83,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "FCN, INC.",
+      "recipient_id": null,
+      "amount": 376022896.45,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "KOENIG & BAUER BANKNOTE SOLUTIONS SA",
+      "recipient_id": null,
+      "amount": 364375182.05,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ASAHI REFINING USA INC",
+      "recipient_id": null,
+      "amount": 355423039.68,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ACCENTURE FEDERAL SERVICES LLC",
+      "recipient_id": null,
+      "amount": 349998406.19,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "A-MARK PRECIOUS METALS, INC.",
+      "recipient_id": null,
+      "amount": 326491584.06,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "THE TORONTO-DOMINION BANK",
+      "recipient_id": null,
+      "amount": 317511407.11,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "recipient_id": null,
+      "amount": 189040047.43,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:57:10.053416",
+  "cached": false
+}

@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# Local scratch
+tmp/
+*.log
+
+# Never commit secrets or auth (none should exist in this repo, this is belt-and-suspenders)
+.env
+.dev.vars
+*.key
+*.pem
+token.pickle
+config/users.json

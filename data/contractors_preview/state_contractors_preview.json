@@ -1,0 +1,83 @@
+{
+  "agency": "state",
+  "agency_name": "Department of State",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "XATOR LLC",
+      "recipient_id": null,
+      "amount": 1114796664.12,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CADDELL CONSTRUCTION CO. (DE), LLC",
+      "recipient_id": null,
+      "amount": 966423323.65,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CGI FEDERAL INC.",
+      "recipient_id": null,
+      "amount": 456248820.88,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PAE GOVERNMENT SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 294772614.64,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "recipient_id": null,
+      "amount": 269290999.3,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "recipient_id": null,
+      "amount": 261021658.36,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MISCELLANEOUS FOREIGN AWARDEES",
+      "recipient_id": null,
+      "amount": 258534528.4,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ACCENTURE FEDERAL SERVICES LLC",
+      "recipient_id": null,
+      "amount": 240683346.17,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PECKHAM VOCATIONAL INDUSTRIES, INC.",
+      "recipient_id": null,
+      "amount": 210594494.2,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "INTER-CON SECURITY SYSTEMS, INC.",
+      "recipient_id": null,
+      "amount": 169145650.67,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:47:09.762704",
+  "cached": false
+}

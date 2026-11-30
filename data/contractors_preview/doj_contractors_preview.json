@@ -1,0 +1,83 @@
+{
+  "agency": "doj",
+  "agency_name": "Department of Justice",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "BRASFIELD & GORRIE LLC",
+      "recipient_id": null,
+      "amount": 554034727.27,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "METROPOLITAN SECURITY SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 487149756.59,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MCKESSON CORPORATION",
+      "recipient_id": null,
+      "amount": 224147037.25,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "THE GEO GROUP, INC.",
+      "recipient_id": null,
+      "amount": 182138908.68,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BL HARBERT INTERNATIONAL LLC",
+      "recipient_id": null,
+      "amount": 174782472.03,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CGI FEDERAL INC.",
+      "recipient_id": null,
+      "amount": 160922540.71,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "NAPHCARE LLC",
+      "recipient_id": null,
+      "amount": 151513067.69,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "FORFEITURE SUPPORT ASSOCIATES LLC",
+      "recipient_id": null,
+      "amount": 144694668.9,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
+      "recipient_id": null,
+      "amount": 137776932.53,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "MINBURN TECHNOLOGY GROUP, LLC",
+      "recipient_id": null,
+      "amount": 136609106.16,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:49:37.382641",
+  "cached": false
+}

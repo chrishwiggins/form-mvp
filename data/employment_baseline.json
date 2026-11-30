@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "created": "2026-11-04T11:17:42.923433",
+  "source": "OPM FedScope record-level Employment cubes, governmentwide totals (all agencies): OPM Federal Workforce Data (Employment, 2025-01); OPM Federal Workforce Data (Employment, 2026-08).",
+  "scope": "all_agencies",
+  "baseline": {
+    "date": "2025-01",
+    "label": "January 2025",
+    "total": 2304585
+  },
+  "current": {
+    "date": "2026-08",
+    "label": "August 2026",
+    "total": 2024832
+  },
+  "net_change": -279753,
+  "pct_change": -12.1
+}

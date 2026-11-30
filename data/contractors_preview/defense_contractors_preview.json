@@ -1,0 +1,188 @@
+{
+  "agency": "defense",
+  "agency_name": "Department of Defense",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "recipient_id": null,
+      "amount": 14356651900.58,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "recipient_id": null,
+      "amount": 8599726194.57,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ELECTRIC BOAT CORPORATION",
+      "recipient_id": null,
+      "amount": 8584959335.3,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "HUMANA GOVERNMENT BUSINESS INC",
+      "recipient_id": null,
+      "amount": 8029206899.38,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "recipient_id": null,
+      "amount": 7751503695.76,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "recipient_id": null,
+      "amount": 7250485019.76,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "AMERISOURCEBERGEN DRUG CORP",
+      "recipient_id": null,
+      "amount": 6079643907.49,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "RTX CORPORATION",
+      "recipient_id": null,
+      "amount": 5033125001.46,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "recipient_id": null,
+      "amount": 4969601621.71,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "recipient_id": null,
+      "amount": 4832263310.73,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SIKORSKY AIRCRAFT CORPORATION",
+      "recipient_id": null,
+      "amount": 4732322030.79,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "ATLANTIC DIVING SUPPLY, INC.",
+      "recipient_id": null,
+      "amount": 4650070530.7,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "HUNTINGTON INGALLS INCORPORATED",
+      "recipient_id": null,
+      "amount": 3879293686.22,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "HUNTINGTON INGALLS INC",
+      "recipient_id": null,
+      "amount": 3581365013.35,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "HEALTH NET FEDERAL SERVICES, LLC",
+      "recipient_id": null,
+      "amount": 3545991795.3,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "NORTHROP GRUMMAN SYSTEMS CORP",
+      "recipient_id": null,
+      "amount": 3486048164.7,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "AMENTUM SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 3241589690.37,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "recipient_id": null,
+      "amount": 3018670090.0,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+      "recipient_id": null,
+      "amount": 2649485114.46,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "recipient_id": null,
+      "amount": 2642435596.17,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LEIDOS, INC.",
+      "recipient_id": null,
+      "amount": 2455115206.2,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "BAE SYSTEMS LAND & ARMAMENTS L.P.",
+      "recipient_id": null,
+      "amount": 2301394809.96,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "recipient_id": null,
+      "amount": 2244210582.94,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.",
+      "recipient_id": null,
+      "amount": 2244008884.68,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "OKINAWA IDEMITSU K.K.",
+      "recipient_id": null,
+      "amount": 2211820686.15,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 25,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:55:56.671412",
+  "cached": false
+}

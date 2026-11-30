@@ -1,0 +1,742 @@
+/* COVID Tracking Project inspired design — bulletin-system retheme.
+ * Colors realigned to the paper/ink palette in bulletin-system.css so this
+ * stylesheet no longer fights it. Layout/spacing rules unchanged.
+ */
+:root {
+    --navy: #1a2a3a;
+    --navy-dark: #1a2a3a;
+    --navy-light: #2c3e50;
+    --accent: #b91c1c;
+    --accent-text: #b91c1c;
+    --accent-yellow: #d4a017;
+    --text-dark: #1a1a1a;
+    --text-muted: #555555;
+    --bg-light: #fbf9f4;
+    --bg-white: #ffffff;
+    --border: #ece8de;
+}
+
+body.covid-theme {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+    background: var(--bg-light);
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Header - COVID Tracking style */
+.covid-theme header {
+    background: var(--bg-light);
+    color: var(--text-dark);
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.covid-theme .header-top {
+    background: var(--bg-light);
+    padding: 8px 0;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.covid-theme .header-top .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.covid-theme .header-top a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.covid-theme .header-top a:hover {
+    color: var(--text-dark);
+}
+
+.covid-theme .header-main {
+    padding: 24px 0;
+}
+
+.covid-theme .header-main .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.covid-theme .logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--text-dark);
+}
+
+.covid-theme .logo span {
+    color: var(--accent);
+}
+
+.covid-theme header nav {
+    display: flex;
+    gap: 24px;
+    border: none;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.covid-theme header nav a {
+    color: var(--text-dark) !important;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    background: transparent !important;
+    border-radius: 0;
+    white-space: nowrap;
+}
+
+.covid-theme header nav a:hover,
+.covid-theme header nav a.active {
+    color: var(--text-dark) !important;
+    border-bottom-color: var(--accent);
+    background: transparent !important;
+}
+
+/* Sub-navigation (second-level tabs under Federal Overview / Dept Profiles) */
+.covid-theme .header-sub {
+    background: var(--bg-light);
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 0;
+}
+
+.covid-theme .header-sub nav {
+    display: flex;
+    gap: 0;
+    border: none;
+    padding: 0;
+}
+
+.covid-theme .header-sub nav a {
+    color: var(--text-muted) !important;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px 20px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    background: transparent !important;
+    border-radius: 0;
+    white-space: nowrap;
+}
+
+.covid-theme .header-sub nav a:hover {
+    color: var(--text-dark) !important;
+    background: rgba(255,255,255,0.05) !important;
+}
+
+.covid-theme .header-sub nav a.active {
+    color: var(--text-dark) !important;
+    border-bottom-color: var(--accent);
+    background: transparent !important;
+}
+
+.covid-theme .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+/* Hero section */
+.covid-theme .hero {
+    background: var(--bg-light);
+    color: var(--text-dark);
+    padding: 48px 0 64px;
+    text-align: center;
+}
+
+.covid-theme .hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    letter-spacing: -1px;
+    color: var(--text-dark) !important;
+}
+
+.covid-theme .hero p {
+    font-size: 18px;
+    color: var(--text-muted) !important;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Stats cards - the signature COVID Tracking look */
+.covid-theme .stats-section {
+    margin-top: -40px;
+    padding-bottom: 48px;
+    position: relative;
+    z-index: 10;
+}
+
+.covid-theme .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.covid-theme .stat-card {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border: 1px solid var(--border);
+}
+
+.covid-theme .stat-card.highlight {
+    border-left: 4px solid var(--accent);
+    background: #fef2f2;
+}
+
+.covid-theme .stat-card.warning {
+    border-left: 4px solid var(--accent-yellow);
+}
+
+.covid-theme .stat-label {
+    font-size: 13px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+}
+
+.covid-theme .stat-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.1;
+}
+
+.covid-theme .stat-value.negative {
+    color: var(--accent);
+}
+
+.covid-theme .stat-change {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+.covid-theme .stat-change.down {
+    color: var(--accent-text); /* Darker red for WCAG AA contrast */
+}
+
+/* CBJ page: 4-column stats grid that properly collapses at mobile breakpoints */
+.covid-theme .cbj-stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Content sections */
+.covid-theme .content-section {
+    background: white;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border: 1px solid var(--border);
+    margin-bottom: 32px;
+}
+
+.covid-theme .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.covid-theme .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.covid-theme .section-subtitle {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* View tabs */
+.covid-theme .view-tabs {
+    display: flex;
+    column-gap: 8px;
+    row-gap: 12px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0;
+    flex-wrap: wrap;
+}
+
+.covid-theme .view-tab {
+    padding: 13px 24px;  /* 13px vertical for WCAG 44px touch target */
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    transition: all 0.2s;
+}
+
+.covid-theme .view-tab:hover {
+    color: var(--text-dark);
+}
+
+.covid-theme .view-tab.active {
+    color: var(--navy);
+    border-bottom-color: var(--navy);
+}
+
+.covid-theme .view-tab .badge {
+    background: var(--accent-yellow);
+    color: var(--navy-dark);
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 3px;
+    margin-left: 8px;
+    font-weight: 600;
+}
+
+/* Data cards for agencies */
+.covid-theme .data-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+    transition: box-shadow 0.2s;
+}
+
+.covid-theme .data-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.covid-theme .data-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.covid-theme .data-card-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.covid-theme .data-card-badge {
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    background: var(--bg-light);
+    color: var(--text-muted);
+}
+
+.covid-theme .data-card-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.covid-theme .data-card-stat-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.covid-theme .data-card-stat-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.covid-theme .data-card-stat-value.negative {
+    color: var(--accent);
+}
+
+/* Category sections */
+.covid-theme .category-section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.covid-theme .category-header {
+    padding: 16px 20px;
+    background: var(--bg-light);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.covid-theme .category-header:hover {
+    background: #eef1f3;
+}
+
+.covid-theme .category-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.covid-theme .category-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.covid-theme .category-stats {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.covid-theme .category-stat {
+    text-align: right;
+}
+
+.covid-theme .category-stat-label {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.covid-theme .category-stat-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.covid-theme .category-stat-value.negative {
+    color: var(--accent);
+}
+
+.covid-theme .category-content {
+    padding: 16px 20px;
+    border-top: 1px solid var(--border);
+}
+
+/* Footer */
+.covid-theme footer {
+    background: var(--bg-light);
+    color: var(--text-muted);
+    padding: 48px 0;
+    margin-top: 64px;
+}
+
+.covid-theme .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.covid-theme .footer-brand {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.covid-theme .footer-brand span {
+    color: var(--accent);
+}
+
+/* REL.tgF.2 (PI (WashU) 2026-11-11): the footer sentence runs the full
+   width; it used to wrap at max-width 400px. */
+.covid-theme .footer-content > div {
+    flex: 1;
+}
+
+.covid-theme .footer-text {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.covid-theme footer a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.covid-theme footer a:hover {
+    color: var(--text-dark);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .covid-theme .hero h1 {
+        font-size: 28px;
+    }
+
+    .covid-theme header nav {
+        gap: 16px;
+    }
+
+    .covid-theme header nav a {
+        font-size: 14px;
+    }
+
+    .covid-theme .stats-grid,
+    .covid-theme .cbj-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .covid-theme .stat-value {
+        font-size: 28px;
+    }
+
+    .covid-theme .data-card-stats {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .covid-theme .header-top .container {
+        font-size: 12px;
+    }
+
+    .covid-theme .header-main .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .covid-theme header nav {
+        gap: 16px;
+    }
+
+    .covid-theme header nav a {
+        font-size: 14px;
+    }
+
+    .covid-theme .header-sub nav a {
+        font-size: 13px;
+        padding: 8px 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .covid-theme .header-top .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        font-size: 11px;
+    }
+
+    .covid-theme .header-sub nav {
+        flex-wrap: wrap;
+    }
+
+    .covid-theme .header-sub nav a {
+        font-size: 12px;
+        padding: 7px 12px;
+    }
+}
+
+/* Override any Tailwind that might conflict */
+.covid-theme main {
+    padding: 0;
+    max-width: none;
+}
+
+.covid-theme .main-content {
+    padding: 32px 0;
+}
+
+/* ==========================================================================
+   Spending Display Cards
+   ========================================================================== */
+
+.spending-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.spending-card {
+    background: var(--bg-white);
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.spending-agency {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.spending-amount {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 4px;
+}
+
+.spending-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.spending-change {
+    font-size: 12px;
+    margin-top: 8px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.spending-change.positive {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.spending-change.negative {
+    background: #fef2f2;
+    color: #991b1b;
+}
+
+.spending-source {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .spending-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .spending-amount {
+        font-size: 20px;
+    }
+}
+
+/* Admin view switch and public-preview strip (js/components/site-header.js,
+   2026-10-09). Only PM and dev ever see either. */
+.covid-theme .view-switch {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+.covid-theme .view-switch-sep {
+    color: var(--text-muted);
+}
+.covid-theme .view-switch-current {
+    color: var(--text-dark);
+    font-weight: 700;
+    border-bottom: 2px solid var(--accent-yellow);
+}
+.preview-strip {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px 12px;
+    padding: 6px 16px;
+    background: var(--navy, #1a2a3a);
+    color: var(--bg-white, #ffffff);
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: center;
+}
+body.covid-theme .preview-strip a {
+    color: var(--bg-white, #ffffff);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--accent-yellow, #d4a017);
+    text-underline-offset: 3px;
+}
+body.covid-theme .preview-strip a:hover,
+body.covid-theme .preview-strip a:focus {
+    color: var(--accent-yellow, #d4a017);
+}
+
+/* REL.drA.2: the header stays on screen. REL.tgF.1 (PI (WashU) 2026-11-11):
+   the top row with About Us and Our Methods stays too, so all three rows are
+   frozen (before, the top row scrolled away). js/components/site-header.js
+   measures the height. Left off on phones and on very short windows, where a
+   frozen menu would leave no room for the page. */
+@media (min-width: 769px) and (min-height: 600px) {
+    html {
+        scroll-padding-top: calc(var(--header-frozen-height, 205px) + 12px);
+    }
+    .covid-theme header.site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+}
+
+/* REL.drA.8: beta label to the right of the FORM wordmark. Three classes, to
+   beat the logo's own span rule in css/bulletin-system.css. */
+.covid-theme .logo .beta-label {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 1px 6px;
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+    color: var(--accent);
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.4;
+    vertical-align: middle;
+}
+
+/* REL.drA.9: one line on phones, dismissed by its button. */
+.laptop-prompt {
+    display: none;
+}
+@media (max-width: 768px) {
+    .laptop-prompt {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 6px 16px;
+        background: var(--navy, #1a2a3a);
+        color: var(--bg-white, #ffffff);
+        font-size: 13px;
+        line-height: 1.4;
+    }
+    .laptop-prompt button {
+        min-width: 44px;
+        min-height: 32px;
+        margin-right: -12px;
+        border: 0;
+        background: none;
+        color: inherit;
+        font-size: 20px;
+        line-height: 1;
+        cursor: pointer;
+    }
+}

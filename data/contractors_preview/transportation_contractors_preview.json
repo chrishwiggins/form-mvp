@@ -1,0 +1,83 @@
+{
+  "agency": "transportation",
+  "agency_name": "Department of Transportation",
+  "fiscal_year": 2024,
+  "contractors": [
+    {
+      "name": "HARRIS CORPORATION",
+      "recipient_id": null,
+      "amount": 459041647.84,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CROWLEY GOVERNMENT SERVICES, INC.",
+      "recipient_id": null,
+      "amount": 391250759.07,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "LEIDOS, INC.",
+      "recipient_id": null,
+      "amount": 205653546.67,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "CDW GOVERNMENT LLC",
+      "recipient_id": null,
+      "amount": 186755522.94,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "THE MITRE CORPORATION",
+      "recipient_id": null,
+      "amount": 167002476.28,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PATRIOT CONTRACT SERVICES, LLC",
+      "recipient_id": null,
+      "amount": 157808228.38,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "PTSI MANAGED SERVICES INC",
+      "recipient_id": null,
+      "amount": 146980351.72,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "VERIZON BUSINESS NETWORK SERVICES LLC",
+      "recipient_id": null,
+      "amount": 134919041.59,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+      "recipient_id": null,
+      "amount": 129661207.07,
+      "contracts": 0,
+      "fiscal_year": 2024
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "recipient_id": null,
+      "amount": 123960900.25,
+      "contracts": 0,
+      "fiscal_year": 2024
+    }
+  ],
+  "totalResults": 10,
+  "total_available": 200,
+  "is_preview": true,
+  "preview_of": 200,
+  "fetchedAt": "2026-04-26T17:59:14.981952",
+  "cached": false
+}
