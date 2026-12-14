@@ -616,7 +616,12 @@
             .filter(b => b.current >= 5)
             .sort((a, b) => b.vacancy_pct - a.vacancy_pct);
 
-        if (!filtered.length) return;
+        // An agency with nothing to plot must not leave the previous
+        // agency's chart on screen.
+        if (!filtered.length) {
+            if (vacancyChart) { vacancyChart.destroy(); vacancyChart = null; }
+            return;
+        }
 
         const ctx = document.getElementById('vacancy-chart');
         if (!ctx) return;
@@ -727,7 +732,11 @@
             .filter(b => b.net_change !== 0)
             .sort((a, b) => b.net_change - a.net_change);
 
-        if (!filtered.length) return;
+        // Same as the vacancy chart: clear the previous agency's chart.
+        if (!filtered.length) {
+            if (changesChart) { changesChart.destroy(); changesChart = null; }
+            return;
+        }
 
         const ctx = document.getElementById('changes-chart');
         if (!ctx) return;

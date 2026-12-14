@@ -52,6 +52,35 @@
         return fmt(n);
     }
 
+    // Bounds for two value axes so that zero falls at the same pixel on both.
+    // Both axes take the smaller negative-side share, reached by stretching
+    // the positive side of the other axis, so no axis runs past its own most
+    // negative value (a percent axis never goes below its lowest bar). Nulls
+    // are ignored. Returns {x: {min, max}, x2: {min, max}}.
+    function alignZero(a, b) {
+        function span(vals) {
+            var v = vals.filter(function (n) { return n != null && isFinite(n); });
+            return {
+                neg: Math.max(0, -Math.min.apply(null, v.concat([0]))),
+                pos: Math.max(0, Math.max.apply(null, v.concat([0])))
+            };
+        }
+        var sa = span(a), sb = span(b);
+        function share(s) { return s.neg + s.pos > 0 ? s.neg / (s.neg + s.pos) : 0; }
+        var lo = Math.min(share(sa), share(sb)), hi = Math.max(share(sa), share(sb));
+        // If one axis has no negatives, the other's negatives still need room.
+        var f = lo > 0 ? lo : hi;
+        function bounds(s) {
+            var neg = s.neg, pos = s.pos;
+            if (f > 0 && f < 1) {
+                if (share(s) > f) pos = neg * (1 - f) / f;
+                else if (share(s) < f) neg = f * pos / (1 - f);
+            }
+            return { min: -neg * 1.05, max: pos * 1.05 };
+        }
+        return { x: bounds(sa), x2: bounds(sb) };
+    }
+
     // REL.6: the top summary boxes now show the governmentwide
     // Current-month OPM headcount level change (the same cut Federal Overview shows), NOT
     // the stale GAO Jan-Jun 2025 flow. Sourced from data/employment_baseline.json so
@@ -120,6 +149,15 @@
                 }
                 rows.forEach(function (r) { r.rank = rankByName[r.fullName] || r.base; });
                 rows.sort(function (a, b) { return b.rank - a.rank; });
+
+                // The count axis (top) and percent axis (bottom) must put zero
+                // at the same place, or the zero line drawn from the count axis
+                // cuts through percent bars. Give both axes the same share of
+                // width on the negative side, with 5% padding.
+                var zeroBounds = alignZero(
+                    rows.map(function (a) { return a.net; }),
+                    rows.map(function (a) { return a.pct; })
+                );
 
                 charts.headcountChange = new Chart(canvas.getContext('2d'), {
                     type: 'bar',
@@ -192,6 +230,8 @@
                             // bar of each pair).
                             x: {
                                 position: 'top',
+                                min: zeroBounds.x.min,
+                                max: zeroBounds.x.max,
                                 grid: { color: '#f3f4f6' },
                                 title: { display: true, text: 'Change in employees (count)', font: { size: 11 } },
                                 ticks: { callback: function (v) { return fmtShort(v); } }
@@ -201,9 +241,18 @@
                             // not overlap into visual noise.
                             x2: {
                                 position: 'bottom',
+                                min: zeroBounds.x2.min,
+                                max: zeroBounds.x2.max,
                                 grid: { drawOnChartArea: false },
                                 title: { display: true, text: 'Change in employees (%)', font: { size: 11 } },
-                                ticks: { callback: function (v) { return v + '%'; } }
+                                // min/max come from alignZero, so the end ticks are
+                                // unrounded values; round every label for display.
+                                ticks: {
+                                    callback: function (v) {
+                                        var r = Math.abs(v) >= 10 ? Math.round(v) : Math.round(v * 10) / 10;
+                                        return r + '%';
+                                    }
+                                }
                             },
                             y: { grid: { display: false }, ticks: { font: { size: 11 } } }
                         }

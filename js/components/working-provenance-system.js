@@ -155,7 +155,10 @@ class WorkingProvenanceSystem {
      * Create a working provenance badge
      */
     createWorkingBadge(containerId, factId) {
-        const container = document.getElementById(containerId);
+        let container = document.getElementById(containerId);
+        // Callers pass chart canvas ids, and a browser never draws a
+        // canvas's children, so the badge goes on the canvas's parent.
+        if (container && container.tagName === 'CANVAS') container = container.parentElement;
         const fact = this.facts.get(factId);
 
         if (!container || !fact) {
@@ -210,7 +213,7 @@ class WorkingProvenanceSystem {
      */
     showProvenanceModal(factId) {
         const fact = this.facts.get(factId);
-        const source = this.sources.get(fact.source);
+        const source = fact ? this.sources.get(fact.source) : null;
 
         if (!fact || !source) {
             console.warn(`Cannot show modal for fact ${factId}`);
