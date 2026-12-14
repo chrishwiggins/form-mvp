@@ -1234,6 +1234,7 @@
                         currentPagination.totalResults = contractorsData.pagination?.totalResults || 0;
                         currentPagination.hasMore = contractorsData.pagination?.hasMore || false;
 
+                        liveContractorData.set(agencyId, contractorsData);
                         renderLiveContractorsTable(agencyId, contractorsData.contractors, false);
                     }
 
@@ -1290,7 +1291,12 @@
         }
 
         var tableId = 'contractors-table-' + agencyId;
-        var metaText = isComparison ? 'FY2024 &rarr; FY2025 &middot; Live USASpending' : 'FY2025 &middot; Live USASpending';
+        // The label names the year the API says it served (outside review,
+        // 2026-12-13: it used to say FY2025 over fiscal 2024 rows). The data
+        // is a pre-fetched USASpending file, so the label no longer says Live.
+        var servedFy = (liveContractorData.get(agencyId) || {}).fiscal_year;
+        var metaText = isComparison ? 'FY2024 &rarr; FY2025 &middot; USASpending' :
+            (servedFy ? 'FY' + servedFy + ' &middot; USASpending' : 'USASpending');
 
         var html = '<div class="ledger-wrap">' +
             '<header class="ledger-masthead">' +

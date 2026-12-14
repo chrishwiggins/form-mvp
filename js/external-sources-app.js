@@ -199,15 +199,14 @@
     // ProvenanceBadge constructor signature: (container, config).
     // We do NOT wrap this in try/catch — if the constructor fails, the
     // failure should surface in the console rather than be hidden by a
-    // silent static fallback (see nofake-audit-phase2-round2.md F4).
+    // silent static fallback.
     setTimeout(function () {
       if (typeof ProvenanceBadge === 'undefined') return;
       new ProvenanceBadge(badgeContainer, {
         source: source.name,
         sourceUrl: source.url || null,
         sourceTier: source.tier,
-        temporalHealth: source.temporal_health || null,
-        collectedAt: source.evaluated_at || null,
+        reviewedAt: source.evaluated_at || null,
         notes: source.tier_rationale || null,
         methodology: source.tier === 'A' && source.id === 'omb_fpi_official'
           ? '/sources.html'
@@ -219,17 +218,11 @@
 
     // Wire the cite button to the citation manager
     citeBtn.addEventListener('click', function () {
-      if (typeof TSCCitations === 'undefined') {
-        alert('Citation manager not loaded.');
-        return;
-      }
-      TSCCitations.createCitationModal({
+      window.TSCCitations.createCitationModal({
+        id: source.id,
         source: source.name,
         title: source.full_name || source.name,
-        collectedAt: source.evaluated_at || new Date().toISOString(),
-        agency: 'External',
-        sourceTier: source.tier,
-        url: source.url || null
+        url: source.url
       }, card);
     });
 
@@ -301,7 +294,7 @@
 
     const sources = registry.sources || {};
 
-    // REL.12 (PI (WashU) 2026-07-22): the public (MVP) view should list only the
+    // REL.12: the public (MVP) view should list only the
     // sources that back pages the public user can actually reach, not the full
     // internal transparency-partner evaluation. Sources carry an mvp:true flag
     // (OPM FedScope, OPM Workforce Changes, USASpending, OPM PLUM); everything else backs Tier-3

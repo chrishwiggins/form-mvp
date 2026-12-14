@@ -1,7 +1,7 @@
 /**
- * TSC Provenance Integration Examples
+ * FORM Provenance Integration Examples
  *
- * Demonstrates how to apply provenance tracking to actual TSC visualizations.
+ * Demonstrates how to apply provenance tracking to actual FORM visualizations.
  * These patterns should be applied across all Chart.js pages and data displays.
  */
 
@@ -15,7 +15,7 @@ function initializeContractorProvenance() {
     }
     const ontology = window.tscOntology;
 
-    // Register sources that TSC actually uses
+    // Register sources that FORM actually uses
     ontology.registerSource('usaspending_api', {
         name: 'USASpending.gov API',
         url: 'https://api.usaspending.gov/docs/',
@@ -143,7 +143,7 @@ function initializeContractorProvenance() {
         lastVerified: '2026-04-29'
     });
 
-    console.log('TSC Provenance ontology initialized with federal data sources');
+    console.log('FORM Provenance ontology initialized with federal data sources');
 }
 
 /**
@@ -289,7 +289,7 @@ function generatePageReferences(factIds, containerId, style = 'bibliography') {
  * Example: Complete integration for spending.html
  */
 function integrateSpendingPageProvenance() {
-    // Initialize ontology with TSC sources
+    // Initialize ontology with FORM sources
     initializeContractorProvenance();
 
     // Wait for DOM to be ready
@@ -327,7 +327,7 @@ function setupSpendingProvenance() {
 }
 
 /**
- * Universal provenance setup for any TSC page
+ * Universal provenance setup for any FORM page
  */
 function setupUniversalProvenance(pageFactIds = []) {
     // Load CSS if not already included
@@ -340,11 +340,11 @@ function setupUniversalProvenance(pageFactIds = []) {
 
     // Ensure ontology instance exists
     if (!window.tscOntology) {
-        console.error('TSC Ontology not initialized. Call initializeContractorProvenance() first.');
+        console.error('FORM Ontology not initialized. Call initializeContractorProvenance() first.');
         return;
     }
 
-    // Initialize with standard TSC sources
+    // Initialize with standard FORM sources
     initializeContractorProvenance();
 
     // Add badges to charts with longer delay to ensure charts are rendered
@@ -386,7 +386,7 @@ if (typeof window !== 'undefined') {
     // Auto-initialize on DOMContentLoaded
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', () => {
-            console.log('TSC Provenance system ready. Call TSCProvenance.setupUniversalProvenance() to activate.');
+            console.log('FORM Provenance system ready. Call TSCProvenance.setupUniversalProvenance() to activate.');
         });
     }
 }

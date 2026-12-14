@@ -1,5 +1,5 @@
 /**
- * TSC Provenance Vault System (Phase 2 — in-memory only)
+ * FORM Provenance Vault System (Phase 2 — in-memory only)
  *
  * Computes content-addressed (SHA-256) hashes of data snapshots and
  * caches them in an in-process Map for the lifetime of the page.

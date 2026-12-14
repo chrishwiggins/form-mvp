@@ -163,7 +163,7 @@ function switchView(viewName) {
         'severity': 'Magnitude of Change',
         'top-reductions': 'Largest Reductions (%)',
         'top-cuts': 'Largest Reductions (Total)',
-        'all': 'All Agencies'
+        'all': '20 Largest Agencies'
     };
     document.getElementById('data-title').textContent = titleMap[viewName] || 'Data View';
 
@@ -276,7 +276,7 @@ function renderSeverityView() {
         '10-20% Decrease',
         '5-10% Decrease',
         '<5% Decrease',
-        'Stable/Increase'
+        'Increase'
     ];
 
     const html = severityOrder.map(level => {

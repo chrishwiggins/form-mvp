@@ -3,6 +3,12 @@
  * Provides styling for the "Cite This Data" modal interface
  */
 
+/* Padding counts inside the width, so nothing runs past the edge */
+.citation-modal-overlay,
+.citation-modal-overlay * {
+    box-sizing: border-box;
+}
+
 .citation-modal-overlay {
     position: fixed;
     top: 0;
@@ -42,7 +48,7 @@
     margin: 0;
     font-size: 1.25rem;
     font-weight: 600;
-    color: #f7fafc;
+    color: #f7fafc !important; /* the site theme sets a dark heading color */
 }
 
 .citation-close {
@@ -178,6 +184,10 @@
 
 .metadata-item strong {
     color: #e2e8f0;
+}
+
+.citation-metadata .metadata-item a {
+    color: #90cdf4 !important; /* the site's red link is hard to read on this dark box */
 }
 
 .metadata-item a {

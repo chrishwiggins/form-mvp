@@ -1,7 +1,7 @@
 /**
  * Error State Manager
  *
- * Provides consistent error handling and UI feedback across the TSC platform.
+ * Provides consistent error handling and UI feedback across the FORM platform.
  * Ensures uniform styling and behavior for error states, loading states, and user feedback.
  */
 

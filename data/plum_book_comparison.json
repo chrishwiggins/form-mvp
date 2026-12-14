@@ -5,7 +5,7 @@
   "current_as_of": "2026-09-29",
   "current_as_of_note": "Live ESCS export; date is when TSC retrieved it, not an OPM-stamped snapshot",
   "biden_archive": "Jan 2025 snapshot derived from OPM's Biden-administration PLUM archive: unique positions with an incumbent at the end of the term plus positions listed vacant. biden_term_union_positions adds positions whose incumbents had all departed with no vacancy listed (mostly Schedule C, which ceases to exist when vacated): every position that existed at any point in 2021-2025.",
-  "counting_rule": "One row per INCUMBENCY in the ESCS export; counts are over unique (agency, organization, title) positions with status resolved as Filled (current incumbent), Vacant (listed vacant) or Vacated (no current incumbent and no vacancy listed; OPM requires vacancies to be listed, so these are not currently listed positions; carried as current_vacated per agency, 1,416 of 2,288 (62%) Schedule C, the rest of unestablished cause). Fixed 2026-08-26 (DATA.66); earlier files counted rows, which overstated the current side by 62% relative to unique positions (71% relative to listed positions).",
+  "counting_rule": "One row per INCUMBENCY in the ESCS export; counts are over unique (agency, organization, title) positions with status resolved as Filled (current incumbent), Vacant (listed vacant) or Vacated (no current incumbent and no vacancy listed; OPM requires vacancies to be listed, so these are not currently listed positions; carried as current_vacated per agency, 1,416 of 2,288 (62%) Schedule C, the rest of unestablished cause). Fixed 2026-08-26 (DATA.66); earlier files counted rows, which overstated the current side by 62% relative to unique positions (71% relative to listed positions). 7 titles cover several jobs each and count once per current incumbent and once per listed vacancy (DATA.87, 2026-12-08): MILITARY COMMISSION APPELLATE JUDGE (defense, 2); GENERAL COUNSEL (defense, 3); ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES (defense, 4); FOREIGN CLAIMS SETTLEMENT COMMISSION MEMBER (doj, 2); PAROLE COMMISSIONER (doj, 4); MEMBER, SOCIAL SECURITY ADVISORY BOARD (ssa, 3); ADMINISTRATOR (transportation, 7).",
   "type_rule": "political_* = PAS + PA + SC + NA (presidential appointees with and without Senate confirmation, Schedule C, noncareer); career_* = CA + XS (career appointments, appointments excepted by statute). Codes per OPM's legend at https://www.opm.gov/about-us/open-government/plum-reporting/data-information/. NA added 2026-11-21 (DATA.76).",
   "agencies": {
     "ag": {
@@ -1275,17 +1275,17 @@
       }
     },
     "defense": {
-      "biden_positions": 524,
-      "biden_term_union_positions": 837,
-      "current_positions": 633,
+      "biden_positions": 530,
+      "biden_term_union_positions": 843,
+      "current_positions": 639,
       "current_vacated": 127,
       "net_change": 109,
       "positions_in_dropped_orgs": 24,
       "positions_in_added_orgs": 27,
-      "vacancies_biden": 182,
+      "vacancies_biden": 184,
       "vacancies_current": 156,
-      "political_biden": 134,
-      "political_current": 248,
+      "political_biden": 140,
+      "political_current": 254,
       "career_biden": 377,
       "career_current": 370,
       "organizations": {
@@ -1927,8 +1927,8 @@
           "net_change": 0
         },
         "OFFICE OF THE DIRECTOR OF ADMINISTRATION AND MANAGEMENT": {
-          "current_total": 9,
-          "biden_total": 6,
+          "current_total": 10,
+          "biden_total": 7,
           "current_vacant": 2,
           "biden_vacant": 2,
           "net_change": 3
@@ -1955,10 +1955,10 @@
           "net_change": -1
         },
         "OFFICE OF THE GENERAL COUNSEL": {
-          "current_total": 24,
-          "biden_total": 20,
+          "current_total": 26,
+          "biden_total": 22,
           "current_vacant": 4,
-          "biden_vacant": 9,
+          "biden_vacant": 11,
           "net_change": 4
         },
         "OFFICE OF THE JOINT CHIEFS OF STAFF": {
@@ -2207,8 +2207,8 @@
           "net_change": -1
         },
         "UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES": {
-          "current_total": 4,
-          "biden_total": 4,
+          "current_total": 7,
+          "biden_total": 7,
           "current_vacant": 0,
           "biden_vacant": 0,
           "net_change": 0
@@ -2457,17 +2457,17 @@
       }
     },
     "doj": {
-      "biden_positions": 584,
-      "biden_term_union_positions": 732,
-      "current_positions": 596,
+      "biden_positions": 588,
+      "biden_term_union_positions": 736,
+      "current_positions": 600,
       "current_vacated": 108,
       "net_change": 12,
       "positions_in_dropped_orgs": 22,
       "positions_in_added_orgs": 38,
-      "vacancies_biden": 228,
-      "vacancies_current": 204,
-      "political_biden": 238,
-      "political_current": 261,
+      "vacancies_biden": 230,
+      "vacancies_current": 207,
+      "political_biden": 242,
+      "political_current": 265,
       "career_biden": 344,
       "career_current": 332,
       "organizations": {
@@ -2598,8 +2598,8 @@
           "net_change": 13
         },
         "FOREIGN CLAIMS SETTLEMENT COMMISSION": {
-          "current_total": 2,
-          "biden_total": 2,
+          "current_total": 3,
+          "biden_total": 3,
           "current_vacant": 1,
           "biden_vacant": 1,
           "net_change": 0
@@ -2794,10 +2794,10 @@
           "net_change": -2
         },
         "UNITED STATES PAROLE COMMISSION": {
-          "current_total": 2,
-          "biden_total": 2,
-          "current_vacant": 1,
-          "biden_vacant": 1,
+          "current_total": 5,
+          "biden_total": 5,
+          "current_vacant": 4,
+          "biden_vacant": 3,
           "net_change": 0
         }
       }
@@ -6153,9 +6153,9 @@
       }
     },
     "ssa": {
-      "biden_positions": 50,
-      "biden_term_union_positions": 142,
-      "current_positions": 31,
+      "biden_positions": 52,
+      "biden_term_union_positions": 144,
+      "current_positions": 33,
       "current_vacated": 118,
       "net_change": -19,
       "positions_in_dropped_orgs": 13,
@@ -6164,8 +6164,8 @@
       "vacancies_current": 4,
       "political_biden": 5,
       "political_current": 13,
-      "career_biden": 45,
-      "career_current": 18,
+      "career_biden": 47,
+      "career_current": 20,
       "organizations": {
         "CENTRAL PROCESSING": {
           "current_total": 1,
@@ -6546,8 +6546,8 @@
           "net_change": -1
         },
         "OFFICE OF THE COMMISSIONER": {
-          "current_total": 5,
-          "biden_total": 9,
+          "current_total": 7,
+          "biden_total": 11,
           "current_vacant": 1,
           "biden_vacant": 7,
           "net_change": -4
@@ -7216,17 +7216,17 @@
       }
     },
     "transportation": {
-      "biden_positions": 254,
-      "biden_term_union_positions": 375,
-      "current_positions": 280,
+      "biden_positions": 260,
+      "biden_term_union_positions": 381,
+      "current_positions": 286,
       "current_vacated": 88,
       "net_change": 26,
       "positions_in_dropped_orgs": 5,
       "positions_in_added_orgs": 4,
-      "vacancies_biden": 99,
-      "vacancies_current": 79,
-      "political_biden": 70,
-      "political_current": 98,
+      "vacancies_biden": 105,
+      "vacancies_current": 80,
+      "political_biden": 76,
+      "political_current": 104,
       "career_biden": 181,
       "career_current": 162,
       "organizations": {
@@ -7616,10 +7616,10 @@
           "net_change": 1
         },
         "IMMEDIATE OFFICE OF THE ADMINISTRATOR": {
-          "current_total": 7,
-          "biden_total": 12,
-          "current_vacant": 2,
-          "biden_vacant": 7,
+          "current_total": 13,
+          "biden_total": 18,
+          "current_vacant": 3,
+          "biden_vacant": 13,
           "net_change": -5
         },
         "MARITIME ADMINISTRATION": {

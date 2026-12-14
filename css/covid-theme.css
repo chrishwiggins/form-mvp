@@ -462,7 +462,7 @@ body.covid-theme {
     color: var(--accent);
 }
 
-/* REL.tgF.2 (PI (WashU) 2026-11-11): the footer sentence runs the full
+/* REL.tgF.2: the footer sentence runs the full
    width; it used to wrap at max-width 400px. */
 .covid-theme .footer-content > div {
     flex: 1;
@@ -679,7 +679,7 @@ body.covid-theme .preview-strip a:focus {
     color: var(--accent-yellow, #d4a017);
 }
 
-/* REL.drA.2: the header stays on screen. REL.tgF.1 (PI (WashU) 2026-11-11):
+/* REL.drA.2: the header stays on screen. REL.tgF.1:
    the top row with About Us and Our Methods stays too, so all three rows are
    frozen (before, the top row scrolled away). js/components/site-header.js
    measures the height. Left off on phones and on very short windows, where a

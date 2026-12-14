@@ -14,7 +14,7 @@
       "org_count": 991,
       "max_depth": 6,
       "fedscope_level": "agency_only",
-      "total_employees": 11252,
+      "total_employees": 11211,
       "status": "production",
       "notes": "v6: Added 10 FAM-sourced offices + CDP bureau (11 new nodes). Source: state_phase2_fam_review_fay_2026-02-20.xlsx",
       "sources": [
@@ -70,7 +70,7 @@
       "org_count": 797,
       "max_depth": 6,
       "fedscope_level": "agysub",
-      "total_employees": 447225,
+      "total_employees": 449243,
       "status": "production",
       "notes": "v5 (2026-10-04): same source rows as v4, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; restores 116 rows and moves 25 to their source parents ([internal note, not in this copy]). Source: dva_doge_ids_FC_v4.xlsx",
       "sources": [
@@ -119,7 +119,7 @@
       "org_count": 319,
       "max_depth": 6,
       "fedscope_level": "agysub",
-      "total_employees": 107516,
+      "total_employees": 108617,
       "status": "production",
       "notes": "v3: Added AGYSUB and USASpending codes. Source: doj_doge_ids_FC_v3.xlsx",
       "sources": [
@@ -158,7 +158,7 @@
       "org_count": 761,
       "max_depth": 6,
       "fedscope_level": "agysub",
-      "total_employees": 77496,
+      "total_employees": 74516,
       "status": "production",
       "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 39 offices to their source parents and restores 2 rows ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: dept_ag_doge_ids_FC_v1.xlsx",
       "sources": [
@@ -197,7 +197,7 @@
       "org_count": 269,
       "max_depth": 5,
       "fedscope_level": "agysub",
-      "total_employees": 41256,
+      "total_employees": 41457,
       "status": "production",
       "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 16 offices to their source parents and restores 3 rows ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: dept_commerce_doge_ids_FC_v1.xlsx",
       "sources": [
@@ -236,7 +236,7 @@
       "org_count": 924,
       "max_depth": 6,
       "fedscope_level": "agysub",
-      "total_employees": 72783,
+      "total_employees": 72841,
       "status": "production",
       "notes": "v14 (2026-10-06): same source rows as v13, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 31 offices to their source parents (9 FDA Office of Operations offices had hung under the HHS CIO's Office of Operations); sheet row 926 repeats row 925 (Program Support Center) and is recorded on that node ([internal note, not in this copy]). v13: rebuilt 2026-09-27 from dept_hhs_doge_ids_FC_v13.xlsx (project's private data repository, committed 2026-05-09), replacing v1, whose source had no row for NIH so NIH and 42 offices under it (plus 17 others) were silently dropped. One source typo corrected in the converter (NIDILRR, row 240). Regenerate: uv run python3 [internal script, not in this copy] hhs [private data repo]/dept_hhs_doge_ids_FC_v13.xlsx [internal data file, not in this copy] --as-of-date 2026-05-09 --supersedes hhs_hierarchy_v1.json",
       "sources": [
@@ -275,7 +275,7 @@
       "org_count": 343,
       "max_depth": 7,
       "fedscope_level": "agysub",
-      "total_employees": 2294,
+      "total_employees": 2335,
       "status": "production",
       "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path; restores 3 rows the old rule overwrote (the first of two Institute of Education Sciences rows and two of three White House Initiative rows) and moves none; sheet rows 6 and 7 name a parent no row has and stay out ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: education_doge_ids_FC_v1.xlsx",
       "sources": [
@@ -314,7 +314,7 @@
       "org_count": 1206,
       "max_depth": 10,
       "fedscope_level": "agysub",
-      "total_employees": 225574,
+      "total_employees": 226115,
       "status": "production",
       "notes": "v2 (2026-10-06): same source rows as v1, rebuilt with parents taken from the source's own hierarchy path instead of the shallowest same-named office; moves 92 offices to their source parents and restores 1 row ([internal note, not in this copy]). v1: Initial DOGE extract. FedScope crosswalk added Feb 5. Source: dhs_doge_ids_FC_v1.xlsx",
       "sources": [
@@ -353,7 +353,7 @@
       "org_count": 2079,
       "max_depth": 8,
       "fedscope_level": "agysub",
-      "total_employees": 680072,
+      "total_employees": 674692,
       "status": "staging",
       "notes": "v1: Full DOGE hierarchy with Army/Navy/Air Force under Secretary of Defense. Converted from RA xlsx delivery (2026-03-07). Supersedes v0 stub.",
       "sources": [
@@ -385,7 +385,7 @@
       "org_count": 11,
       "max_depth": 1,
       "fedscope_level": "agysub",
-      "total_employees": 83321,
+      "total_employees": 83500,
       "status": "staging",
       "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
       "sources": [
@@ -410,7 +410,7 @@
       "org_count": 22,
       "max_depth": 1,
       "fedscope_level": "agysub",
-      "total_employees": 11112,
+      "total_employees": 11287,
       "status": "staging",
       "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
       "sources": [
@@ -435,7 +435,7 @@
       "org_count": 3,
       "max_depth": 1,
       "fedscope_level": "agysub",
-      "total_employees": 13413,
+      "total_employees": 13457,
       "status": "staging",
       "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Only 2 AGYSUB codes (DOE + FERC). Full DOGE hierarchy pending.",
       "sources": [
@@ -460,7 +460,7 @@
       "org_count": 12,
       "max_depth": 1,
       "fedscope_level": "agysub",
-      "total_employees": 52791,
+      "total_employees": 52800,
       "status": "staging",
       "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
       "sources": [
@@ -485,7 +485,7 @@
       "org_count": 31,
       "max_depth": 1,
       "fedscope_level": "agysub",
-      "total_employees": 5841,
+      "total_employees": 5859,
       "status": "staging",
       "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Full DOGE hierarchy pending.",
       "sources": [
@@ -510,7 +510,7 @@
       "org_count": 2,
       "max_depth": 1,
       "fedscope_level": "agysub",
-      "total_employees": 229,
+      "total_employees": 231,
       "status": "staging",
       "notes": "v0: Stub from FedScope AGYSUB data (Sep 2024). Single AGYSUB code (AM00). Full DOGE hierarchy pending.",
       "sources": [
@@ -527,22 +527,22 @@
   },
   "default_agency": "state",
   "fedscope_totals": {
-    "ST": 11252,
-    "VA": 447225,
-    "DJ": 107516,
-    "AG": 77496,
-    "CM": 41256,
-    "HE": 72783,
-    "ED": 2294,
-    "HS": 225574,
-    "DD": 680072,
-    "TR": 83321,
-    "DL": 11112,
-    "DN": 13413,
-    "TD": 52791,
-    "HU": 5841,
-    "AM": 229,
-    "total": 1832175
+    "ST": 11211,
+    "VA": 449243,
+    "DJ": 108617,
+    "AG": 74516,
+    "CM": 41457,
+    "HE": 72841,
+    "ED": 2335,
+    "HS": 226115,
+    "DD": 674692,
+    "TR": 83500,
+    "DL": 11287,
+    "DN": 13457,
+    "TD": 52800,
+    "HU": 5859,
+    "AM": 231,
+    "total": 1828161
   },
-  "fedscope_totals_source": "employment_202608_1.txt (snapshot 2026-08); Defense = DD + AR + NV + AF; synced by [internal script, not in this copy]"
+  "fedscope_totals_source": "employment_202610_1.txt (snapshot 2026-10); Defense = DD + AR + NV + AF; synced by [internal script, not in this copy]"
 }

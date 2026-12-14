@@ -46,7 +46,7 @@
         <section class="hero">
             <div class="container">
                 <h1 id="plum-page-title">How Political and Career Appointee Positions Have Changed</h1>
-                <p id="plum-definition" style="max-width: none; margin-top: 8px; margin-bottom: 0;">Political and career appointee positions are senior policy-influencing positions that are directly selected by the President of the United States. They represent management positions across the federal government. Data on this page sourced from the Office of Personnel Management and the Plum Book.</p>
+                <p id="plum-definition" style="max-width: none; margin-top: 8px; margin-bottom: 0;">Political and career appointee positions are senior policy-influencing positions. Some are filled by the President or by other political appointees; others are held by career senior executives. They represent management positions across the federal government. Data on this page sourced from the Office of Personnel Management and the Plum Book.</p>
                 <div style="margin-top: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
                     <label for="plum-agency-select" style="font-size: 14px; font-weight: 600;">Agency:</label>
                     <select id="plum-agency-select" aria-label="Choose an agency" style="font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 6px; border: 2px solid #fff; background: #fff; color: #1a1a1a; min-width: 260px; box-shadow: 0 1px 4px rgba(0,0,0,0.25);"></select>
@@ -111,7 +111,7 @@
         </section>
 
         <section class="content-section">
-            <h2 id="changes-heading" style="font-size: 20px; font-weight: 700; margin-bottom: 16px;">Position Changes: Jan 2025 vs. Jul 2026</h2>
+            <h2 id="changes-heading" style="font-size: 20px; font-weight: 700; margin-bottom: 16px;">Position Changes: Jan 2025 vs. Sep 2026</h2>
             <p style="font-size: 13px; color: #64748b; margin-bottom: 16px;">
                 Net change in designated positions per bureau, between the two selected time points.
                 Bureaus with no change in either are omitted.
@@ -119,8 +119,8 @@
             <div id="plum-time-toggle" style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
                 <span style="font-size: 14px; font-weight: 600; color: #374151;">Compare:</span>
                 <div style="display: inline-flex; gap: 2px; background: #f3f4f6; border-radius: 6px; padding: 2px;">
-                    <button type="button" class="plum-cmp-btn" data-from="biden" data-to="current">Jan 2025 vs Jul 2026</button>
-                    <button type="button" class="plum-cmp-btn" data-from="s2025" data-to="current">Jul 2025 vs Jul 2026</button>
+                    <button type="button" class="plum-cmp-btn" data-from="biden" data-to="current">Jan 2025 vs Sep 2026</button>
+                    <button type="button" class="plum-cmp-btn" data-from="s2025" data-to="current">Jul 2025 vs Sep 2026</button>
                     <button type="button" class="plum-cmp-btn" data-from="biden" data-to="s2025">Jan 2025 vs Jul 2025</button>
                 </div>
             </div>
@@ -176,7 +176,7 @@
             <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 8px;">Source</h3>
             <p style="font-size: 13px; color: #475569; line-height: 1.6;">
                 OPM Executive &amp; Schedule C System (ESCS) API, current data as retrieved September 29, 2026.
-                Counting rule (revised August 26, 2026): OPM's export carries one row per incumbency, everyone who held a position during the administration, so every figure here counts unique positions (bureau plus title), each resolved as Filled (a current incumbent), Vacant (listed vacant), or vacated (every incumbent gone and no vacancy listed). OPM requires agencies to list vacant positions, so a vacated position is not a currently listed one and is left out of the totals; across the 24 CFO Act agencies the September 29, 2026 export has 2,288 of them, 1,416 (62 percent) Schedule C (which ceases to exist when vacated) and the rest of unestablished cause. Earlier versions of this page counted rows, which overstated the current side by 62 percent relative to unique positions (71 percent relative to listed positions). Jan 2025 baseline: derived from OPM's Biden-administration PLUM archive under the same rule, positions with an incumbent at the end of the term plus listed vacancies; the archive's full-term union (every position that existed at any point in 2021-2025) is larger and is kept in the data file for reference. Since the 2025 change of administration OPM lists the Office of the Secretary of Defense as the Office of the Secretary of War; both names count toward Defense, and Defense bureaus are shown under their Defense-era names so the two snapshots line up bureau by bureau.
+                Counting rule (revised August 26, 2026): OPM's export carries one row per incumbency, everyone who held a position during the administration, so every figure here counts unique positions (bureau plus title), each resolved as Filled (a current incumbent), Vacant (listed vacant), or vacated (every incumbent gone and no vacancy listed). OPM requires agencies to list vacant positions, so a vacated position is not a currently listed one and is left out of the totals; across the 24 CFO Act agencies the September 29, 2026 export has 2,288 of them, 1,416 (62 percent) Schedule C (which ceases to exist when vacated) and the rest of unestablished cause. Earlier versions of this page counted rows, which overstated the current side by 62 percent relative to unique positions (71 percent relative to listed positions). Jan 2025 baseline: derived from OPM's Biden-administration PLUM archive under the same rule, positions with an incumbent at the end of the term plus listed vacancies; the archive's full-term union (every position that existed at any point in 2021-2025) is larger and is kept in the data file for reference. Seven titles cover several jobs each, such as Transportation's "Administrator" (seven jobs) and the Parole Commission's "Parole Commissioner" (four). Since December 8, 2026 each of those jobs is counted separately in all three snapshots; before that, each title counted as one job. Since the 2025 change of administration OPM lists the Office of the Secretary of Defense as the Office of the Secretary of War; both names count toward Defense, and Defense bureaus are shown under their Defense-era names so the two snapshots line up bureau by bureau.
                 Position types: PAS = Presidential, Senate-confirmed; PA = Presidential, no Senate;
                 CA = Career SES; NA = Non-career SES; SC = Schedule C; TA = Term Appointment.
             </p>

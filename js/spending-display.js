@@ -120,13 +120,11 @@ function renderSpendingCards(container, data, measure) {
     const provenanceContainer = document.getElementById('spending-provenance-container');
     if (provenanceContainer && window.ProvenanceBadge) {
         const fetchedDate = new Date(data.fetched_at);
-        const daysSinceCollection = Math.floor((new Date() - fetchedDate) / (1000 * 60 * 60 * 24));
 
         // Enhanced badge with Phase 1 features
         window.ProvenanceBadge.createUSASpendingBadge(provenanceContainer, {
             collectedAt: data.fetched_at,
             fiscalYear: '2025',
-            temporalHealth: daysSinceCollection <= 7 ? 'high' : daysSinceCollection <= 30 ? 'medium' : 'caution',
             notes: `Budget data for ${sortedAgencies.length} agencies. Last refresh: ${fetchedDate.toLocaleDateString()}`,
             conflicts: [] // No conflicts for single-source display
         });

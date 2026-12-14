@@ -52,7 +52,7 @@
         return fmt(n);
     }
 
-    // REL.6 (PI (WashU) 2026-07-22): the top summary boxes now show the governmentwide
+    // REL.6: the top summary boxes now show the governmentwide
     // Current-month OPM headcount level change (the same cut Federal Overview shows), NOT
     // the stale GAO Jan-Jun 2025 flow. Sourced from data/employment_baseline.json so
     // this page and Federal Overview report identical governmentwide totals. The GAO
@@ -76,7 +76,7 @@
     // is the OPM headcount-delta chart that was kept.)
 
     // REL.6/REL.7 (2026-07-22): the current-month companion to the GAO net-change
-    // chart. This is a HEADCOUNT DELTA (employment level Jan 2025 vs August 2026),
+    // chart. This is a HEADCOUNT DELTA (employment level Jan 2025 vs October 2026),
     // a different measure than GAO's six-month hires-minus-separations flow, so
     // it is drawn as its own chart with its own labels rather than replacing the
     // GAO one. Source: data/fedscope_changes.json (FORM-computed from OPM FedScope
@@ -174,7 +174,7 @@
                                     afterLabel: function (ctx) {
                                         if (ctx.datasetIndex !== 0) return undefined;
                                         var a = rows[ctx.dataIndex];
-                                        var lines = ['Jan 2025: ' + fmt(a.base) + ' | August 2026: ' + fmt(a.cur)];
+                                        var lines = ['Jan 2025: ' + fmt(a.base) + ' | October 2026: ' + fmt(a.cur)];
                                         // Defense is four FedScope agencies (DD, AR, NV, AF);
                                         // list them so the combined figure is inspectable.
                                         if (a.components) {
@@ -522,7 +522,7 @@
                             <div style="font-weight: 600;">${fmt(agency.separations)} (${separationRate}%)</div>
                         </div>
                         <div>
-                            <div style="color: #6b7280; margin-bottom: 2px;">Hires</div>
+                            <div style="color: #6b7280; margin-bottom: 2px;">Hires and Transfers In</div>
                             <div style="font-weight: 600;">${fmt(agency.hires)} ${hireRate == null ? '' : '(' + hireRate + '%)'}</div>
                         </div>
                         <div>

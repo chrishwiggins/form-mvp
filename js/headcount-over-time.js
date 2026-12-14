@@ -24,6 +24,11 @@
  *   - The x axis is linear in time (year + month/12), not a category axis, so
  *     the quarterly stretch before 2011 is spaced honestly against the monthly
  *     stretch after it. Chart.js has no date adapter loaded on this page.
+ *   - Months OPM itself calls incomplete (data/headcount_monthly.json
+ *     incomplete_months, copied by the builder from the hand-kept
+ *     [internal data file, not in this copy]) get a hollow orange dot and one
+ *     sentence in the source line, on the sum of all agencies and on any
+ *     agency the entry names (with its subagencies).
  *
  * Classic script (no build step, no inline handlers: CSP). Pure helpers are
  * exposed on window.HeadcountOverTime for the unit tests.
@@ -102,11 +107,33 @@
         return { label: titleCase(a.name), values: a.total.slice() };
     }
 
-    /** [{x, y}] points; null y stays null so Chart.js draws a gap. */
-    function toPoints(months, values) {
+    /**
+     * [{x, y}] points; null y stays null so Chart.js draws a gap. A month in
+     * the optional incompleteMonths list carries incomplete: true.
+     */
+    function toPoints(months, values, incompleteMonths) {
+        var bad = incompleteMonths || [];
         return months.map(function (m, i) {
             var v = values[i];
-            return { x: monthToX(m), y: (v === null || v === undefined) ? null : v, month: m };
+            var p = { x: monthToX(m), y: (v === null || v === undefined) ? null : v, month: m };
+            if (bad.indexOf(m) !== -1) p.incomplete = true;
+            return p;
+        });
+    }
+
+    /**
+     * Incomplete-month entries that touch the selected line: every entry for
+     * the sum (when one of its agencies is in the sum), else the entries that
+     * name the selected agency.
+     */
+    function incompleteFor(data, agency, tracked) {
+        var list = (data && data.incomplete_months) || [];
+        return list.filter(function (e) {
+            var codes = e.agencies || [];
+            if (!agency || agency === ALL) {
+                return codes.some(function (c) { return (tracked || []).indexOf(c) !== -1; });
+            }
+            return codes.indexOf(agency) !== -1;
         });
     }
 
@@ -158,8 +185,8 @@
             + formatMonth(data.months[data.months.length - 1]) + '.';
     }
 
-    /** Plain-words source line under the chart. */
-    function sourceLine(months) {
+    /** Plain-words source line under the chart; notes are appended as given. */
+    function sourceLine(months, notes) {
         if (!months || !months.length) return '';
         var first = formatMonth(months[0]);
         var last = formatMonth(months[months.length - 1]);
@@ -175,13 +202,14 @@
                 + ' on paid leave, until they separated, most on September 30, 2025, so their departures'
                 + ' appear as one large drop in October 2025.';
         }
+        (notes || []).forEach(function (n) { line += ' ' + n; });
         return line;
     }
 
     var api = {
         ALL: ALL, monthToX: monthToX, formatMonth: formatMonth, sumSeries: sumSeries,
         lastValue: lastValue, selectSeries: selectSeries, toPoints: toPoints,
-        rankedOptions: rankedOptions, sourceLine: sourceLine,
+        rankedOptions: rankedOptions, sourceLine: sourceLine, incompleteFor: incompleteFor,
         cfoFedscopeCodes: cfoFedscopeCodes, orderedOptions: orderedOptions, usaidNote: usaidNote
     };
     root.HeadcountOverTime = api;
@@ -240,7 +268,8 @@
 
     function render(agency, sub) {
         var picked = selectSeries(data, agency, sub, trackedCodes(), titleCase, GROUP_NOUN);
-        var points = toPoints(data.months, picked.values);
+        var bad = incompleteFor(data, agency, trackedCodes()).map(function (e) { return e.month; });
+        var points = toPoints(data.months, picked.values, bad);
         var canvas = document.getElementById('headcount-over-time-chart');
         if (!canvas || typeof Chart === 'undefined') return;
         var fmt = root.formatAxisThousands || function (v) { return v; };
@@ -262,9 +291,17 @@
                     borderColor: '#2e5a87',
                     backgroundColor: '#2e5a87',
                     borderWidth: 2,
-                    pointRadius: 0,
-                    pointHoverRadius: 4,
+                    // Incomplete months: hollow orange dot (read per point, so it
+                    // follows the selection through chart.update()).
+                    pointRadius: function (c) { return c.raw && c.raw.incomplete ? 5 : 0; },
+                    pointHoverRadius: function (c) { return c.raw && c.raw.incomplete ? 6 : 4; },
+                    pointBorderWidth: function (c) { return c.raw && c.raw.incomplete ? 2 : 1; },
+                    pointBorderColor: function (c) { return c.raw && c.raw.incomplete ? '#b45309' : '#2e5a87'; },
+                    pointBackgroundColor: function (c) { return c.raw && c.raw.incomplete ? '#ffffff' : '#2e5a87'; },
                     spanGaps: false,
+                    // September 2026 sits a few pixels from the right edge; let
+                    // its dot draw past the plot area instead of being cut in half.
+                    clip: 8,
                     tension: 0
                 }]
             },
@@ -272,6 +309,8 @@
                 responsive: true,
                 maintainAspectRatio: false,
                 parsing: false,
+                // Room for the incomplete-month dot near the right edge of the canvas.
+                layout: { padding: { right: 10 } },
                 interaction: { mode: 'nearest', axis: 'x', intersect: false },
                 plugins: {
                     legend: { display: false },
@@ -279,7 +318,8 @@
                         callbacks: {
                             title: function (items) { return items.length ? formatMonth(items[0].raw.month) : ''; },
                             label: function (ctx) {
-                                return ctx.dataset.label + ': ' + ctx.parsed.y.toLocaleString() + ' employees';
+                                return ctx.dataset.label + ': ' + ctx.parsed.y.toLocaleString() + ' employees'
+                                    + (ctx.raw && ctx.raw.incomplete ? ' (incomplete month, see note below)' : '');
                             }
                         }
                     }
@@ -318,7 +358,8 @@
     function showSource(agency) {
         var src = document.getElementById('headcount-over-time-source');
         if (!src) return;
-        src.textContent = sourceLine(data.months) + (agency === 'AM' ? usaidNote(data) : '');
+        var notes = incompleteFor(data, agency, trackedCodes()).map(function (e) { return e.note; });
+        src.textContent = sourceLine(data.months, notes) + (agency === 'AM' ? usaidNote(data) : '');
     }
 
     async function init() {

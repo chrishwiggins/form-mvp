@@ -1,15 +1,15 @@
 {
   "version": "1.0.0",
-  "created": "2026-11-04T11:23:52.150658",
-  "source": "FORM-computed from OPM FedScope record-level cubes (2025-01 to 2026-08)",
+  "created": "2026-12-02T22:37:12.580882",
+  "source": "FORM-computed from OPM FedScope record-level cubes (2025-01 to 2026-10)",
   "periods": [
     "2025-01",
-    "2026-08"
+    "2026-10"
   ],
   "scope": "all_agencies",
-  "description": "Top 15 occupational series by magnitude of headcount change, federal-wide (all agencies), 2025-01 to 2026-08.",
+  "description": "Top 15 occupational series by magnitude of headcount change, federal-wide (all agencies), 2025-01 to 2026-10.",
   "baseline_total": 2304585,
-  "current_total": 2024832,
+  "current_total": 2020602,
   "top_n": 15,
   "top_changes": [
     {
@@ -18,9 +18,9 @@
       "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
       "category": "ADMINISTRATIVE",
       "baseline": 112587,
-      "current": 87202,
-      "change": -25385,
-      "pct": -22.5,
+      "current": 87003,
+      "change": -25584,
+      "pct": -22.7,
       "rank": 1
     },
     {
@@ -29,9 +29,9 @@
       "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
       "category": "ADMINISTRATIVE",
       "baseline": 98358,
-      "current": 77250,
-      "change": -21108,
-      "pct": -21.5,
+      "current": 76850,
+      "change": -21508,
+      "pct": -21.9,
       "rank": 2
     },
     {
@@ -40,9 +40,9 @@
       "family": "INFORMATION TECHNOLOGY GROUP",
       "category": "ADMINISTRATIVE",
       "baseline": 101968,
-      "current": 84652,
-      "change": -17316,
-      "pct": -17.0,
+      "current": 84720,
+      "change": -17248,
+      "pct": -16.9,
       "rank": 3
     },
     {
@@ -51,9 +51,9 @@
       "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
       "category": "CLERICAL",
       "baseline": 46689,
-      "current": 35678,
-      "change": -11011,
-      "pct": -23.6,
+      "current": 35021,
+      "change": -11668,
+      "pct": -25.0,
       "rank": 4
     },
     {
@@ -62,20 +62,20 @@
       "family": "LEGAL AND KINDRED GROUP",
       "category": "TECHNICAL",
       "baseline": 37449,
-      "current": 29418,
-      "change": -8031,
-      "pct": -21.4,
+      "current": 29479,
+      "change": -7970,
+      "pct": -21.3,
       "rank": 5
     },
     {
-      "occ_code": "0456",
-      "title": "WILDLAND FIRE MANAGEMENT",
-      "family": "BIOLOGICAL SCIENCES GROUP",
-      "category": "TECHNICAL",
-      "baseline": 1627,
-      "current": 9657,
-      "change": 8030,
-      "pct": 493.5,
+      "occ_code": "0201",
+      "title": "HUMAN RESOURCES MANAGEMENT",
+      "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+      "category": "ADMINISTRATIVE",
+      "baseline": 42620,
+      "current": 34928,
+      "change": -7692,
+      "pct": -18.0,
       "rank": 6
     },
     {
@@ -84,21 +84,10 @@
       "family": "LEGAL AND KINDRED GROUP",
       "category": "PROFESSIONAL",
       "baseline": 44330,
-      "current": 36574,
-      "change": -7756,
-      "pct": -17.5,
+      "current": 36795,
+      "change": -7535,
+      "pct": -17.0,
       "rank": 7
-    },
-    {
-      "occ_code": "0201",
-      "title": "HUMAN RESOURCES MANAGEMENT",
-      "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-      "category": "ADMINISTRATIVE",
-      "baseline": 42620,
-      "current": 35208,
-      "change": -7412,
-      "pct": -17.4,
-      "rank": 8
     },
     {
       "occ_code": "1102",
@@ -106,10 +95,10 @@
       "family": "BUSINESS AND INDUSTRY GROUP",
       "category": "PROFESSIONAL",
       "baseline": 44563,
-      "current": 37316,
-      "change": -7247,
-      "pct": -16.3,
-      "rank": 9
+      "current": 37206,
+      "change": -7357,
+      "pct": -16.5,
+      "rank": 8
     },
     {
       "occ_code": "1101",
@@ -117,10 +106,10 @@
       "family": "BUSINESS AND INDUSTRY GROUP",
       "category": "CLERICAL",
       "baseline": 33470,
-      "current": 26431,
-      "change": -7039,
-      "pct": -21.0,
-      "rank": 10
+      "current": 26342,
+      "change": -7128,
+      "pct": -21.3,
+      "rank": 9
     },
     {
       "occ_code": "1802",
@@ -128,9 +117,20 @@
       "family": "INVESTIGATION GROUP",
       "category": "CLERICAL",
       "baseline": 59018,
-      "current": 53054,
-      "change": -5964,
-      "pct": -10.1,
+      "current": 52564,
+      "change": -6454,
+      "pct": -10.9,
+      "rank": 10
+    },
+    {
+      "occ_code": "0456",
+      "title": "WILDLAND FIRE MANAGEMENT",
+      "family": "BIOLOGICAL SCIENCES GROUP",
+      "category": "TECHNICAL",
+      "baseline": 1627,
+      "current": 7259,
+      "change": 5632,
+      "pct": 346.2,
       "rank": 11
     },
     {
@@ -139,9 +139,9 @@
       "family": "ACCOUNTING AND BUDGET GROUP",
       "category": "ADMINISTRATIVE",
       "baseline": 33015,
-      "current": 27835,
-      "change": -5180,
-      "pct": -15.7,
+      "current": 27966,
+      "change": -5049,
+      "pct": -15.3,
       "rank": 12
     },
     {
@@ -150,10 +150,21 @@
       "family": "BIOLOGICAL SCIENCES GROUP",
       "category": "PROFESSIONAL",
       "baseline": 28612,
-      "current": 23692,
-      "change": -4920,
-      "pct": -17.2,
+      "current": 23627,
+      "change": -4985,
+      "pct": -17.4,
       "rank": 13
+    },
+    {
+      "occ_code": "1896",
+      "title": "BORDER PATROL ENFORCEMENT SERIES",
+      "family": "INVESTIGATION GROUP",
+      "category": "OTHER WHITE COLLAR",
+      "baseline": 19156,
+      "current": 23183,
+      "change": 4027,
+      "pct": 21.0,
+      "rank": 14
     },
     {
       "occ_code": "0592",
@@ -161,20 +172,9 @@
       "family": "ACCOUNTING AND BUDGET GROUP",
       "category": "CLERICAL",
       "baseline": 15152,
-      "current": 10640,
-      "change": -4512,
-      "pct": -29.8,
-      "rank": 14
-    },
-    {
-      "occ_code": "0801",
-      "title": "GENERAL ENGINEERING",
-      "family": "ENGINEERING AND ARCHITECTURE GROUP",
-      "category": "PROFESSIONAL",
-      "baseline": 34745,
-      "current": 30255,
-      "change": -4490,
-      "pct": -12.9,
+      "current": 11189,
+      "change": -3963,
+      "pct": -26.2,
       "rank": 15
     }
   ]

@@ -14,7 +14,7 @@ agency belongs to the agency field, so read it from there:
     own DTagy.txt dimension table maps every AGYSUB to its AGY. A record whose
     AGYSUB is missing from DTagy.txt is an error, never a prefix guess.
 
-Self-test: uv run python3 -m unittest tests/python/test_fedscope_agency.py -v
+Self-test: in the full repository.
 """
 
 from __future__ import annotations

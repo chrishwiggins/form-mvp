@@ -52,6 +52,7 @@ import json
 import re
 import time
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -103,7 +104,7 @@ def resolve_name(name):
         {
             "filters": {
                 "keywords": [name],
-                "time_period": [{"start_date": "2007-10-01", "end_date": "2025-09-30"}],
+                "time_period": [{"start_date": "2007-10-01", "end_date": date.today().isoformat()}],
             },
             "limit": 15,
         },

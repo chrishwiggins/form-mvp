@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "created": "2026-10-04T08:37:22.609832",
+  "created": "2026-12-08T12:11:00.718210",
   "source": "OPM Plum Book (ESCS API), position-level detail from the cached export data/source/plum_book_current.csv (same pull as plum_book_current.json). Position TITLES + appointment type + filled/vacant status only; incumbent person names are excluded (PII). Regenerate: uv run python3 scripts/build_plum_positions_by_org.py",
   "as_of": "2026-09-29",
   "agency_set": "The 24 CFO Act agencies (31 U.S.C. 901(b)); agency keys and the ESCS agency names that roll up to each come from data/cfo_act_agencies.json (plum_names). Agencies outside the 24, and agency inspector-general offices (separate ESCS agencies), are not counted. Extended from 15 agencies to the 24 on 2026-10-04 (plan [internal note, not in this copy], batch B3); the 15 already shown are unchanged ([internal script, not in this copy]).",
@@ -17416,8 +17416,8 @@
         ]
       },
       "FOREIGN CLAIMS SETTLEMENT COMMISSION": {
-        "total": 2,
-        "filled": 1,
+        "total": 3,
+        "filled": 2,
         "vacant": 1,
         "vacated": 0,
         "positions": [
@@ -17425,6 +17425,11 @@
             "title": "CHAIRMAN",
             "type": "PAS",
             "status": "Vacant"
+          },
+          {
+            "title": "FOREIGN CLAIMS SETTLEMENT COMMISSION MEMBER",
+            "type": "PAS",
+            "status": "Filled"
           },
           {
             "title": "FOREIGN CLAIMS SETTLEMENT COMMISSION MEMBER",
@@ -18847,13 +18852,28 @@
         ]
       },
       "UNITED STATES PAROLE COMMISSION": {
-        "total": 2,
+        "total": 5,
         "filled": 1,
-        "vacant": 1,
+        "vacant": 4,
         "vacated": 0,
         "positions": [
           {
             "title": "CHAIRMAN",
+            "type": "PAS",
+            "status": "Vacant"
+          },
+          {
+            "title": "PAROLE COMMISSIONER",
+            "type": "PAS",
+            "status": "Vacant"
+          },
+          {
+            "title": "PAROLE COMMISSIONER",
+            "type": "PAS",
+            "status": "Vacant"
+          },
+          {
+            "title": "PAROLE COMMISSIONER",
             "type": "PAS",
             "status": "Vacant"
           },
@@ -23666,8 +23686,8 @@
         ]
       },
       "OFFICE OF THE GENERAL COUNSEL": {
-        "total": 24,
-        "filled": 20,
+        "total": 26,
+        "filled": 22,
         "vacant": 4,
         "vacated": 6,
         "positions": [
@@ -23744,6 +23764,16 @@
           {
             "title": "DIRECT REPORT PROGRAM MANAGERS DEPUTY GENERAL COUNSEL",
             "type": "NA",
+            "status": "Filled"
+          },
+          {
+            "title": "GENERAL COUNSEL",
+            "type": "PAS",
+            "status": "Filled"
+          },
+          {
+            "title": "GENERAL COUNSEL",
+            "type": "PAS",
             "status": "Filled"
           },
           {
@@ -26541,8 +26571,8 @@
         ]
       },
       "OFFICE OF THE DIRECTOR OF ADMINISTRATION AND MANAGEMENT": {
-        "total": 9,
-        "filled": 7,
+        "total": 10,
+        "filled": 8,
         "vacant": 2,
         "vacated": 3,
         "positions": [
@@ -26579,6 +26609,11 @@
           {
             "title": "DIRECTOR, ORGANIZATIONAL AND MANAGEMENT POLICY",
             "type": "CA",
+            "status": "Filled"
+          },
+          {
+            "title": "MILITARY COMMISSION APPELLATE JUDGE",
+            "type": "PAS",
             "status": "Filled"
           },
           {
@@ -27474,11 +27509,26 @@
         ]
       },
       "UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES": {
-        "total": 4,
-        "filled": 4,
+        "total": 7,
+        "filled": 7,
         "vacant": 0,
         "vacated": 0,
         "positions": [
+          {
+            "title": "ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES",
+            "type": "PAS",
+            "status": "Filled"
+          },
+          {
+            "title": "ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES",
+            "type": "PAS",
+            "status": "Filled"
+          },
+          {
+            "title": "ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES",
+            "type": "PAS",
+            "status": "Filled"
+          },
           {
             "title": "ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES",
             "type": "PAS",
@@ -32155,11 +32205,16 @@
         ]
       },
       "IMMEDIATE OFFICE OF THE ADMINISTRATOR": {
-        "total": 7,
-        "filled": 5,
-        "vacant": 2,
+        "total": 13,
+        "filled": 10,
+        "vacant": 3,
         "vacated": 1,
         "positions": [
+          {
+            "title": "ADMINISTRATOR",
+            "type": "PAS",
+            "status": "Vacant"
+          },
           {
             "title": "ASSOCIATE ADMINISTRATOR FOR GOVERNMENTAL AND PUBLIC AFFAIRS",
             "type": "NA",
@@ -32169,6 +32224,31 @@
             "title": "SENIOR ADVISOR",
             "type": "NA",
             "status": "Vacant"
+          },
+          {
+            "title": "ADMINISTRATOR",
+            "type": "PAS",
+            "status": "Filled"
+          },
+          {
+            "title": "ADMINISTRATOR",
+            "type": "PAS",
+            "status": "Filled"
+          },
+          {
+            "title": "ADMINISTRATOR",
+            "type": "PAS",
+            "status": "Filled"
+          },
+          {
+            "title": "ADMINISTRATOR",
+            "type": "PA",
+            "status": "Filled"
+          },
+          {
+            "title": "ADMINISTRATOR",
+            "type": "PAS",
+            "status": "Filled"
           },
           {
             "title": "ADMINISTRATOR",
@@ -41126,8 +41206,8 @@
         "positions": []
       },
       "OFFICE OF THE COMMISSIONER": {
-        "total": 5,
-        "filled": 4,
+        "total": 7,
+        "filled": 6,
         "vacant": 1,
         "vacated": 5,
         "positions": [
@@ -41149,6 +41229,16 @@
           {
             "title": "HEAD OF INTERNAL CONSULTING AND PROGRAM MANAGEMENT",
             "type": "NA",
+            "status": "Filled"
+          },
+          {
+            "title": "MEMBER, SOCIAL SECURITY ADVISORY BOARD",
+            "type": "XS",
+            "status": "Filled"
+          },
+          {
+            "title": "MEMBER, SOCIAL SECURITY ADVISORY BOARD",
+            "type": "XS",
             "status": "Filled"
           },
           {

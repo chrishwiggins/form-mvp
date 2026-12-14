@@ -57,14 +57,17 @@ function updateChart() {
 function createCategoryChart(ctx) {
     const chartData = {
         labels: federalData.categories.map(c => truncateName(c.name, 30)),
-        values: federalData.categories.map(c => Math.abs(c.total_change))
+        // Signed change, so a category that grew plots above zero in blue
+        // instead of as a red "reduction" (outside review, 2026-12-13).
+        values: federalData.categories.map(c => c.total_change)
     };
+    const isCut = federalData.categories.map(c => c.total_change < 0);
 
     const builder = new ChartBuilder(ctx.id);
     return builder.barChart(chartData, {
-        label: 'Total Workforce Reduction',
-        color: 'rgba(227, 28, 61, 0.7)',  // NSF Red
-        borderColor: 'rgba(227, 28, 61, 1)',
+        label: 'Workforce change since January 2025',
+        color: isCut.map(cut => cut ? 'rgba(227, 28, 61, 0.7)' : 'rgba(0, 113, 188, 0.7)'),
+        borderColor: isCut.map(cut => cut ? 'rgba(227, 28, 61, 1)' : 'rgba(0, 113, 188, 1)'),
         formatY: formatNumber,
         maxRotation: 45,
         title: '',  // No title needed - shown in page header
@@ -72,7 +75,7 @@ function createCategoryChart(ctx) {
             const idx = context.dataIndex;
             const category = federalData.categories[idx];
             return [
-                `Reduction: ${formatNumber(category.total_change)}`,
+                `Change: ${formatNumber(category.total_change)}`,
                 `Agencies: ${category.agencies}`,
                 `Percent: ${formatPercentage(category.percent_change / 100)}`,
                 `Jan 2025: ${formatNumber(category.total_jan_2025)}`,
@@ -284,7 +287,7 @@ function createTopCutsChart(ctx, n) {
  */
 function createOverviewChart(ctx) {
     // Show top 20 agencies by workforce size
-    const agencies = federalData.filteredAgencies
+    const agencies = federalData.filteredAgencies.slice()
         .sort((a, b) => b.jan_2025 - a.jan_2025)
         .slice(0, 20);
 

@@ -186,7 +186,7 @@
                         borderRadius: 3
                     },
                     {
-                        label: 'Current (Jul 2026)',
+                        label: 'Current (Sep 2026)',
                         data: currentCounts,
                         backgroundColor: '#1e40af',
                         borderRadius: 3
@@ -513,7 +513,7 @@
         return out;
     }
 
-    // Exposed for tests (tests/unit/frontend/plum-scatter-labels.test.js).
+    // Exposed for tests.
     window.PlumScatterLabels = { place: placeScatterLabels };
 
     // Initialize when DOM is ready

@@ -1,31 +1,12 @@
 /**
- * TSC Citation Manager
+ * Citation Manager
  *
- * Provides academic-quality citation generation for all data sources
- * with persistent URLs and multiple citation formats.
- *
- * Integrates with ProvenanceVault for persistent archival references.
+ * Builds the citations behind "Cite this source" on the Sources page, and the
+ * citation dialog used by the assessment page.
  */
 
 class CitationManager {
-    constructor(config = {}) {
-        this.config = {
-            baseUrl: config.baseUrl || 'https://form-research.org',
-            persistentDomain: config.persistentDomain || 'https://form-research.org/cite',
-            defaultStyle: config.defaultStyle || 'apa',
-
-            // Citation formats supported
-            supportedFormats: ['apa', 'chicago', 'mla', 'bibtex', 'ris'],
-
-            // Organization name for citations
-            organization: config.organization || 'FORM',
-            organizationFull: config.organizationFull || 'Transparent Spending Coalition Platform',
-
-            ...config
-        };
-
-        this.vault = window.TSCVault || null;
-
+    constructor() {
         // Legacy assessment citation properties
         this.citations = [];
         this.currentFieldId = null;
@@ -33,185 +14,53 @@ class CitationManager {
     }
 
     /**
-     * Generate citation for any data source
+     * Cite a source itself, not FORM's copy of it: its own title and address,
+     * and the day the reader cites it. Sources here are living web pages and
+     * databases with no single publication date, so none is given.
+     *
+     * data: { title, url, id }
      */
-    generateCitation(data, style = this.config.defaultStyle) {
-        const citation = {
-            id: this.generateCitationId(data),
-            timestamp: new Date().toISOString(),
-            persistentUrl: this.generatePersistentUrl(data),
-            style: style,
-            formatted: this.formatCitation(data, style),
-            metadata: this.extractMetadata(data)
-        };
-
-        return citation;
+    generateCitation(data, style = 'apa', today = new Date()) {
+        return { style, formatted: this.formatCitation(data, style, today) };
     }
 
-    /**
-     * Generate persistent citation ID
-     */
-    generateCitationId(data) {
-        const components = [
-            data.source || 'unknown',
-            data.fiscalYear || new Date().getFullYear(),
-            data.agency || 'federal'
-        ];
+    formatCitation({ title, url, id }, style, today) {
+        const year = today.getFullYear();
+        const month = String(today.getMonth() + 1).padStart(2, '0');
+        const day = String(today.getDate()).padStart(2, '0');
+        const longDate = today.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+        // MLA shortens every month except May, June and July
+        const mlaMonth = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'][today.getMonth()];
 
-        return components.join('-').toLowerCase().replace(/[^a-z0-9-]/g, '');
-    }
-
-    /**
-     * Generate persistent URL for citation
-     */
-    generatePersistentUrl(data) {
-        const citationId = this.generateCitationId(data);
-        const shortHash = data.vaultHash ? data.vaultHash.substring(0, 12) : '';
-
-        if (shortHash) {
-            return `${this.config.persistentDomain}/v2.1-${shortHash}`;
-        }
-
-        return `${this.config.persistentDomain}/${citationId}`;
-    }
-
-    /**
-     * Extract citation metadata from data source
-     */
-    extractMetadata(data) {
-        return {
-            title: data.title || `${data.source || 'Federal'} Analysis`,
-            source: data.source || 'Unknown Source',
-            sourceOriginalUrl: data.url || data.sourceUrl || null,
-            collectedAt: data.collectedAt || data.timestamp || new Date().toISOString(),
-            fiscalYear: data.fiscalYear || new Date().getFullYear(),
-            agency: data.agency || null,
-            dataType: data.type || 'analysis',
-            methodology: data.methodology || null,
-            confidence: data.confidence || null,
-            lastUpdated: data.lastUpdated || data.collectedAt || new Date().toISOString()
-        };
-    }
-
-    /**
-     * Format citation in specified academic style
-     */
-    formatCitation(data, style) {
-        const metadata = this.extractMetadata(data);
-        const date = new Date(metadata.collectedAt);
-        const persistentUrl = this.generatePersistentUrl(data);
-
-        switch (style.toLowerCase()) {
-            case 'apa':
-                return this.formatAPA(metadata, date, persistentUrl, data);
-
+        switch (style) {
             case 'chicago':
-                return this.formatChicago(metadata, date, persistentUrl);
-
+                return `"${title}." Accessed ${longDate}. ${url}.`;
             case 'mla':
-                return this.formatMLA(metadata, date, persistentUrl);
-
+                return `"${title}." ${url}. Accessed ${today.getDate()} ${mlaMonth} ${year}.`;
             case 'bibtex':
-                return this.formatBibTeX(metadata, date, persistentUrl, data);
-
+                return [
+                    `@misc{${this.citationSlug({ id, title })},`,
+                    `    title={{${title}}},`,
+                    `    howpublished={\\url{${url}}},`,
+                    `    note={Accessed ${year}-${month}-${day}}`,
+                    '}'
+                ].join('\n');
             case 'ris':
-                return this.formatRIS(metadata, date, persistentUrl);
-
+                return [
+                    'TY  - ELEC',
+                    `TI  - ${title}`,
+                    `UR  - ${url}`,
+                    `Y2  - ${year}/${month}/${day}`,
+                    'ER  - ',
+                    ''
+                ].join('\n');
             default:
-                return this.formatAPA(metadata, date, persistentUrl, data);
+                return `${title}. (n.d.). Retrieved ${longDate}, from ${url}`;
         }
     }
 
-    /**
-     * Format citation in APA style
-     */
-    formatAPA(metadata, date, persistentUrl, data) {
-        const year = date.getFullYear();
-        const month = date.toLocaleDateString('en-US', { month: 'long' });
-        const day = date.getDate();
-
-        let citation = `${this.config.organization}. (${year}, ${month} ${day}). `;
-        citation += `${metadata.title}. `;
-
-        if (metadata.agency) {
-            citation += `Agency: ${metadata.agency}. `;
-        }
-
-        citation += `Data source: ${metadata.source} (collected ${date.toLocaleDateString()}).`;
-
-        if (metadata.sourceOriginalUrl) {
-            citation += ` Original source URL: ${metadata.sourceOriginalUrl}.`;
-        }
-
-        return citation;
-    }
-
-    /**
-     * Format citation in Chicago style
-     */
-    formatChicago(metadata, date, persistentUrl) {
-        let citation = `${this.config.organization}. "${metadata.title}." `;
-        citation += `${this.config.organizationFull}. `;
-        citation += `Accessed ${date.toLocaleDateString()}.`;
-        if (metadata.sourceOriginalUrl) {
-            citation += ` ${metadata.sourceOriginalUrl}.`;
-        }
-
-        return citation;
-    }
-
-    /**
-     * Format citation in MLA style
-     */
-    formatMLA(metadata, date, persistentUrl) {
-        let citation = `${this.config.organization}. `;
-        citation += `"${metadata.title}." `;
-        citation += `${this.config.organizationFull}, `;
-        citation += `${date.getDate()} ${date.toLocaleDateString('en-US', { month: 'short' })} ${date.getFullYear()}.`;
-        if (metadata.sourceOriginalUrl) {
-            citation += ` ${metadata.sourceOriginalUrl}.`;
-        }
-
-        return citation;
-    }
-
-    /**
-     * Format citation in BibTeX style
-     */
-    formatBibTeX(metadata, date, persistentUrl, data) {
-        const citationKey = `tsc${this.generateCitationId(metadata).replace(/-/g, '')}`;
-
-        let citation = `@misc{${citationKey},\n`;
-        citation += `    title={${metadata.title}},\n`;
-        citation += `    author={${this.config.organization}},\n`;
-        citation += `    year={${date.getFullYear()}},\n`;
-        citation += `    month={${date.getMonth() + 1}},\n`;
-        if (metadata.sourceOriginalUrl) {
-            citation += `    howpublished={\\url{${metadata.sourceOriginalUrl}}},\n`;
-        }
-        citation += `    note={Source: ${metadata.source}}\n`;
-        citation += `}`;
-
-        return citation;
-    }
-
-    /**
-     * Format citation in RIS style (reference manager import)
-     */
-    formatRIS(metadata, date, persistentUrl) {
-        let citation = `TY  - GEN\n`;
-        citation += `TI  - ${metadata.title}\n`;
-        citation += `AU  - ${this.config.organization}\n`;
-        citation += `PY  - ${date.getFullYear()}\n`;
-        citation += `DA  - ${date.getFullYear()}/${(date.getMonth() + 1).toString().padStart(2, '0')}/${date.getDate().toString().padStart(2, '0')}\n`;
-        if (metadata.sourceOriginalUrl) {
-            citation += `UR  - ${metadata.sourceOriginalUrl}\n`;
-        }
-        citation += `AB  - Federal spending and organizational analysis from ${metadata.source}\n`;
-        citation += `PB  - ${this.config.organizationFull}\n`;
-        citation += `ER  - \n`;
-
-        return citation;
+    citationSlug({ id, title }) {
+        return String(id || title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     }
 
     /**
@@ -223,7 +72,7 @@ class CitationManager {
         modal.innerHTML = `
             <div class="citation-modal">
                 <div class="citation-header">
-                    <h3>Cite This Data</h3>
+                    <h3>Cite this source</h3>
                     <button class="citation-close" aria-label="Close">&times;</button>
                 </div>
 
@@ -243,13 +92,10 @@ class CitationManager {
 
                         <div class="citation-actions">
                             <button class="citation-copy" data-action="copy">Copy Citation</button>
-                            <button class="citation-download" data-action="download">Download .bib</button>
+                            <button class="citation-download" data-action="download">Download .txt</button>
                         </div>
 
                         <div class="citation-metadata">
-                            <div class="metadata-item">
-                                <strong>Data Collected:</strong> ${new Date(data.collectedAt || data.timestamp || new Date()).toLocaleDateString()}
-                            </div>
                             <div class="metadata-item">
                                 <strong>Source:</strong> ${data.source || 'Unknown'}
                             </div>
@@ -330,7 +176,7 @@ class CitationManager {
      */
     downloadCitation(data, format) {
         const citation = this.generateCitation(data, format);
-        const filename = `citation-${this.generateCitationId(data)}.${format === 'bibtex' ? 'bib' : format === 'ris' ? 'ris' : 'txt'}`;
+        const filename = `citation-${this.citationSlug(data)}.${format === 'bibtex' ? 'bib' : format === 'ris' ? 'ris' : 'txt'}`;
 
         const blob = new Blob([citation.formatted], { type: 'text/plain' });
         const url = URL.createObjectURL(blob);
@@ -367,22 +213,6 @@ class CitationManager {
         }
 
         return button;
-    }
-
-    /**
-     * Get citation statistics
-     */
-    getCitationStats(data) {
-        const metadata = this.extractMetadata(data);
-        const age = Date.now() - new Date(metadata.collectedAt).getTime();
-        const daysSinceCollection = Math.floor(age / (1000 * 60 * 60 * 24));
-
-        return {
-            age: daysSinceCollection,
-            freshness: daysSinceCollection <= 7 ? 'fresh' : daysSinceCollection <= 30 ? 'recent' : 'aging',
-            confidence: metadata.confidence || 'medium',
-            sourceUrl: metadata.sourceOriginalUrl
-        };
     }
 
     /**
@@ -793,3 +623,6 @@ class CitationManager {
 
 // Export for use in assessment-app.js
 window.CitationManager = CitationManager;
+
+// Used by the Cite this source buttons (js/external-sources-app.js)
+window.TSCCitations = new CitationManager();

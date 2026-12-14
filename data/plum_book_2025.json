@@ -5,7 +5,7 @@
   "description": "Political and career senior positions by agency, mid-2025 snapshot",
   "agency_set": "The 24 CFO Act agencies (31 U.S.C. 901(b)); agency keys and the ESCS agency names that roll up to each come from data/cfo_act_agencies.json (plum_names). Agencies outside the 24, and agency inspector-general offices (separate ESCS agencies), are not counted. Extended from 15 agencies to the 24 on 2026-10-04 (plan [internal note, not in this copy], batch B3); the 15 already shown are unchanged ([internal script, not in this copy]).",
   "regenerate": "uv run python3 scripts/build_plum_2025_snapshot.py (reads data/source/plum_book_2025_07.csv)",
-  "created": "2026-10-04T08:37:22.256453",
+  "created": "2026-12-08T12:10:57.835411",
   "agencies": {
     "ag": {
       "total_positions": 482,
@@ -17,6 +17,12 @@
         "NA": 43,
         "PA": 2,
         "PAS": 12,
+        "TA": 1
+      },
+      "vacant_by_type": {
+        "CA": 72,
+        "NA": 19,
+        "PAS": 11,
         "TA": 1
       },
       "organizations": {
@@ -624,6 +630,13 @@
         "SC": 59,
         "TA": 5,
         "XS": 2
+      },
+      "vacant_by_type": {
+        "PAS": 22,
+        "CA": 73,
+        "NA": 26,
+        "TA": 5,
+        "XS": 1
       },
       "organizations": {
         "ADVOCACY CENTER": {
@@ -1726,6 +1739,14 @@
         "SC": 34,
         "PAS": 3
       },
+      "vacant_by_type": {
+        "XS": 2,
+        "CA": 13,
+        "PA": 2,
+        "NA": 6,
+        "SC": 1,
+        "PAS": 2
+      },
       "organizations": {
         "FEDERAL STUDENT AID": {
           "total": 6,
@@ -1927,6 +1948,12 @@
         "CA": 180,
         "XS": 1,
         "DA": 1
+      },
+      "vacant_by_type": {
+        "PAS": 19,
+        "CA": 28,
+        "NA": 9,
+        "XS": 1
       },
       "organizations": {
         "ADVANCED RESEARCH PROJECTS AGENCY - ENERGY": {
@@ -2344,6 +2371,13 @@
         "NA": 106,
         "TA": 8,
         "PA": 4
+      },
+      "vacant_by_type": {
+        "PAS": 10,
+        "CA": 47,
+        "NA": 49,
+        "PA": 3,
+        "TA": 2
       },
       "organizations": {
         "ADMINISTRATION FOR CHILDREN AND FAMILIES": {
@@ -2894,6 +2928,15 @@
         "TA": 11,
         "XS": 166
       },
+      "vacant_by_type": {
+        "CA": 61,
+        "NA": 44,
+        "PA": 3,
+        "PAS": 1,
+        "TA": 5,
+        "SC": 9,
+        "XS": 25
+      },
       "organizations": {
         "COUNTERING WEAPONS OF MASS DESTRUCTION OFFICE": {
           "total": 9,
@@ -3194,6 +3237,12 @@
         "CA": 73,
         "PA": 1
       },
+      "vacant_by_type": {
+        "NA": 15,
+        "PAS": 12,
+        "CA": 17,
+        "PA": 1
+      },
       "organizations": {
         "CENTER FOR FAITH": {
           "total": 3,
@@ -3484,16 +3533,24 @@
       "vacated": 3
     },
     "doj": {
-      "total_positions": 629,
-      "filled": 434,
-      "vacant": 195,
+      "total_positions": 633,
+      "filled": 436,
+      "vacant": 197,
       "by_type": {
-        "PAS": 194,
+        "PAS": 198,
         "XS": 41,
         "CA": 294,
         "SC": 46,
         "NA": 45,
         "TA": 4,
+        "PA": 5
+      },
+      "vacant_by_type": {
+        "CA": 61,
+        "PAS": 98,
+        "NA": 20,
+        "TA": 3,
+        "XS": 10,
         "PA": 5
       },
       "organizations": {
@@ -3680,11 +3737,11 @@
           "vacated": 0
         },
         "FOREIGN CLAIMS SETTLEMENT COMMISSION": {
-          "total": 2,
-          "filled": 1,
+          "total": 3,
+          "filled": 2,
           "vacant": 1,
           "by_type": {
-            "PAS": 2
+            "PAS": 3
           },
           "vacated": 0
         },
@@ -3957,11 +4014,11 @@
           "vacated": 2
         },
         "UNITED STATES PAROLE COMMISSION": {
-          "total": 2,
-          "filled": 1,
-          "vacant": 1,
+          "total": 5,
+          "filled": 2,
+          "vacant": 3,
           "by_type": {
-            "PAS": 2
+            "PAS": 5
           },
           "vacated": 0
         }
@@ -3978,6 +4035,12 @@
         "SC": 31,
         "PAS": 12,
         "PA": 2,
+        "TA": 1
+      },
+      "vacant_by_type": {
+        "NA": 17,
+        "PAS": 10,
+        "CA": 12,
         "TA": 1
       },
       "organizations": {
@@ -4233,6 +4296,12 @@
         "SC": 31,
         "NA": 58,
         "PA": 4
+      },
+      "vacant_by_type": {
+        "CA": 21,
+        "PAS": 117,
+        "NA": 35,
+        "PA": 3
       },
       "organizations": {
         "BUREAU OF ADMINISTRATION": {
@@ -4903,19 +4972,28 @@
       "vacated": 1
     },
     "defense": {
-      "total_positions": 594,
-      "filled": 462,
-      "vacant": 132,
+      "total_positions": 600,
+      "filled": 466,
+      "vacant": 134,
       "by_type": {
         "CA": 384,
         "NA": 86,
-        "PAS": 60,
+        "PAS": 66,
         "XS": 7,
         "SC": 43,
         "TA": 10,
         "DA": 1,
         "EA": 1,
         "PA": 2
+      },
+      "vacant_by_type": {
+        "NA": 30,
+        "PAS": 50,
+        "CA": 48,
+        "XS": 1,
+        "TA": 3,
+        "EA": 1,
+        "PA": 1
       },
       "organizations": {
         "AIR FORCE MATERIEL COMMAND": {
@@ -5023,12 +5101,12 @@
           "vacated": 0
         },
         "OFFICE OF THE GENERAL COUNSEL": {
-          "total": 20,
+          "total": 22,
           "filled": 15,
-          "vacant": 5,
+          "vacant": 7,
           "by_type": {
             "CA": 11,
-            "PAS": 2,
+            "PAS": 4,
             "NA": 5,
             "XS": 2
           },
@@ -5982,13 +6060,13 @@
           "vacated": 0
         },
         "OFFICE OF THE DIRECTOR OF ADMINISTRATION AND MANAGEMENT": {
-          "total": 7,
-          "filled": 6,
+          "total": 8,
+          "filled": 7,
           "vacant": 1,
           "by_type": {
             "CA": 5,
             "TA": 1,
-            "PAS": 1
+            "PAS": 2
           },
           "vacated": 1
         },
@@ -6112,11 +6190,11 @@
           "vacated": 0
         },
         "UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES": {
-          "total": 4,
-          "filled": 4,
+          "total": 7,
+          "filled": 7,
           "vacant": 0,
           "by_type": {
-            "PAS": 2,
+            "PAS": 5,
             "CA": 2
           },
           "vacated": 0
@@ -6147,6 +6225,12 @@
         "CA": 100,
         "SC": 46,
         "XS": 2
+      },
+      "vacant_by_type": {
+        "PAS": 13,
+        "NA": 14,
+        "CA": 8,
+        "XS": 1
       },
       "organizations": {
         "ASSISTANT SECRETARY - FISH AND WILDLIFE AND PARKS": {
@@ -6479,6 +6563,12 @@
         "PA": 2,
         "TA": 3
       },
+      "vacant_by_type": {
+        "PAS": 19,
+        "NA": 21,
+        "CA": 51,
+        "TA": 1
+      },
       "organizations": {
         "ALCOHOL AND TOBACCO TAX AND TRADE BUREAU": {
           "total": 5,
@@ -6789,18 +6879,25 @@
       "vacated": 13
     },
     "transportation": {
-      "total_positions": 301,
+      "total_positions": 307,
       "filled": 223,
-      "vacant": 78,
+      "vacant": 84,
       "by_type": {
         "XS": 1,
         "NA": 64,
         "CA": 176,
         "SC": 40,
-        "PAS": 11,
+        "PAS": 17,
         "TA": 2,
         "PA": 3,
         "CG": 4
+      },
+      "vacant_by_type": {
+        "NA": 36,
+        "CA": 31,
+        "PAS": 15,
+        "TA": 1,
+        "CG": 1
       },
       "organizations": {
         "ASSISTANT ADMINISTRATOR FOR AVIATION POLICY, INTERNATIONAL AFFAIRS, AND ENVIRONMENT": {
@@ -7293,11 +7390,12 @@
           "vacated": 0
         },
         "IMMEDIATE OFFICE OF THE ADMINISTRATOR": {
-          "total": 12,
+          "total": 18,
           "filled": 6,
-          "vacant": 6,
+          "vacant": 12,
           "by_type": {
             "PA": 2,
+            "PAS": 6,
             "NA": 5,
             "CA": 5
           },
@@ -7753,6 +7851,13 @@
         "PA": 2,
         "CG": 2
       },
+      "vacant_by_type": {
+        "PAS": 8,
+        "XS": 37,
+        "CA": 50,
+        "NA": 8,
+        "TA": 5
+      },
       "organizations": {
         "BOARD OF VETERANS' APPEALS": {
           "total": 2,
@@ -8010,6 +8115,12 @@
         "SC": 42,
         "PAS": 12,
         "CG": 8
+      },
+      "vacant_by_type": {
+        "NA": 11,
+        "CA": 11,
+        "CG": 1,
+        "PAS": 1
       },
       "organizations": {
         "ENVIRONMENTAL PROTECTION AGENCY": {
@@ -8387,6 +8498,12 @@
         "PAS": 1,
         "TA": 1
       },
+      "vacant_by_type": {
+        "CA": 12,
+        "NA": 5,
+        "PAS": 1,
+        "SC": 1
+      },
       "organizations": {
         "FEDERAL ACQUISITION SERVICE": {
           "total": 13,
@@ -8643,6 +8760,11 @@
         "SC": 11,
         "NA": 8,
         "PAS": 3
+      },
+      "vacant_by_type": {
+        "CA": 5,
+        "NA": 1,
+        "PAS": 1
       },
       "organizations": {
         "AERONAUTICS RESEARCH MISSION DIRECTORATE": {
@@ -8906,6 +9028,12 @@
         "DA": 4,
         "TA": 3,
         "PA": 1,
+        "PAS": 2
+      },
+      "vacant_by_type": {
+        "TA": 1,
+        "DA": 1,
+        "CA": 1,
         "PAS": 2
       },
       "organizations": {
@@ -9339,6 +9467,11 @@
         "XS": 69,
         "PAS": 5
       },
+      "vacant_by_type": {
+        "XS": 12,
+        "PAS": 1,
+        "CA": 4
+      },
       "organizations": {
         "ADVISORY COMMITTEE ON REACTOR SAFEGUARDS": {
           "total": 2,
@@ -9614,6 +9747,11 @@
         "PAS": 1,
         "PA": 1
       },
+      "vacant_by_type": {
+        "NA": 4,
+        "CA": 4,
+        "PAS": 1
+      },
       "organizations": {
         "CONGRESSIONAL, LEGISLATIVE, AND INTERGOVERNMENTAL AFFAIRS": {
           "total": 2,
@@ -9795,6 +9933,11 @@
         "NA": 16,
         "CA": 30,
         "SC": 53
+      },
+      "vacant_by_type": {
+        "PAS": 2,
+        "CA": 4,
+        "NA": 1
       },
       "organizations": {
         "OFFICE OF ADVOCACY": {
@@ -10012,15 +10155,23 @@
       "vacated": 9
     },
     "ssa": {
-      "total_positions": 73,
-      "filled": 55,
+      "total_positions": 75,
+      "filled": 57,
       "vacant": 18,
       "by_type": {
         "CA": 62,
         "CG": 3,
         "TA": 1,
         "NA": 4,
-        "PAS": 3
+        "PAS": 3,
+        "XS": 2
+      },
+      "vacant_by_type": {
+        "CA": 14,
+        "TA": 1,
+        "CG": 1,
+        "NA": 1,
+        "PAS": 1
       },
       "organizations": {
         "OFFICE OF ANALYSIS, INTEGRATION, AND PERFORMANCE OVERSIGHT": {
@@ -10411,13 +10562,14 @@
           "vacated": 0
         },
         "OFFICE OF THE COMMISSIONER": {
-          "total": 9,
-          "filled": 4,
+          "total": 11,
+          "filled": 6,
           "vacant": 5,
           "by_type": {
             "CA": 5,
             "PAS": 3,
-            "NA": 1
+            "NA": 1,
+            "XS": 2
           },
           "vacated": 1
         },
@@ -10457,6 +10609,14 @@
         "XS": 32,
         "PA": 1,
         "NA": 4,
+        "TA": 1
+      },
+      "vacant_by_type": {
+        "PAS": 10,
+        "XS": 26,
+        "CA": 4,
+        "PA": 1,
+        "NA": 3,
         "TA": 1
       },
       "organizations": {

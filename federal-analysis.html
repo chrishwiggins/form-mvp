@@ -45,7 +45,7 @@
 
             <section class="content-section" id="chart-section">
                 <h2 class="section-title" id="chart-title">Workforce Changes</h2>
-                <p style="font-size: 14px; color: var(--text-muted); margin-top: 4px;">The federal government includes 24 major federal departments and agencies as defined by the Chief Financial Officers Act of 1990 (CFO Act). There are many smaller independent agencies not covered by the CFO Act, <span id="workforce-other-note">six of which are included in this data.</span> One major agency, the Department of Defense, is split below into its Army, Navy, Air Force, and Defense-wide components. The data below, pulled from the Office of Personnel Management FedScope shows headcount changes to the federal workforce from January 2025 to <span id="workforce-through-month">August 2026</span>.</p>
+                <p style="font-size: 14px; color: var(--text-muted); margin-top: 4px;">The federal government includes 24 major federal departments and agencies as defined by the Chief Financial Officers Act of 1990 (CFO Act). There are many smaller independent agencies not covered by the CFO Act, <span id="workforce-other-note">six of which are included in this data.</span> One major agency, the Department of Defense, is split below into its Army, Navy, Air Force, and Defense-wide components. The data below, pulled from the Office of Personnel Management FedScope shows headcount changes to the federal workforce from January 2025 to <span id="workforce-through-month">October 2026</span>.</p>
 
                 <div id="view-selector" style="margin-top: 16px;">
                     <div class="view-tabs">
@@ -53,7 +53,7 @@
                         <button class="view-tab" data-view="severity">Magnitude of Change</button>
                         <button class="view-tab" data-view="top-reductions">Largest Reductions (%)</button>
                         <button class="view-tab" data-view="top-cuts">Largest Reductions (Total)</button>
-                        <button class="view-tab active" data-view="all">All Agencies</button>
+                        <button class="view-tab active" data-view="all">20 Largest Agencies</button>
                     </div>
                     <div class="mt-4">
                         <input type="text" id="search-input"
@@ -65,7 +65,7 @@
                 <div style="position: relative; height: 400px; margin-top: 24px;">
                     <canvas id="workforce-chart"></canvas>
                 </div>
-                <p class="bulletin-source-note">Source: OPM FedScope (January 2025 and August 2026).</p>
+                <p class="bulletin-source-note">Source: OPM FedScope (January 2025 and October 2026).</p>
 
                 <p style="font-size: 12px; color: var(--text-muted); line-height: 1.5; margin-top: 12px;">Workforce figures come from OPM's FedScope, which counts civilian Executive Branch employees and excludes uniformed military personnel. OPM does not collect data on several agencies and groups, including the U.S. Postal Service, the CIA, NSA, DIA, NGA and ODNI, the Tennessee Valley Authority, the Federal Reserve Board of Governors, contractors, and non-appropriated fund employees; the judicial branch is excluded entirely and only eight legislative-branch entities are included. Two exclusions matter most for the State Department: OPM has not received data on Foreign Service personnel since March 2006, and foreign nationals employed overseas are excluded, so the State figure reflects Civil Service employees only and is far below State's total headcount.</p>
             </section>
@@ -100,7 +100,7 @@
                         <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026.</p>
                     </div>
                     <div style="background: white; border-radius: 8px; padding: 16px;">
-                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Position Changes (Jan 2025 vs Jul 2026)</h4>
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Position Changes (Jan 2025 vs Sep 2026)</h4>
                         <div style="height: 400px;"><canvas id="plum-changes-chart"></canvas></div>
                         <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026; January 2025 from OPM's archive of the prior administration's list.</p>
                     </div>
@@ -113,7 +113,7 @@
                         <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026; January 2025 from OPM's archive of the prior administration's list.</p>
                     </div>
                     <div style="background: white; border-radius: 8px; padding: 16px;">
-                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Vacancy Rate vs Headcount Change</h4>
+                        <h4 style="font-size: 14px; font-weight: 600; color: #374151; margin-bottom: 12px;">Vacancy Rate vs Change in Listed Positions</h4>
                         <div style="height: 400px;"><canvas id="plum-scatter-chart"></canvas></div>
                         <p class="bulletin-source-note">Source: <a href="https://www.opm.gov/about-us/open-government/plum-reporting/plum-data/" target="_blank" rel="noopener noreferrer">OPM Plum Book</a>, as retrieved September 29, 2026; January 2025 from OPM's archive of the prior administration's list.</p>
                     </div>
@@ -125,7 +125,7 @@
 
             <section class="content-section" id="contract-landscape-section" style="margin-top: 32px;">
                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-                    <h3 class="section-title" style="margin-bottom: 0;">Contract Landscape (All Agencies)</h3>
+                    <h3 class="section-title" style="margin-bottom: 0;">Contract Landscape (largest across all agencies)</h3>
                     <div style="display: flex; gap: 4px; background: #f3f4f6; border-radius: 6px; padding: 2px;">
                         <button class="bubble-toggle" data-view="categories">By Category</button>
                         <button class="bubble-toggle" data-view="contractors">By Contractor</button>
@@ -152,7 +152,7 @@
                     <a href="/workforce-changes.html" style="text-decoration: none; color: inherit;">
                         <div style="background: white; border-radius: 8px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); border: 1px solid var(--border); transition: box-shadow 0.2s;">
                             <h3 style="font-size: 18px; font-weight: 600; color: var(--navy); margin-bottom: 8px;">Workforce</h3>
-                            <p style="font-size: 14px; color: var(--text-muted); margin: 0;">Agency-level workforce changes from OPM FedScope, through August 2026</p>
+                            <p style="font-size: 14px; color: var(--text-muted); margin: 0;">Agency-level workforce changes from OPM FedScope, through October 2026</p>
                         </div>
                     </a>
                     <a href="/state-plum.html" style="text-decoration: none; color: inherit;">
@@ -180,7 +180,6 @@
     <script src="js/components/working-provenance-system.js"></script>
 
     <script src="js/contractor-trends.js"></script>
-    <script src="js/access-control.js"></script>
     <script src="js/axis-format.js"></script>
     <script type="module" src="js/federal-charts.js"></script>
     <script src="/js/shared/workforce-grouping.js"></script>

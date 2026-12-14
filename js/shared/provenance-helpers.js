@@ -45,7 +45,6 @@ function createUniversalProvenance(canvasId, config = {}) {
 
     const defaults = {
         confidence: 'medium', // Conservative default
-        lastUpdated: new Date().toISOString().split('T')[0], // Today's date
         methodology: '/sources.html'
     };
 
@@ -78,13 +77,14 @@ function addUniversalBadges(chartConfigs, delay = 500) {
 /**
  * Quick setup for single-chart pages
  */
-function setupSingleChartProvenance(canvasId, source, derivation, sourceUrl = null) {
+function setupSingleChartProvenance(canvasId, source, derivation, sourceUrl = null, lastUpdated = null) {
     return new Promise((resolve) => {
         setTimeout(() => {
             const result = createUniversalProvenance(canvasId, {
                 source: source,
                 sourceUrl: sourceUrl,
-                derivation: derivation
+                derivation: derivation,
+                lastUpdated: lastUpdated
             });
             resolve(result);
         }, 500);
@@ -98,7 +98,7 @@ if (typeof window !== 'undefined') {
     window.setupSingleChartProvenance = setupSingleChartProvenance;
 }
 
-// Common configurations for TSC data sources
+// Common configurations for FORM data sources
 window.TSC_PROVENANCE_CONFIGS = {
     WORKFORCE: {
         source: 'GAO Report',

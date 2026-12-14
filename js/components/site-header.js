@@ -1,26 +1,9 @@
 /**
  * site-header.js -- the one header (top bar, main menu, section menu) that
- * every standard page shows (2026-09-29).
- *
- * Before this, the header was copied by hand into each page, so the section
- * menus drifted: two versions of the Federal Overview row, three of the
- * Performance Data row, and oig-search highlighted two sections at once. Each
- * page now has an empty <header class="site-header"></header> followed by this
- * script, which fills it synchronously. Change the menu HERE, not in pages.
- *
- * Which item is highlighted comes from the page's own path (Cloudflare serves
- * /foo.html as /foo, so both forms match). Role-based hiding is unchanged:
- * [internal file, not in this copy] hides links for the public role after the page loads,
- * using the same .header-main / .header-sub classes this script renders.
- *
- * View switch (2026-10-09): an admin (PM or dev) can preview the public site
- * by adding ?as=user to any URL (_worker.js applies it server-side). Nobody
- * could find that, so admins now get "Viewing: Full site | Public (MVP)" in
- * the top bar, and while previewing a strip above the header with a link back.
- * The real role comes from the user_role cookie the worker sets at login, as
- * in role-nav-hider.js. Anyone else sees neither, ?as= in the URL or not. The
- * cookie is readable by its owner, so editing it shows the control but grants
- * nothing: the worker gates on the signed JWT, never on this cookie.
+ * every page shows. Each page has an empty <header class="site-header"></header>
+ * followed by this script, which fills it synchronously. Change the menu here,
+ * not in pages. Which item is highlighted comes from the page's own path
+ * (/foo.html and /foo both match).
  */
 (function () {
     'use strict';
@@ -46,8 +29,8 @@
     // (REL.drA.2); a public visitor has no other way to reach those pages.
     var FEDERAL_ROW_PAGES = ['/sources.html'];
 
-    // REL.drA.1: a public visitor's main menu is exactly these four links, with
-    // no section row. Logged-in team roles keep SECTIONS and its rows. Our
+    // REL.drA.1: a public visitor's main menu is exactly these links, with no
+    // section row. Logged-in team roles keep SECTIONS and its rows. Our
     // Methods stays in the site index above.
     var PUBLIC_MAIN = [
         { label: 'Federal Overview', href: '/federal-analysis.html' },
@@ -67,77 +50,14 @@
 
     var LAPTOP_PROMPT_KEY = 'form_laptop_prompt_dismissed';
 
-    var ADMIN_ROLES = ['PM', 'dev'];
-
     function cookie(name) {
         var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
         return m ? decodeURIComponent(m[1]) : '';
     }
 
-    function isAdminViewer() {
-        return ADMIN_ROLES.indexOf(cookie('user_role')) !== -1;
-    }
-
-    // Same rule as [internal file, not in this copy]: the 'user' role is the public site,
-    // and an admin previewing with ?as=user sees it too.
+    // This edition is the public site, seen by a visitor with no account.
     function isPublicViewer() {
-        var role = cookie('user_role');
-        if (isAdminViewer() && previewParam() === 'user') return true;
-        // No role cookie means a visitor with no account (REL.drA.34): the
-        // worker only lets them see the public pages.
-        return role === 'user' || role === '';
-    }
-
-    function previewParam() {
-        return new URLSearchParams(window.location.search).get('as');
-    }
-
-    // The current URL with ?as= set to `role`, or removed when role is null.
-    // Other query params and the hash are kept.
-    function urlAs(role) {
-        var u = new URL(window.location.href);
-        if (role) u.searchParams.set('as', role);
-        else u.searchParams.delete('as');
-        return u.pathname + u.search + u.hash;
-    }
-
-    // "Viewing: Full site | Public (MVP)". The current view is plain text,
-    // the other is a link. Funder and tester previews mark neither.
-    function viewSwitch() {
-        var as = previewParam();
-        var wrap = el('span', 'view-switch');
-        wrap.appendChild(el('span', 'view-switch-label', 'Viewing:'));
-        var options = [
-            { label: 'Full site', role: null, current: !as },
-            { label: 'Public (MVP)', role: 'user', current: as === 'user' },
-        ];
-        options.forEach(function (o, i) {
-            if (i) {
-                var sep = el('span', 'view-switch-sep', '|');
-                sep.setAttribute('aria-hidden', 'true');
-                wrap.appendChild(sep);
-            }
-            if (o.current) {
-                var cur = el('strong', 'view-switch-current', o.label);
-                cur.setAttribute('aria-current', 'true');
-                wrap.appendChild(cur);
-            } else {
-                var a = el('a', 'view-switch-option', o.label);
-                a.href = urlAs(o.role);
-                wrap.appendChild(a);
-            }
-        });
-        return wrap;
-    }
-
-    function previewStrip() {
-        var strip = el('div', 'preview-strip');
-        strip.setAttribute('role', 'note');
-        strip.appendChild(el('span', '', "You're seeing what a public visitor sees."));
-        var back = el('a', '', 'Back to full view');
-        back.href = urlAs(null);
-        strip.appendChild(back);
-        return strip;
+        return true;
     }
 
     // Storage can throw in a private window, so the prompt just comes back.
@@ -253,9 +173,7 @@
         SITE_INDEX.forEach(function (item) {
             right.appendChild(link(item, false));
         });
-        var admin = false;
         right.appendChild(agentButton());
-        if (admin) right.appendChild(viewSwitch());
         // REL.drA.34: a visitor with no account sees no sign of logins.
         if (cookie('user_role')) {
             var who = el('span');
@@ -299,11 +217,6 @@
 
         header.appendChild(top);
         header.appendChild(main);
-
-        // Only one strip per page, even if a page has two site-headers.
-        if (admin && previewParam() === 'user' && !document.querySelector('.preview-strip') && header.parentNode) {
-            header.parentNode.insertBefore(previewStrip(), header);
-        }
 
         if (!document.querySelector('.laptop-prompt') && !promptDismissed() && header.parentNode) {
             header.parentNode.insertBefore(laptopPrompt(), header);

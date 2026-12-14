@@ -1,5 +1,5 @@
 /**
- * Working TSC Provenance System
+ * Working FORM Provenance System
  *
  * Implements functional fact-tracking with working UI components.
  * Replaces the broken badge system with a functional one.
@@ -11,13 +11,13 @@ class WorkingProvenanceSystem {
         this.sources = new Map();
         this.pageFactMappings = new Map();
 
-        // Initialize with real TSC sources
+        // Initialize with real FORM sources
         this.initializeKnownSources();
         this.initializeKnownFacts();
     }
 
     /**
-     * Register all real TSC data sources
+     * Register all real FORM data sources
      */
     initializeKnownSources() {
         // Tier A - Official APIs
@@ -27,8 +27,7 @@ class WorkingProvenanceSystem {
             type: 'official_api',
             authority: 'U.S. Department of Treasury',
             description: 'Federal contract, grant, and spending data',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-05-15'
+            confidence: 'VERIFIED'
         });
 
         this.registerSource('fedscope_opm', {
@@ -37,8 +36,7 @@ class WorkingProvenanceSystem {
             type: 'official_api',
             authority: 'Office of Personnel Management',
             description: 'Federal civilian employment statistics',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-05-15'
+            confidence: 'VERIFIED'
         });
 
         this.registerSource('va_sail', {
@@ -47,8 +45,7 @@ class WorkingProvenanceSystem {
             type: 'official_api',
             authority: 'Department of Veterans Affairs',
             description: 'VA hospital strategic analytics for improvement',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-05-15'
+            confidence: 'VERIFIED'
         });
 
         this.registerSource('cfpb_api', {
@@ -57,8 +54,7 @@ class WorkingProvenanceSystem {
             type: 'official_api',
             authority: 'Consumer Financial Protection Bureau',
             description: 'Consumer financial services complaints and resolutions',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-05-15'
+            confidence: 'VERIFIED'
         });
 
         this.registerSource('fema_api', {
@@ -67,8 +63,7 @@ class WorkingProvenanceSystem {
             type: 'official_api',
             authority: 'Federal Emergency Management Agency',
             description: 'Disaster declarations and emergency response data',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-05-15'
+            confidence: 'VERIFIED'
         });
 
         this.registerSource('oig_oversight', {
@@ -77,8 +72,7 @@ class WorkingProvenanceSystem {
             type: 'government_database',
             authority: 'Council of Inspectors General on Integrity and Efficiency',
             description: 'Inspector general reports across federal agencies',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-05-15'
+            confidence: 'VERIFIED'
         });
 
         this.registerSource('opm_plum', {
@@ -87,18 +81,18 @@ class WorkingProvenanceSystem {
             type: 'official_api',
             authority: 'Office of Personnel Management',
             description: 'Policy and supporting positions (the Plum Book) by agency, organization and title',
-            confidence: 'VERIFIED',
-            lastVerified: '2026-09-29'
+            confidence: 'VERIFIED'
         });
     }
 
     /**
-     * Register facts for all current TSC data claims
+     * Register facts for all current FORM data claims
      */
     initializeKnownFacts() {
         // Federal workforce facts
         this.registerFact('federal_workforce_total', {
-            claim: 'Workforce across the 24 CFO Act agencies and select independent agencies: 2,000,747 employees (August 2026)',
+            claim: 'Workforce across the 24 CFO Act agencies and select independent agencies: 1,996,418 employees (October 2026)',
+            asOf: 'October 2026',
             source: 'fedscope_opm',
             dataFile: 'data/federal_workforce.json',
             derivation: 'Sum of agency workforce counts from OPM FedScope data',
@@ -106,10 +100,10 @@ class WorkingProvenanceSystem {
         });
 
         this.registerFact('workforce_reduction', {
-            claim: 'Workforce across the 24 CFO Act agencies and select independent agencies reduced by 274,167 positions (-12.1%)',
+            claim: 'Workforce across the 24 CFO Act agencies and select independent agencies reduced by 278,496 positions (-12.2%)',
             source: 'fedscope_opm',
             dataFile: 'data/federal_workforce.json',
-            derivation: 'Jan 2025 baseline (2,274,914) vs August 2026 (2,000,747), OPM FedScope',
+            derivation: 'Jan 2025 baseline (2,274,914) vs October 2026 (1,996,418), OPM FedScope',
             confidence: 'VERIFIED'
         });
 
@@ -126,6 +120,7 @@ class WorkingProvenanceSystem {
         // agency set.
         this.registerFact('plum_agencies_tracked', {
             claim: 'Political appointment positions for the 24 CFO Act agencies (31 U.S.C. 901(b))',
+            asOf: 'September 29, 2026',
             source: 'opm_plum',
             dataFile: 'data/plum_book_current.json',
             derivation: 'Unique (agency, organization, title) positions in the OPM ESCS PLUM export, as retrieved 2026-09-29; agency set from data/cfo_act_agencies.json',
@@ -264,8 +259,8 @@ class WorkingProvenanceSystem {
                     </div>
                     <div style="font-size: 13px; color: #64748b;">
                         Authority: ${source.authority}<br>
-                        ${source.description}<br>
-                        Last verified: ${new Date(source.lastVerified).toLocaleDateString()}
+                        ${source.description}${fact.asOf ? `<br>
+                        Data as of: ${fact.asOf}` : ''}
                     </div>
                 </div>
             </div>

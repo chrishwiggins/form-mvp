@@ -1,5 +1,5 @@
 /**
- * Provenance Badge System for TSC Data Journalism Platform
+ * Provenance Badge System for FORM Data Journalism Platform
  *
  * Implements visualization badges with source attribution, confidence scoring,
  * and expandable provenance panels for transparency and fact-checking.
@@ -15,13 +15,18 @@ class ProvenanceBadge {
             source: config.source || 'Unknown',
             sourceUrl: config.sourceUrl || null,
             confidence: config.confidence || 'medium', // high, medium, low
-            lastUpdated: config.lastUpdated || new Date().toISOString().split('T')[0],
+            // No date given stays null: never default to today, which made
+            // every undated box claim its data was collected today.
+            lastUpdated: config.lastUpdated || null,
             methodology: config.methodology || null,
             derivation: config.derivation || null,
             notes: config.notes || null,
             // Phase 1 enhancements: Authority tiers and temporal health
             sourceTier: config.sourceTier || 'C', // A, B, C, D
-            collectedAt: config.collectedAt || new Date().toISOString(),
+            collectedAt: config.collectedAt || null,
+            // Set when the caller has the date a source was last reviewed, not
+            // the date its data was collected. Changes the label and wording.
+            reviewedAt: config.reviewedAt || null,
             fiscalYear: config.fiscalYear || null,
             temporalHealth: config.temporalHealth || null,
             conflicts: config.conflicts || [],
@@ -179,20 +184,30 @@ class ProvenanceBadge {
     // `temporalHealth: 'high' | 'medium' | 'caution' | 'warning'` in the
     // badge config so the badge reflects the source's own freshness norms.
     // Per-source threshold tables are deliberately not implemented here;
-    // see TODO in nofake-audit-phase2-round2.md F12 if that becomes needed.
+    // extend this if that becomes needed.
     calculateTemporalHealth() {
         if (this.config.temporalHealth) {
             return this.config.temporalHealth;
         }
 
-        const collectedDate = new Date(this.config.collectedAt);
-        const now = new Date();
-        const daysSinceCollection = Math.floor((now - collectedDate) / (1000 * 60 * 60 * 24));
+        const daysSinceCollection = this.daysSinceCollection();
+        if (daysSinceCollection === null) return 'unknown';
 
         if (daysSinceCollection <= 90) return 'high';
         if (daysSinceCollection <= 365) return 'medium';
         if (daysSinceCollection <= 540) return 'caution'; // 18 months
         return 'warning';
+    }
+
+    recordedDate() {
+        return this.config.reviewedAt || this.config.collectedAt || this.config.lastUpdated;
+    }
+
+    // Days since the caller's date, or null when there is no usable date.
+    daysSinceCollection() {
+        const value = this.recordedDate();
+        const time = value ? new Date(value).getTime() : NaN;
+        return Number.isNaN(time) ? null : Math.floor((Date.now() - time) / (1000 * 60 * 60 * 24));
     }
 
     calculateAuthorityScore() {
@@ -204,8 +219,7 @@ class ProvenanceBadge {
         const baseScore = tierBaseScores[this.config.sourceTier] || 0.75;
 
         // Deductions for age and conflicts
-        const collectedDate = new Date(this.config.collectedAt);
-        const daysSinceCollection = Math.floor((new Date() - collectedDate) / (1000 * 60 * 60 * 24));
+        const daysSinceCollection = this.daysSinceCollection() ?? 0;
         const freshnessDeduction = Math.min(daysSinceCollection / 365 * 0.2, 0.2);
         const conflictDeduction = this.config.conflicts.length * 0.05;
 
@@ -239,7 +253,7 @@ class ProvenanceBadge {
             console.warn('ProvenanceBadge: unrecognized temporal-health value', health);
         }
         const icon = healthIcons[health] || '❔';
-        return `<span class="temporal-health ${health}" title="Data freshness: ${health}">${icon}</span>`;
+        return `<span class="temporal-health ${health}" title="${this.formatTemporalDescription(health)}">${icon}</span>`;
     }
 
     createPanel() {
@@ -303,8 +317,8 @@ class ProvenanceBadge {
             </div>
 
             <div class="panel-row">
-                <span class="panel-label">Collected:</span>
-                <span class="panel-value">${this.formatDate(this.config.collectedAt || this.config.lastUpdated)}</span>
+                <span class="panel-label">${this.config.reviewedAt ? 'Last reviewed' : 'Collected'}:</span>
+                <span class="panel-value">${this.formatDate(this.recordedDate())}</span>
             </div>
         `;
 
@@ -383,7 +397,12 @@ class ProvenanceBadge {
     }
 
     formatTemporalDescription(health) {
-        const descriptions = {
+        const descriptions = this.config.reviewedAt ? {
+            'high': 'Source reviewed in the last 90 days',
+            'medium': 'Source reviewed in the last year',
+            'caution': 'Source last reviewed over a year ago',
+            'warning': 'Source last reviewed over 18 months ago'
+        } : {
             'high': 'Data is current (≤90 days)',
             'medium': 'Data is recent (≤1 year)',
             'caution': 'Data aging (>1 year)',
@@ -404,24 +423,18 @@ class ProvenanceBadge {
     }
 
     formatDate(dateString) {
-        try {
-            const date = new Date(dateString);
-            const now = new Date();
-            const diffDays = Math.floor((now - date) / (1000 * 60 * 60 * 24));
-
-            if (diffDays === 0) return 'Today';
-            if (diffDays === 1) return 'Yesterday';
-            if (diffDays < 7) return `${diffDays} days ago`;
-            if (diffDays < 30) return `${Math.floor(diffDays / 7)} weeks ago`;
-
-            return date.toLocaleDateString('en-US', {
-                year: 'numeric',
-                month: 'short',
-                day: 'numeric'
-            });
-        } catch (e) {
-            return dateString;
-        }
+        if (!dateString) return 'Not recorded';
+        // Show the day as written in the data, whatever the reader's time zone.
+        // Anything else ('October 2026', 'Varies by agency') shows unchanged.
+        const day = /^\d{4}-\d{2}-\d{2}/.exec(dateString);
+        const date = new Date(day ? day[0] : NaN);
+        if (Number.isNaN(date.getTime())) return dateString;
+        return date.toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'short',
+            day: 'numeric',
+            timeZone: 'UTC'
+        });
     }
 
     attachEventListeners() {
@@ -548,7 +561,7 @@ class ProvenanceBadge {
             source: 'Calculated',
             confidence: 'high',
             sourceType: 'ESTIMATED',
-            sourceTier: 'C', // Tier C: TSC derived calculations
+            sourceTier: 'C', // Tier C: FORM derived calculations
             derivation: derivation,
             methodology: '/sources.html#calculations',
             ...options
@@ -616,7 +629,7 @@ class ProvenanceBadge {
             source: `${primarySource} + ${secondarySource}`,
             confidence: 'medium',
             sourceType: 'HYBRID',
-            sourceTier: 'C', // Tier C: TSC integrated analysis
+            sourceTier: 'C', // Tier C: FORM integrated analysis
             methodology: '/sources.html#hybrid-sources',
             notes: 'Combined data from multiple sources. See methodology for integration details.',
             derivation: 'Cross-referenced and validated across sources',

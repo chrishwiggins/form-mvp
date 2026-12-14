@@ -628,7 +628,7 @@ body.covid-theme a.logo:visited {
 .covid-theme footer a[style] {
   color: var(--ink) !important;
 }
-/* REL.tgF.3 (PI (WashU) 2026-11-11): the footer buttons use the same font
+/* REL.tgF.3: the footer buttons use the same font
    and capitals as the top-row buttons (.header-top a above). */
 .covid-theme footer .site-footer-links a {
   color: var(--ink) !important;

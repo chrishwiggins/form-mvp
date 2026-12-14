@@ -123,7 +123,7 @@ def current_retrieved_date():
         return DEFAULT_RETRIEVED
 
 
-# Identify honestly (general counsel's advice, 2026-11-09). If the site
+# Identify honestly (2026-11-09). If the site
 # refuses this label, the download fails with an HTTP error: do not change
 # the label to look like a browser; stop and ask the maintainer.
 HEADERS = {"User-Agent": "FORM research (form-research.org; hello@form-research.org)"}
@@ -192,6 +192,52 @@ def canonical_org_name(agency_key, org):
     return org
 
 
+# DATA.87 (2026-12-08): titles that cover several jobs, with how many. Every
+# other title is one job. A title with a Senate-confirmed entry is here only if
+# the current directory (2026-09-29), the January 2025 archive and the July 2025
+# capture all list this many entries; [internal script, not in this copy] shows
+# the comparison. It is a fixed list so that a refresh cannot turn several jobs
+# back into one because a departure left no vacancy listed. Names are upper case.
+SHARED_TITLES = {
+    (
+        "defense",
+        "OFFICE OF THE DIRECTOR OF ADMINISTRATION AND MANAGEMENT",
+        "MILITARY COMMISSION APPELLATE JUDGE",
+    ): 2,
+    ("defense", "OFFICE OF THE GENERAL COUNSEL", "GENERAL COUNSEL"): 3,
+    (
+        "defense",
+        "UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES",
+        "ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES",
+    ): 4,
+    (
+        "doj",
+        "FOREIGN CLAIMS SETTLEMENT COMMISSION",
+        "FOREIGN CLAIMS SETTLEMENT COMMISSION MEMBER",
+    ): 2,
+    ("doj", "UNITED STATES PAROLE COMMISSION", "PAROLE COMMISSIONER"): 4,
+    ("ssa", "OFFICE OF THE COMMISSIONER", "MEMBER, SOCIAL SECURITY ADVISORY BOARD"): 3,
+    ("transportation", "IMMEDIATE OFFICE OF THE ADMINISTRATOR", "ADMINISTRATOR"): 7,
+}
+
+
+SHARED_RULE = (
+    f"{len(SHARED_TITLES)} titles cover several jobs each and count once per current incumbent "
+    "and once per listed vacancy (DATA.87, 2026-12-08): "
+    + "; ".join(f"{title} ({agency}, {n})" for (agency, _, title), n in SHARED_TITLES.items())
+    + "."
+)
+
+
+def shared_entries(current, vacant):
+    """One (row, status) per person now in a shared title and per listed vacancy."""
+    people = {}
+    for n, r in enumerate(current):
+        name = (r.get("IncumbentFirstName"), r.get("IncumbentLastName"))
+        people[name if any(name) else n] = r
+    return [(r, "Filled") for r in people.values()] + [(r, "Vacant") for r in vacant]
+
+
 def resolve_positions(rows):
     """Collapse incumbency rows to unique positions with one resolved status.
 
@@ -218,7 +264,10 @@ def resolve_positions(rows):
                CA, 40 NA, 18 TA, 11 XS, 10 PAS, 1 PA, 1 EA), whose reason for
                having no vacancy listing is not established. Counted
                separately as `vacated`, never in total_positions; the page and
-               the JSON say so (nofake audit 2026-08-26, M1).
+               the JSON say so.
+
+    The titles in SHARED_TITLES are several jobs each: one per current
+    incumbent and one per listed vacancy (DATA.87).
 
     Returns a list of dicts: agency_key, org, title, type, status.
     """
@@ -249,22 +298,30 @@ def resolve_positions(rows):
         vacant = [
             r for r in grp if normalize_whitespace(r.get("PositionStatus", "")).upper() == "VACANT"
         ]
-        if current:
-            status, pick = "Filled", current[-1]
+        jobs = SHARED_TITLES.get((agency_key, org.upper(), title.upper()))
+        if jobs and (current or vacant):
+            picks = shared_entries(current, vacant)
+            if len(picks) != jobs:
+                print(
+                    f"  CHECK SHARED_TITLES: {title} ({agency_key}) lists {len(picks)} jobs, expected {jobs}"
+                )
+        elif current:
+            picks = [(current[-1], "Filled")]
         elif vacant:
-            status, pick = "Vacant", vacant[-1]
+            picks = [(vacant[-1], "Vacant")]
         else:
-            status, pick = "Vacated", grp[-1]
-        positions.append(
-            {
-                "agency_key": agency_key,
-                "org": org,
-                "title": title,
-                "type": normalize_whitespace(pick.get("AppointmentTypeDescription", "OTHER"))
-                or "OTHER",
-                "status": status,
-            }
-        )
+            picks = [(grp[-1], "Vacated")]
+        for pick, status in picks:
+            positions.append(
+                {
+                    "agency_key": agency_key,
+                    "org": org,
+                    "title": title,
+                    "type": normalize_whitespace(pick.get("AppointmentTypeDescription", "OTHER"))
+                    or "OTHER",
+                    "status": status,
+                }
+            )
     return positions
 
 
@@ -424,7 +481,7 @@ def selftest():
     six rows describe four positions with every status case, including the
     'current incumbent AND an old vacant row' case (Filled wins) and the
     OSD-as-War and &AMP; normalizations. Run: fetch_plum_book.py --selftest
-    (tests/unit/data/plum-pipeline.test.js invokes it).
+    (a test in the full repository invokes it).
     """
 
     def row(agency, org, title, status, typ, vacate="", begin="1/1/2025 0:00"):
@@ -496,6 +553,16 @@ def selftest():
         (p["agency_key"], p["org"], p["title"]): p["status"] for p in resolve_positions(old_rows)
     }
     assert old[("state", "BUREAU B", "ADVISOR")] == "Filled"
+    # DATA.87: a shared title is one job per current person and per vacancy.
+    T, OFFICE = "DEPARTMENT OF TRANSPORTATION", "IMMEDIATE OFFICE OF THE ADMINISTRATOR"
+    shared = [
+        {**row(T, OFFICE, "Administrator", "Filled", "PAS"), "IncumbentLastName": name}
+        for name in ("A", "B", "C", "D", "E", "E")  # E is listed twice: one person
+    ]
+    shared.append(row(T, OFFICE, "Administrator", "Filled", "PAS", vacate="3/1/2025 0:00"))
+    shared += [row(T, OFFICE, "Administrator", "Vacant", t) for t in ("PAS", "PA")]
+    got = defaultdict_to_dict(aggregate_positions(shared))["transportation"]
+    assert (got["filled"], got["vacant"], got["by_type"]) == (5, 2, {"PAS": 6, "PA": 1}), got
     # New export schema (2026-09-29): renamed headers, "Historical" status.
     legacy_to_new = {v: k for k, v in NEW_TO_LEGACY_COLUMNS.items()}
     new_rows = []
@@ -564,7 +631,7 @@ def main():
     current_output = {
         "source": "OPM Plum Book (ESCS API)",
         "as_of": RETRIEVED,
-        "as_of_note": "Live ESCS export; date is when TSC retrieved it, not an OPM-stamped snapshot",
+        "as_of_note": "Live ESCS export; date is when FORM retrieved it, not an OPM-stamped snapshot",
         "description": "Political appointment and career senior positions by agency (unique positions; see counting_rule)",
         "agency_set": AGENCY_SET,
         "regenerate": "uv run python3 scripts/fetch_plum_book.py (reads the cached data/source/plum_book_current.csv and plum_book_biden.csv)",
@@ -576,7 +643,7 @@ def main():
             f"currently listed positions; {VACATED_SC} are Schedule C, which ceases to "
             "exist when vacated; the rest are of unestablished cause). OSD appears as OFFICE OF "
             "THE SECRETARY OF WAR in this export and is mapped to defense; Defense bureau "
-            "names are keyed in the Defense-era form. Fixed 2026-08-26 (DATA.66)."
+            "names are keyed in the Defense-era form. Fixed 2026-08-26 (DATA.66). " + SHARED_RULE
         ),
         "agencies": defaultdict_to_dict(current_agg),
     }
@@ -587,7 +654,7 @@ def main():
         "agency_set": AGENCY_SET,
         "regenerate": "uv run python3 scripts/fetch_plum_book.py (reads the cached data/source/plum_book_current.csv and plum_book_biden.csv)",
         "current_as_of": RETRIEVED,
-        "current_as_of_note": "Live ESCS export; date is when TSC retrieved it, not an OPM-stamped snapshot",
+        "current_as_of_note": "Live ESCS export; date is when FORM retrieved it, not an OPM-stamped snapshot",
         "biden_archive": (
             "Jan 2025 snapshot derived from OPM's Biden-administration PLUM archive: "
             "unique positions with an incumbent at the end of the term plus positions "
@@ -603,7 +670,7 @@ def main():
             "currently listed positions; carried as current_vacated per agency, "
             f"{VACATED_SC} Schedule C, the rest of unestablished cause). Fixed 2026-08-26 (DATA.66); "
             "earlier files counted rows, which overstated the current side by 62% relative "
-            "to unique positions (71% relative to listed positions)."
+            "to unique positions (71% relative to listed positions). " + SHARED_RULE
         ),
         "type_rule": (
             "political_* = PAS + PA + SC + NA (presidential appointees with and "

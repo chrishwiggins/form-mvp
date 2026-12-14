@@ -5,7 +5,7 @@
   "description": "Political appointment and career senior positions by agency (unique positions; see counting_rule)",
   "agency_set": "The 24 CFO Act agencies (31 U.S.C. 901(b)); agency keys and the ESCS agency names that roll up to each come from data/cfo_act_agencies.json (plum_names). Agencies outside the 24, and agency inspector-general offices (separate ESCS agencies), are not counted. Extended from 15 agencies to the 24 on 2026-10-04 (plan [internal note, not in this copy], batch B3); the 15 already shown are unchanged ([internal script, not in this copy]).",
   "regenerate": "uv run python3 scripts/fetch_plum_book.py (reads the cached data/source/plum_book_current.csv and plum_book_biden.csv)",
-  "counting_rule": "One row per INCUMBENCY in the ESCS export; total_positions counts unique (agency, organization, title) positions that are Filled (current incumbent) or Vacant (listed vacant); vacated counts positions with no current incumbent and no vacancy listed (OPM requires vacancies to be listed, so these are not currently listed positions; 1,416 of 2,288 (62%) are Schedule C, which ceases to exist when vacated; the rest are of unestablished cause). OSD appears as OFFICE OF THE SECRETARY OF WAR in this export and is mapped to defense; Defense bureau names are keyed in the Defense-era form. Fixed 2026-08-26 (DATA.66).",
+  "counting_rule": "One row per INCUMBENCY in the ESCS export; total_positions counts unique (agency, organization, title) positions that are Filled (current incumbent) or Vacant (listed vacant); vacated counts positions with no current incumbent and no vacancy listed (OPM requires vacancies to be listed, so these are not currently listed positions; 1,416 of 2,288 (62%) are Schedule C, which ceases to exist when vacated; the rest are of unestablished cause). OSD appears as OFFICE OF THE SECRETARY OF WAR in this export and is mapped to defense; Defense bureau names are keyed in the Defense-era form. Fixed 2026-08-26 (DATA.66). 7 titles cover several jobs each and count once per current incumbent and once per listed vacancy (DATA.87, 2026-12-08): MILITARY COMMISSION APPELLATE JUDGE (defense, 2); GENERAL COUNSEL (defense, 3); ASSOCIATE JUDGE, UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES (defense, 4); FOREIGN CLAIMS SETTLEMENT COMMISSION MEMBER (doj, 2); PAROLE COMMISSIONER (doj, 4); MEMBER, SOCIAL SECURITY ADVISORY BOARD (ssa, 3); ADMINISTRATOR (transportation, 7).",
   "agencies": {
     "ag": {
       "total_positions": 515,
@@ -3567,11 +3567,11 @@
       "vacated": 63
     },
     "doj": {
-      "total_positions": 596,
-      "filled": 392,
-      "vacant": 204,
+      "total_positions": 600,
+      "filled": 393,
+      "vacant": 207,
       "by_type": {
-        "PAS": 160,
+        "PAS": 164,
         "XS": 38,
         "CA": 294,
         "SC": 49,
@@ -3580,7 +3580,7 @@
         "PA": 8
       },
       "vacant_by_type": {
-        "PAS": 37,
+        "PAS": 40,
         "CA": 125,
         "NA": 17,
         "TA": 2,
@@ -3770,11 +3770,11 @@
           "vacated": 2
         },
         "FOREIGN CLAIMS SETTLEMENT COMMISSION": {
-          "total": 2,
-          "filled": 1,
+          "total": 3,
+          "filled": 2,
           "vacant": 1,
           "by_type": {
-            "PAS": 2
+            "PAS": 3
           },
           "vacated": 0
         },
@@ -4031,11 +4031,11 @@
           "vacated": 10
         },
         "UNITED STATES PAROLE COMMISSION": {
-          "total": 2,
+          "total": 5,
           "filled": 1,
-          "vacant": 1,
+          "vacant": 4,
           "by_type": {
-            "PAS": 2
+            "PAS": 5
           },
           "vacated": 0
         }
@@ -5126,13 +5126,13 @@
       "vacated": 112
     },
     "defense": {
-      "total_positions": 633,
-      "filled": 477,
+      "total_positions": 639,
+      "filled": 483,
       "vacant": 156,
       "by_type": {
         "CA": 361,
         "NA": 130,
-        "PAS": 60,
+        "PAS": 66,
         "SC": 57,
         "XS": 9,
         "TA": 15,
@@ -5265,12 +5265,12 @@
           "vacated": 0
         },
         "OFFICE OF THE GENERAL COUNSEL": {
-          "total": 24,
-          "filled": 20,
+          "total": 26,
+          "filled": 22,
           "vacant": 4,
           "by_type": {
             "CA": 9,
-            "PAS": 2,
+            "PAS": 4,
             "NA": 8,
             "SC": 3,
             "XS": 2
@@ -6228,13 +6228,13 @@
           "vacated": 3
         },
         "OFFICE OF THE DIRECTOR OF ADMINISTRATION AND MANAGEMENT": {
-          "total": 9,
-          "filled": 7,
+          "total": 10,
+          "filled": 8,
           "vacant": 2,
           "by_type": {
             "CA": 6,
             "TA": 2,
-            "PAS": 1
+            "PAS": 2
           },
           "vacated": 3
         },
@@ -6370,11 +6370,11 @@
           "vacated": 1
         },
         "UNITED STATES COURT OF APPEALS FOR THE ARMED FORCES": {
-          "total": 4,
-          "filled": 4,
+          "total": 7,
+          "filled": 7,
           "vacant": 0,
           "by_type": {
-            "PAS": 2,
+            "PAS": 5,
             "CA": 2
           },
           "vacated": 0
@@ -7085,23 +7085,23 @@
       "vacated": 151
     },
     "transportation": {
-      "total_positions": 280,
-      "filled": 201,
-      "vacant": 79,
+      "total_positions": 286,
+      "filled": 206,
+      "vacant": 80,
       "by_type": {
         "NA": 54,
         "CA": 161,
-        "PAS": 13,
+        "PAS": 18,
         "SC": 30,
         "TA": 7,
-        "PA": 1,
+        "PA": 2,
         "CG": 12,
         "XS": 1,
         "DA": 1
       },
       "vacant_by_type": {
         "NA": 32,
-        "PAS": 3,
+        "PAS": 4,
         "CA": 37,
         "TA": 5,
         "XS": 1,
@@ -7605,11 +7605,12 @@
           "vacated": 0
         },
         "IMMEDIATE OFFICE OF THE ADMINISTRATOR": {
-          "total": 7,
-          "filled": 5,
-          "vacant": 2,
+          "total": 13,
+          "filled": 10,
+          "vacant": 3,
           "by_type": {
-            "PAS": 1,
+            "PAS": 6,
+            "PA": 1,
             "NA": 3,
             "CA": 3
           },
@@ -10352,13 +10353,14 @@
       "vacated": 59
     },
     "ssa": {
-      "total_positions": 31,
-      "filled": 27,
+      "total_positions": 33,
+      "filled": 29,
       "vacant": 4,
       "by_type": {
         "NA": 10,
         "CA": 18,
-        "PAS": 3
+        "PAS": 3,
+        "XS": 2
       },
       "vacant_by_type": {
         "CA": 3,
@@ -10699,12 +10701,13 @@
           "vacated": 1
         },
         "OFFICE OF THE COMMISSIONER": {
-          "total": 5,
-          "filled": 4,
+          "total": 7,
+          "filled": 6,
           "vacant": 1,
           "by_type": {
             "NA": 2,
-            "PAS": 3
+            "PAS": 3,
+            "XS": 2
           },
           "vacated": 5
         },

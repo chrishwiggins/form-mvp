@@ -1,5 +1,5 @@
 /**
- * TSC Conflict Detection System
+ * FORM Conflict Detection System
  *
  * Implements cross-source validation and conflict detection for government data.
  * Based on G2A recommendations for triangulation and confidence bands.
@@ -21,7 +21,7 @@ class ConflictDetector {
             tierConfidence: {
                 'A': 0.95, // Primary government APIs
                 'B': 0.85, // Oversight/synthesized
-                'C': 0.75, // TSC derived
+                'C': 0.75, // FORM derived
                 'D': 0.65  // External references
             },
 

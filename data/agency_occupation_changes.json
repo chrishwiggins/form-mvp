@@ -1,83 +1,83 @@
 {
   "version": "1.0.0",
-  "created": "2026-11-04T11:15:43.736630",
-  "source": "FORM-computed from OPM FedScope Employment cubes (2025-01 fwd_record baseline, 2026-08 FWD current). Per-agency top-15 occupational series with change vs baseline. Current per-agency counts use the same extractor as data/fedscope_occupations.json. Regenerate: uv run python3 scripts/build_agency_occupation_changes.py --current <may2026 cube> --baseline-cube '202501 Employment'",
+  "created": "2026-12-02T22:32:02.090952",
+  "source": "FORM-computed from OPM FedScope Employment cubes (2025-01 fwd_record baseline, 2026-10 FWD current). Per-agency top-15 occupational series with change vs baseline. Current per-agency counts use the same extractor as data/fedscope_occupations.json. Regenerate: uv run python3 scripts/build_agency_occupation_changes.py --current <may2026 cube> --baseline-cube '202501 Employment'",
   "baseline_date": "2025-01",
-  "current_date": "2026-08",
+  "current_date": "2026-10",
   "top_n": 15,
   "agencies": {
     "AG": {
       "code": "AG",
       "name": "Department of Agriculture",
-      "current_total": 77496,
+      "current_total": 74516,
       "baseline_total": 90314,
-      "unique_occupations": 276,
+      "unique_occupations": 274,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0462",
           "title": "FORESTRY TECHNICIAN",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 9933,
+          "current": 8743,
           "baseline": 8843,
-          "change": 1090,
-          "pct": 12.3,
-          "percentage": 12.8
+          "change": -100,
+          "pct": -1.1,
+          "percentage": 11.7
         },
         {
           "rank": 2,
-          "occ_code": "0456",
-          "title": "WILDLAND FIRE MANAGEMENT",
-          "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 6169,
-          "baseline": 440,
-          "change": 5729,
-          "pct": 1302.0,
-          "percentage": 8.0
-        },
-        {
-          "rank": 3,
           "occ_code": "1862",
           "title": "CONSUMER SAFETY INSPECTION",
           "family": "INVESTIGATION GROUP",
-          "current": 5271,
+          "current": 5305,
           "baseline": 5338,
-          "change": -67,
-          "pct": -1.3,
-          "percentage": 6.8
+          "change": -33,
+          "pct": -0.6,
+          "percentage": 7.1
         },
         {
-          "rank": 4,
+          "rank": 3,
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 4762,
+          "current": 4797,
           "baseline": 6280,
-          "change": -1518,
-          "pct": -24.2,
-          "percentage": 6.1
+          "change": -1483,
+          "pct": -23.6,
+          "percentage": 6.4
         },
         {
-          "rank": 5,
+          "rank": 4,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 4621,
+          "current": 4650,
           "baseline": 6039,
-          "change": -1418,
-          "pct": -23.5,
-          "percentage": 6.0
+          "change": -1389,
+          "pct": -23.0,
+          "percentage": 6.2
+        },
+        {
+          "rank": 5,
+          "occ_code": "0456",
+          "title": "WILDLAND FIRE MANAGEMENT",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "current": 4603,
+          "baseline": 440,
+          "change": 4163,
+          "pct": 946.1,
+          "percentage": 6.2
         },
         {
           "rank": 6,
           "occ_code": "0457",
           "title": "SOIL CONSERVATION",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 4071,
+          "current": 4033,
           "baseline": 4863,
-          "change": -792,
-          "pct": -16.3,
-          "percentage": 5.3
+          "change": -830,
+          "pct": -17.1,
+          "percentage": 5.4
         },
         {
           "rank": 7,
@@ -88,83 +88,83 @@
           "baseline": 4164,
           "change": -1101,
           "pct": -26.4,
-          "percentage": 4.0
+          "percentage": 4.1
         },
         {
           "rank": 8,
           "occ_code": "1165",
           "title": "LOAN SPECIALIST",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 2376,
+          "current": 2349,
           "baseline": 3327,
-          "change": -951,
-          "pct": -28.6,
-          "percentage": 3.1
+          "change": -978,
+          "pct": -29.4,
+          "percentage": 3.2
         },
         {
           "rank": 9,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 2077,
+          "current": 2073,
           "baseline": 2931,
-          "change": -854,
-          "pct": -29.1,
-          "percentage": 2.7
+          "change": -858,
+          "pct": -29.3,
+          "percentage": 2.8
         },
         {
           "rank": 10,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1790,
+          "current": 1804,
           "baseline": 2777,
-          "change": -987,
-          "pct": -35.5,
-          "percentage": 2.3
+          "change": -973,
+          "pct": -35.0,
+          "percentage": 2.4
         },
         {
           "rank": 11,
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 1706,
+          "current": 1711,
           "baseline": 2497,
-          "change": -791,
-          "pct": -31.7,
-          "percentage": 2.2
+          "change": -786,
+          "pct": -31.5,
+          "percentage": 2.3
         },
         {
           "rank": 12,
           "occ_code": "1980",
           "title": "AGRICULTURAL COMMODITY GRADING",
           "family": "QUALITY ASSURANCE, INSPECTION, AND GRADING GROUP",
-          "current": 1541,
+          "current": 1535,
           "baseline": 1680,
-          "change": -139,
-          "pct": -8.3,
-          "percentage": 2.0
+          "change": -145,
+          "pct": -8.6,
+          "percentage": 2.1
         },
         {
           "rank": 13,
           "occ_code": "0460",
           "title": "FORESTRY",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 1267,
+          "current": 1256,
           "baseline": 1483,
-          "change": -216,
-          "pct": -14.6,
-          "percentage": 1.6
+          "change": -227,
+          "pct": -15.3,
+          "percentage": 1.7
         },
         {
           "rank": 14,
           "occ_code": "0701",
           "title": "VETERINARY MEDICAL SCIENCE",
           "family": "VETERINARY MEDICAL SCIENCE GROUP",
-          "current": 1134,
+          "current": 1136,
           "baseline": 1476,
-          "change": -342,
-          "pct": -23.2,
+          "change": -340,
+          "pct": -23.0,
           "percentage": 1.5
         },
         {
@@ -172,41 +172,41 @@
           "occ_code": "0486",
           "title": "WILDLIFE BIOLOGY",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 1104,
+          "current": 1108,
           "baseline": 1167,
-          "change": -63,
-          "pct": -5.4,
-          "percentage": 1.4
+          "change": -59,
+          "pct": -5.1,
+          "percentage": 1.5
         }
       ]
     },
     "CM": {
       "code": "CM",
       "name": "Department of Commerce",
-      "current_total": 41256,
+      "current_total": 41457,
       "baseline_total": 48803,
-      "unique_occupations": 226,
+      "unique_occupations": 222,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1224",
           "title": "PATENT EXAMINING",
           "family": "COPYRIGHT, PATENT, AND TRADEMARK GROUP",
-          "current": 9429,
+          "current": 9409,
           "baseline": 9604,
-          "change": -175,
-          "pct": -1.8,
-          "percentage": 22.9
+          "change": -195,
+          "pct": -2.0,
+          "percentage": 22.7
         },
         {
           "rank": 2,
           "occ_code": "0303",
           "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 6873,
+          "current": 6938,
           "baseline": 8218,
-          "change": -1345,
-          "pct": -16.4,
+          "change": -1280,
+          "pct": -15.6,
           "percentage": 16.7
         },
         {
@@ -214,10 +214,10 @@
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 2697,
+          "current": 2688,
           "baseline": 3420,
-          "change": -723,
-          "pct": -21.1,
+          "change": -732,
+          "pct": -21.4,
           "percentage": 6.5
         },
         {
@@ -225,21 +225,21 @@
           "occ_code": "1340",
           "title": "METEOROLOGY",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 2182,
+          "current": 2228,
           "baseline": 2379,
-          "change": -197,
-          "pct": -8.3,
-          "percentage": 5.3
+          "change": -151,
+          "pct": -6.3,
+          "percentage": 5.4
         },
         {
           "rank": 5,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1701,
+          "current": 1714,
           "baseline": 2214,
-          "change": -513,
-          "pct": -23.2,
+          "change": -500,
+          "pct": -22.6,
           "percentage": 4.1
         },
         {
@@ -247,10 +247,10 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1562,
+          "current": 1577,
           "baseline": 2016,
-          "change": -454,
-          "pct": -22.5,
+          "change": -439,
+          "pct": -21.8,
           "percentage": 3.8
         },
         {
@@ -258,10 +258,10 @@
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 1470,
+          "current": 1483,
           "baseline": 1576,
-          "change": -106,
-          "pct": -6.7,
+          "change": -93,
+          "pct": -5.9,
           "percentage": 3.6
         },
         {
@@ -269,10 +269,10 @@
           "occ_code": "1530",
           "title": "STATISTICS",
           "family": "MATHEMATICS AND STATISTICS GROUP",
-          "current": 1315,
+          "current": 1332,
           "baseline": 1581,
-          "change": -266,
-          "pct": -16.8,
+          "change": -249,
+          "pct": -15.7,
           "percentage": 3.2
         },
         {
@@ -280,10 +280,10 @@
           "occ_code": "1301",
           "title": "GENERAL PHYSICAL SCIENCE",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 1027,
+          "current": 1032,
           "baseline": 1247,
-          "change": -220,
-          "pct": -17.6,
+          "change": -215,
+          "pct": -17.2,
           "percentage": 2.5
         },
         {
@@ -291,10 +291,10 @@
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 676,
+          "current": 681,
           "baseline": 907,
-          "change": -231,
-          "pct": -25.5,
+          "change": -226,
+          "pct": -24.9,
           "percentage": 1.6
         },
         {
@@ -302,10 +302,10 @@
           "occ_code": "0482",
           "title": "FISH BIOLOGY",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 596,
+          "current": 587,
           "baseline": 758,
-          "change": -162,
-          "pct": -21.4,
+          "change": -171,
+          "pct": -22.6,
           "percentage": 1.4
         },
         {
@@ -313,10 +313,10 @@
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 562,
+          "current": 566,
           "baseline": 723,
-          "change": -161,
-          "pct": -22.3,
+          "change": -157,
+          "pct": -21.7,
           "percentage": 1.4
         },
         {
@@ -324,10 +324,10 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 459,
+          "current": 474,
           "baseline": 548,
-          "change": -89,
-          "pct": -16.2,
+          "change": -74,
+          "pct": -13.5,
           "percentage": 1.1
         },
         {
@@ -335,10 +335,10 @@
           "occ_code": "0110",
           "title": "ECONOMIST",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 431,
+          "current": 425,
           "baseline": 545,
-          "change": -114,
-          "pct": -20.9,
+          "change": -120,
+          "pct": -22.0,
           "percentage": 1.0
         },
         {
@@ -346,18 +346,18 @@
           "occ_code": "0856",
           "title": "ELECTRONICS TECHNICAL",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 398,
+          "current": 390,
           "baseline": 439,
-          "change": -41,
-          "pct": -9.3,
-          "percentage": 1.0
+          "change": -49,
+          "pct": -11.2,
+          "percentage": 0.9
         }
       ]
     },
     "DD": {
       "code": "DD",
       "name": "Department of Defense",
-      "current_total": 680072,
+      "current_total": 674692,
       "baseline_total": 774572,
       "unique_occupations": 575,
       "top_occupations": [
@@ -366,10 +366,10 @@
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 41223,
+          "current": 41074,
           "baseline": 46861,
-          "change": -5638,
-          "pct": -12.0,
+          "change": -5787,
+          "pct": -12.3,
           "percentage": 6.1
         },
         {
@@ -377,10 +377,10 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 36667,
+          "current": 36228,
           "baseline": 44864,
-          "change": -8197,
-          "pct": -18.3,
+          "change": -8636,
+          "pct": -19.2,
           "percentage": 5.4
         },
         {
@@ -388,21 +388,21 @@
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 31044,
+          "current": 30565,
           "baseline": 36188,
-          "change": -5144,
-          "pct": -14.2,
-          "percentage": 4.6
+          "change": -5623,
+          "pct": -15.5,
+          "percentage": 4.5
         },
         {
           "rank": 4,
           "occ_code": "1102",
           "title": "CONTRACTING",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 25314,
+          "current": 25248,
           "baseline": 28377,
-          "change": -3063,
-          "pct": -10.8,
+          "change": -3129,
+          "pct": -11.0,
           "percentage": 3.7
         },
         {
@@ -410,10 +410,10 @@
           "occ_code": "0801",
           "title": "GENERAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 19545,
+          "current": 19405,
           "baseline": 21992,
-          "change": -2447,
-          "pct": -11.1,
+          "change": -2587,
+          "pct": -11.8,
           "percentage": 2.9
         },
         {
@@ -421,10 +421,10 @@
           "occ_code": "0346",
           "title": "LOGISTICS MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 19275,
+          "current": 19132,
           "baseline": 22038,
-          "change": -2763,
-          "pct": -12.5,
+          "change": -2906,
+          "pct": -13.2,
           "percentage": 2.8
         },
         {
@@ -432,10 +432,10 @@
           "occ_code": "0501",
           "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 15378,
+          "current": 15511,
           "baseline": 17099,
-          "change": -1721,
-          "pct": -10.1,
+          "change": -1588,
+          "pct": -9.3,
           "percentage": 2.3
         },
         {
@@ -443,21 +443,21 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 14639,
+          "current": 14492,
           "baseline": 16744,
-          "change": -2105,
-          "pct": -12.6,
-          "percentage": 2.2
+          "change": -2252,
+          "pct": -13.4,
+          "percentage": 2.1
         },
         {
           "rank": 9,
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 14125,
+          "current": 14165,
           "baseline": 15840,
-          "change": -1715,
-          "pct": -10.8,
+          "change": -1675,
+          "pct": -10.6,
           "percentage": 2.1
         },
         {
@@ -465,10 +465,10 @@
           "occ_code": "0830",
           "title": "MECHANICAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 12133,
+          "current": 12110,
           "baseline": 13321,
-          "change": -1188,
-          "pct": -8.9,
+          "change": -1211,
+          "pct": -9.1,
           "percentage": 1.8
         },
         {
@@ -476,9 +476,9 @@
           "occ_code": "0802",
           "title": "ENGINEERING TECHNICAL",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 11640,
+          "current": 11634,
           "baseline": 13060,
-          "change": -1420,
+          "change": -1426,
           "pct": -10.9,
           "percentage": 1.7
         },
@@ -487,10 +487,10 @@
           "occ_code": "0855",
           "title": "ELECTRONICS ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 11471,
+          "current": 11395,
           "baseline": 13265,
-          "change": -1794,
-          "pct": -13.5,
+          "change": -1870,
+          "pct": -14.1,
           "percentage": 1.7
         },
         {
@@ -498,21 +498,21 @@
           "occ_code": "1701",
           "title": "GENERAL EDUCATION AND TRAINING",
           "family": "EDUCATION GROUP",
-          "current": 11196,
+          "current": 11268,
           "baseline": 12131,
-          "change": -935,
-          "pct": -7.7,
-          "percentage": 1.6
+          "change": -863,
+          "pct": -7.1,
+          "percentage": 1.7
         },
         {
           "rank": 14,
           "occ_code": "0080",
           "title": "SECURITY ADMINISTRATION",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 11120,
+          "current": 11056,
           "baseline": 12434,
-          "change": -1314,
-          "pct": -10.6,
+          "change": -1378,
+          "pct": -11.1,
           "percentage": 1.6
         },
         {
@@ -520,18 +520,18 @@
           "occ_code": "1550",
           "title": "COMPUTER SCIENCE",
           "family": "MATHEMATICS AND STATISTICS GROUP",
-          "current": 9158,
+          "current": 9193,
           "baseline": 9801,
-          "change": -643,
-          "pct": -6.6,
-          "percentage": 1.3
+          "change": -608,
+          "pct": -6.2,
+          "percentage": 1.4
         }
       ]
     },
     "ED": {
       "code": "ED",
       "name": "Department of Education",
-      "current_total": 2294,
+      "current_total": 2335,
       "baseline_total": 4111,
       "unique_occupations": 51,
       "top_occupations": [
@@ -540,54 +540,54 @@
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 469,
+          "current": 474,
           "baseline": 916,
-          "change": -447,
-          "pct": -48.8,
-          "percentage": 20.4
+          "change": -442,
+          "pct": -48.3,
+          "percentage": 20.3
         },
         {
           "rank": 2,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 339,
+          "current": 344,
           "baseline": 476,
-          "change": -137,
-          "pct": -28.8,
-          "percentage": 14.8
+          "change": -132,
+          "pct": -27.7,
+          "percentage": 14.7
         },
         {
           "rank": 3,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 284,
+          "current": 282,
           "baseline": 632,
-          "change": -348,
-          "pct": -55.1,
-          "percentage": 12.4
+          "change": -350,
+          "pct": -55.4,
+          "percentage": 12.1
         },
         {
           "rank": 4,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 183,
+          "current": 192,
           "baseline": 304,
-          "change": -121,
-          "pct": -39.8,
-          "percentage": 8.0
+          "change": -112,
+          "pct": -36.8,
+          "percentage": 8.2
         },
         {
           "rank": 5,
           "occ_code": "1720",
           "title": "EDUCATION PROGRAM",
           "family": "EDUCATION GROUP",
-          "current": 167,
+          "current": 171,
           "baseline": 289,
-          "change": -122,
-          "pct": -42.2,
+          "change": -118,
+          "pct": -40.8,
           "percentage": 7.3
         },
         {
@@ -595,22 +595,22 @@
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 119,
+          "current": 130,
           "baseline": 261,
-          "change": -142,
-          "pct": -54.4,
-          "percentage": 5.2
+          "change": -131,
+          "pct": -50.2,
+          "percentage": 5.6
         },
         {
           "rank": 7,
           "occ_code": "1102",
           "title": "CONTRACTING",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 98,
+          "current": 95,
           "baseline": 119,
-          "change": -21,
-          "pct": -17.6,
-          "percentage": 4.3
+          "change": -24,
+          "pct": -20.2,
+          "percentage": 4.1
         },
         {
           "rank": 8,
@@ -639,97 +639,97 @@
           "occ_code": "0510",
           "title": "ACCOUNTING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 55,
+          "current": 54,
           "baseline": 89,
-          "change": -34,
-          "pct": -38.2,
-          "percentage": 2.4
+          "change": -35,
+          "pct": -39.3,
+          "percentage": 2.3
         },
         {
           "rank": 11,
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 36,
+          "current": 49,
           "baseline": 56,
-          "change": -20,
-          "pct": -35.7,
-          "percentage": 1.6
+          "change": -7,
+          "pct": -12.5,
+          "percentage": 2.1
         },
         {
           "rank": 12,
           "occ_code": "0560",
           "title": "BUDGET ANALYSIS",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 36,
+          "current": 37,
           "baseline": 63,
-          "change": -27,
-          "pct": -42.9,
+          "change": -26,
+          "pct": -41.3,
           "percentage": 1.6
         },
         {
           "rank": 13,
-          "occ_code": "0360",
-          "title": "EQUAL OPPORTUNITY COMPLIANCE",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 33,
-          "baseline": 61,
-          "change": -28,
-          "pct": -45.9,
-          "percentage": 1.4
-        },
-        {
-          "rank": 14,
-          "occ_code": "1801",
-          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
-          "family": "INVESTIGATION GROUP",
-          "current": 30,
-          "baseline": 30,
-          "change": 0,
-          "pct": 0.0,
-          "percentage": 1.3
-        },
-        {
-          "rank": 15,
           "occ_code": "1730",
           "title": "EDUCATION RESEARCH",
           "family": "EDUCATION GROUP",
-          "current": 30,
+          "current": 35,
           "baseline": 98,
-          "change": -68,
-          "pct": -69.4,
-          "percentage": 1.3
+          "change": -63,
+          "pct": -64.3,
+          "percentage": 1.5
+        },
+        {
+          "rank": 14,
+          "occ_code": "0360",
+          "title": "EQUAL OPPORTUNITY COMPLIANCE",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 32,
+          "baseline": 61,
+          "change": -29,
+          "pct": -47.5,
+          "percentage": 1.4
+        },
+        {
+          "rank": 15,
+          "occ_code": "1801",
+          "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
+          "family": "INVESTIGATION GROUP",
+          "current": 29,
+          "baseline": 30,
+          "change": -1,
+          "pct": -3.3,
+          "percentage": 1.2
         }
       ]
     },
     "DN": {
       "code": "DN",
       "name": "Department of Energy",
-      "current_total": 13413,
+      "current_total": 13457,
       "baseline_total": 17592,
-      "unique_occupations": 172,
+      "unique_occupations": 170,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0801",
           "title": "GENERAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 1265,
+          "current": 1280,
           "baseline": 1790,
-          "change": -525,
-          "pct": -29.3,
-          "percentage": 9.4
+          "change": -510,
+          "pct": -28.5,
+          "percentage": 9.5
         },
         {
           "rank": 2,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1053,
+          "current": 1096,
           "baseline": 1586,
-          "change": -533,
-          "pct": -33.6,
-          "percentage": 7.9
+          "change": -490,
+          "pct": -30.9,
+          "percentage": 8.1
         },
         {
           "rank": 3,
@@ -747,32 +747,32 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 723,
+          "current": 713,
           "baseline": 1179,
-          "change": -456,
-          "pct": -38.7,
-          "percentage": 5.4
+          "change": -466,
+          "pct": -39.5,
+          "percentage": 5.3
         },
         {
           "rank": 5,
           "occ_code": "1301",
           "title": "GENERAL PHYSICAL SCIENCE",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 612,
+          "current": 627,
           "baseline": 880,
-          "change": -268,
-          "pct": -30.5,
-          "percentage": 4.6
+          "change": -253,
+          "pct": -28.7,
+          "percentage": 4.7
         },
         {
           "rank": 6,
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 591,
+          "current": 593,
           "baseline": 830,
-          "change": -239,
-          "pct": -28.8,
+          "change": -237,
+          "pct": -28.6,
           "percentage": 4.4
         },
         {
@@ -780,21 +780,21 @@
           "occ_code": "2810",
           "title": "HIGH VOLTAGE ELECTRICIAN",
           "family": "ELECTRICAL INSTALLATION AND MAINTENANCE FAMILY",
-          "current": 582,
+          "current": 591,
           "baseline": 629,
-          "change": -47,
-          "pct": -7.5,
-          "percentage": 4.3
+          "change": -38,
+          "pct": -6.0,
+          "percentage": 4.4
         },
         {
           "rank": 8,
           "occ_code": "1102",
           "title": "CONTRACTING",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 568,
+          "current": 565,
           "baseline": 718,
-          "change": -150,
-          "pct": -20.9,
+          "change": -153,
+          "pct": -21.3,
           "percentage": 4.2
         },
         {
@@ -802,32 +802,32 @@
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 519,
+          "current": 518,
           "baseline": 688,
-          "change": -169,
-          "pct": -24.6,
-          "percentage": 3.9
+          "change": -170,
+          "pct": -24.7,
+          "percentage": 3.8
         },
         {
           "rank": 10,
           "occ_code": "0850",
           "title": "ELECTRICAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 517,
+          "current": 506,
           "baseline": 589,
-          "change": -72,
-          "pct": -12.2,
-          "percentage": 3.9
+          "change": -83,
+          "pct": -14.1,
+          "percentage": 3.8
         },
         {
           "rank": 11,
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 461,
+          "current": 458,
           "baseline": 605,
-          "change": -144,
-          "pct": -23.8,
+          "change": -147,
+          "pct": -24.3,
           "percentage": 3.4
         },
         {
@@ -835,43 +835,43 @@
           "occ_code": "1130",
           "title": "PUBLIC UTILITIES SPECIALIST",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 418,
+          "current": 408,
           "baseline": 466,
-          "change": -48,
-          "pct": -10.3,
-          "percentage": 3.1
+          "change": -58,
+          "pct": -12.4,
+          "percentage": 3.0
         },
         {
           "rank": 13,
           "occ_code": "0080",
           "title": "SECURITY ADMINISTRATION",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 350,
+          "current": 354,
           "baseline": 407,
-          "change": -57,
-          "pct": -14.0,
+          "change": -53,
+          "pct": -13.0,
           "percentage": 2.6
         },
         {
           "rank": 14,
-          "occ_code": "0084",
-          "title": "NUCLEAR MATERIALS COURIER",
-          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 294,
-          "baseline": 270,
-          "change": 24,
-          "pct": 8.9,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "current": 298,
+          "baseline": 375,
+          "change": -77,
+          "pct": -20.5,
           "percentage": 2.2
         },
         {
           "rank": 15,
-          "occ_code": "0201",
-          "title": "HUMAN RESOURCES MANAGEMENT",
-          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 283,
-          "baseline": 375,
-          "change": -92,
-          "pct": -24.5,
+          "occ_code": "0084",
+          "title": "NUCLEAR MATERIALS COURIER",
+          "family": "MISCELLANEOUS OCCUPATIONS GROUP",
+          "current": 280,
+          "baseline": 270,
+          "change": 10,
+          "pct": 3.7,
           "percentage": 2.1
         }
       ]
@@ -879,7 +879,7 @@
     "HE": {
       "code": "HE",
       "name": "Department of Health and Human Services",
-      "current_total": 72783,
+      "current_total": 72841,
       "baseline_total": 93397,
       "unique_occupations": 264,
       "top_occupations": [
@@ -888,10 +888,10 @@
           "occ_code": "0601",
           "title": "GENERAL HEALTH SCIENCE",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 7911,
+          "current": 7971,
           "baseline": 10006,
-          "change": -2095,
-          "pct": -20.9,
+          "change": -2035,
+          "pct": -20.3,
           "percentage": 10.9
         },
         {
@@ -899,10 +899,10 @@
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 4785,
+          "current": 4793,
           "baseline": 5501,
-          "change": -716,
-          "pct": -13.0,
+          "change": -708,
+          "pct": -12.9,
           "percentage": 6.6
         },
         {
@@ -910,10 +910,10 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 4755,
+          "current": 4721,
           "baseline": 6621,
-          "change": -1866,
-          "pct": -28.2,
+          "change": -1900,
+          "pct": -28.7,
           "percentage": 6.5
         },
         {
@@ -921,10 +921,10 @@
           "occ_code": "0610",
           "title": "NURSE",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 3994,
+          "current": 3992,
           "baseline": 4598,
-          "change": -604,
-          "pct": -13.1,
+          "change": -606,
+          "pct": -13.2,
           "percentage": 5.5
         },
         {
@@ -932,21 +932,21 @@
           "occ_code": "0602",
           "title": "MEDICAL OFFICER",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 3961,
+          "current": 3880,
           "baseline": 5223,
-          "change": -1262,
-          "pct": -24.2,
-          "percentage": 5.4
+          "change": -1343,
+          "pct": -25.7,
+          "percentage": 5.3
         },
         {
           "rank": 6,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 3694,
+          "current": 3724,
           "baseline": 5711,
-          "change": -2017,
-          "pct": -35.3,
+          "change": -1987,
+          "pct": -34.8,
           "percentage": 5.1
         },
         {
@@ -954,32 +954,32 @@
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 3149,
+          "current": 3163,
           "baseline": 4129,
-          "change": -980,
-          "pct": -23.7,
+          "change": -966,
+          "pct": -23.4,
           "percentage": 4.3
         },
         {
           "rank": 8,
-          "occ_code": "0685",
-          "title": "PUBLIC HEALTH PROGRAM SPECIALIST",
+          "occ_code": "0696",
+          "title": "CONSUMER SAFETY",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 3081,
-          "baseline": 4558,
-          "change": -1477,
-          "pct": -32.4,
+          "current": 3088,
+          "baseline": 3340,
+          "change": -252,
+          "pct": -7.5,
           "percentage": 4.2
         },
         {
           "rank": 9,
-          "occ_code": "0696",
-          "title": "CONSUMER SAFETY",
+          "occ_code": "0685",
+          "title": "PUBLIC HEALTH PROGRAM SPECIALIST",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 3059,
-          "baseline": 3340,
-          "change": -281,
-          "pct": -8.4,
+          "current": 3073,
+          "baseline": 4558,
+          "change": -1485,
+          "pct": -32.6,
           "percentage": 4.2
         },
         {
@@ -987,10 +987,10 @@
           "occ_code": "0107",
           "title": "HEALTH INSURANCE ADMINISTRATION",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 2445,
+          "current": 2450,
           "baseline": 2923,
-          "change": -478,
-          "pct": -16.4,
+          "change": -473,
+          "pct": -16.2,
           "percentage": 3.4
         },
         {
@@ -998,21 +998,21 @@
           "occ_code": "0101",
           "title": "SOCIAL SCIENCE",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 1721,
+          "current": 1709,
           "baseline": 2304,
-          "change": -583,
-          "pct": -25.3,
-          "percentage": 2.4
+          "change": -595,
+          "pct": -25.8,
+          "percentage": 2.3
         },
         {
           "rank": 12,
           "occ_code": "1320",
           "title": "CHEMISTRY",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 1438,
+          "current": 1435,
           "baseline": 1702,
-          "change": -264,
-          "pct": -15.5,
+          "change": -267,
+          "pct": -15.7,
           "percentage": 2.0
         },
         {
@@ -1020,10 +1020,10 @@
           "occ_code": "0640",
           "title": "HEALTH AID AND TECHNICIAN",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 1297,
+          "current": 1280,
           "baseline": 1441,
-          "change": -144,
-          "pct": -10.0,
+          "change": -161,
+          "pct": -11.2,
           "percentage": 1.8
         },
         {
@@ -1031,21 +1031,21 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 1087,
+          "current": 1097,
           "baseline": 1344,
-          "change": -257,
-          "pct": -19.1,
+          "change": -247,
+          "pct": -18.4,
           "percentage": 1.5
         },
         {
           "rank": 15,
-          "occ_code": "0403",
-          "title": "MICROBIOLOGY",
-          "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 964,
-          "baseline": 1137,
-          "change": -173,
-          "pct": -15.2,
+          "occ_code": "0660",
+          "title": "PHARMACIST",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "current": 957,
+          "baseline": 1079,
+          "change": -122,
+          "pct": -11.3,
           "percentage": 1.3
         }
       ]
@@ -1053,63 +1053,63 @@
     "HS": {
       "code": "HS",
       "name": "Department of Homeland Security",
-      "current_total": 225574,
+      "current_total": 226115,
       "baseline_total": 231795,
-      "unique_occupations": 283,
+      "unique_occupations": 282,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1802",
           "title": "COMPLIANCE INSPECTION AND SUPPORT",
           "family": "INVESTIGATION GROUP",
-          "current": 51306,
+          "current": 50821,
           "baseline": 56903,
-          "change": -5597,
-          "pct": -9.8,
-          "percentage": 22.7
+          "change": -6082,
+          "pct": -10.7,
+          "percentage": 22.5
         },
         {
           "rank": 2,
           "occ_code": "1801",
           "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 33498,
+          "current": 33167,
           "baseline": 30492,
-          "change": 3006,
-          "pct": 9.9,
-          "percentage": 14.9
+          "change": 2675,
+          "pct": 8.8,
+          "percentage": 14.7
         },
         {
           "rank": 3,
           "occ_code": "1895",
           "title": "CUSTOMS AND BORDER PROTECTION",
           "family": "INVESTIGATION GROUP",
-          "current": 27650,
+          "current": 28021,
           "baseline": 26026,
-          "change": 1624,
-          "pct": 6.2,
-          "percentage": 12.3
+          "change": 1995,
+          "pct": 7.7,
+          "percentage": 12.4
         },
         {
           "rank": 4,
           "occ_code": "1896",
           "title": "BORDER PATROL ENFORCEMENT SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 22464,
+          "current": 23183,
           "baseline": 19156,
-          "change": 3308,
-          "pct": 17.3,
-          "percentage": 10.0
+          "change": 4027,
+          "pct": 21.0,
+          "percentage": 10.3
         },
         {
           "rank": 5,
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 13650,
+          "current": 13902,
           "baseline": 10834,
-          "change": 2816,
-          "pct": 26.0,
+          "change": 3068,
+          "pct": 28.3,
           "percentage": 6.1
         },
         {
@@ -1117,10 +1117,10 @@
           "occ_code": "0089",
           "title": "EMERGENCY MANAGEMENT SPECIALIST",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 9997,
+          "current": 9890,
           "baseline": 11430,
-          "change": -1433,
-          "pct": -12.5,
+          "change": -1540,
+          "pct": -13.5,
           "percentage": 4.4
         },
         {
@@ -1128,21 +1128,21 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 9354,
+          "current": 9395,
           "baseline": 12195,
-          "change": -2841,
-          "pct": -23.3,
-          "percentage": 4.1
+          "change": -2800,
+          "pct": -23.0,
+          "percentage": 4.2
         },
         {
           "rank": 8,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 8645,
+          "current": 8626,
           "baseline": 10776,
-          "change": -2131,
-          "pct": -19.8,
+          "change": -2150,
+          "pct": -20.0,
           "percentage": 3.8
         },
         {
@@ -1150,10 +1150,10 @@
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 5690,
+          "current": 5702,
           "baseline": 6556,
-          "change": -866,
-          "pct": -13.2,
+          "change": -854,
+          "pct": -13.0,
           "percentage": 2.5
         },
         {
@@ -1161,10 +1161,10 @@
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 4058,
+          "current": 4026,
           "baseline": 3493,
-          "change": 565,
-          "pct": 16.2,
+          "change": 533,
+          "pct": 15.3,
           "percentage": 1.8
         },
         {
@@ -1172,10 +1172,10 @@
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 2871,
+          "current": 2866,
           "baseline": 2898,
-          "change": -27,
-          "pct": -0.9,
+          "change": -32,
+          "pct": -1.1,
           "percentage": 1.3
         },
         {
@@ -1183,10 +1183,10 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 2430,
+          "current": 2465,
           "baseline": 2416,
-          "change": 14,
-          "pct": 0.6,
+          "change": 49,
+          "pct": 2.0,
           "percentage": 1.1
         },
         {
@@ -1194,10 +1194,10 @@
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1930,
+          "current": 1949,
           "baseline": 2235,
-          "change": -305,
-          "pct": -13.6,
+          "change": -286,
+          "pct": -12.8,
           "percentage": 0.9
         },
         {
@@ -1205,10 +1205,10 @@
           "occ_code": "0080",
           "title": "SECURITY ADMINISTRATION",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 1901,
+          "current": 1911,
           "baseline": 2028,
-          "change": -127,
-          "pct": -6.3,
+          "change": -117,
+          "pct": -5.8,
           "percentage": 0.8
         },
         {
@@ -1216,10 +1216,10 @@
           "occ_code": "0083",
           "title": "POLICE",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 1750,
+          "current": 1835,
           "baseline": 1634,
-          "change": 116,
-          "pct": 7.1,
+          "change": 201,
+          "pct": 12.3,
           "percentage": 0.8
         }
       ]
@@ -1227,19 +1227,19 @@
     "HU": {
       "code": "HU",
       "name": "Department of Housing and Urban Development",
-      "current_total": 5841,
+      "current_total": 5859,
       "baseline_total": 8791,
-      "unique_occupations": 75,
+      "unique_occupations": 74,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 1700,
+          "current": 1704,
           "baseline": 2502,
-          "change": -802,
-          "pct": -32.1,
+          "change": -798,
+          "pct": -31.9,
           "percentage": 29.1
         },
         {
@@ -1247,120 +1247,120 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 870,
+          "current": 914,
           "baseline": 1218,
-          "change": -348,
-          "pct": -28.6,
-          "percentage": 14.9
+          "change": -304,
+          "pct": -25.0,
+          "percentage": 15.6
         },
         {
           "rank": 3,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 808,
+          "current": 793,
           "baseline": 1281,
-          "change": -473,
-          "pct": -36.9,
-          "percentage": 13.8
+          "change": -488,
+          "pct": -38.1,
+          "percentage": 13.5
         },
         {
           "rank": 4,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 269,
+          "current": 274,
           "baseline": 447,
-          "change": -178,
-          "pct": -39.8,
-          "percentage": 4.6
+          "change": -173,
+          "pct": -38.7,
+          "percentage": 4.7
         },
         {
           "rank": 5,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 214,
+          "current": 234,
           "baseline": 284,
-          "change": -70,
-          "pct": -24.6,
-          "percentage": 3.7
+          "change": -50,
+          "pct": -17.6,
+          "percentage": 4.0
         },
         {
           "rank": 6,
           "occ_code": "0511",
           "title": "AUDITING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 200,
+          "current": 197,
           "baseline": 232,
-          "change": -32,
-          "pct": -13.8,
+          "change": -35,
+          "pct": -15.1,
           "percentage": 3.4
         },
         {
           "rank": 7,
-          "occ_code": "0360",
-          "title": "EQUAL OPPORTUNITY COMPLIANCE",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 198,
-          "baseline": 396,
-          "change": -198,
-          "pct": -50.0,
-          "percentage": 3.4
-        },
-        {
-          "rank": 8,
           "occ_code": "1160",
           "title": "FINANCIAL ANALYSIS",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 197,
+          "current": 188,
           "baseline": 293,
-          "change": -96,
-          "pct": -32.8,
-          "percentage": 3.4
+          "change": -105,
+          "pct": -35.8,
+          "percentage": 3.2
+        },
+        {
+          "rank": 8,
+          "occ_code": "0360",
+          "title": "EQUAL OPPORTUNITY COMPLIANCE",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 187,
+          "baseline": 396,
+          "change": -209,
+          "pct": -52.8,
+          "percentage": 3.2
         },
         {
           "rank": 9,
-          "occ_code": "1811",
-          "title": "CRIMINAL INVESTIGATION",
-          "family": "INVESTIGATION GROUP",
-          "current": 121,
-          "baseline": 133,
-          "change": -12,
-          "pct": -9.0,
+          "occ_code": "0510",
+          "title": "ACCOUNTING",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 122,
+          "baseline": 145,
+          "change": -23,
+          "pct": -15.9,
           "percentage": 2.1
         },
         {
           "rank": 10,
-          "occ_code": "0510",
-          "title": "ACCOUNTING",
-          "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 120,
-          "baseline": 145,
-          "change": -25,
-          "pct": -17.2,
-          "percentage": 2.1
+          "occ_code": "1811",
+          "title": "CRIMINAL INVESTIGATION",
+          "family": "INVESTIGATION GROUP",
+          "current": 117,
+          "baseline": 133,
+          "change": -16,
+          "pct": -12.0,
+          "percentage": 2.0
         },
         {
           "rank": 11,
           "occ_code": "0501",
           "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 98,
+          "current": 103,
           "baseline": 139,
-          "change": -41,
-          "pct": -29.5,
-          "percentage": 1.7
+          "change": -36,
+          "pct": -25.9,
+          "percentage": 1.8
         },
         {
           "rank": 12,
           "occ_code": "0560",
           "title": "BUDGET ANALYSIS",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 96,
+          "current": 93,
           "baseline": 144,
-          "change": -48,
-          "pct": -33.3,
+          "change": -51,
+          "pct": -35.4,
           "percentage": 1.6
         },
         {
@@ -1368,10 +1368,10 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 82,
+          "current": 81,
           "baseline": 116,
-          "change": -34,
-          "pct": -29.3,
+          "change": -35,
+          "pct": -30.2,
           "percentage": 1.4
         },
         {
@@ -1379,10 +1379,10 @@
           "occ_code": "1171",
           "title": "APPRAISING",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 75,
+          "current": 76,
           "baseline": 123,
-          "change": -48,
-          "pct": -39.0,
+          "change": -47,
+          "pct": -38.2,
           "percentage": 1.3
         },
         {
@@ -1390,10 +1390,10 @@
           "occ_code": "1109",
           "title": "GRANTS MANAGEMENT",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 71,
+          "current": 68,
           "baseline": 121,
-          "change": -50,
-          "pct": -41.3,
+          "change": -53,
+          "pct": -43.8,
           "percentage": 1.2
         }
       ]
@@ -1401,173 +1401,173 @@
     "IN": {
       "code": "IN",
       "name": "Department of the Interior",
-      "current_total": 59776,
+      "current_total": 56437,
       "baseline_total": 63774,
-      "unique_occupations": 316,
+      "unique_occupations": 315,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0025",
           "title": "PARK RANGER",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 4888,
+          "current": 4513,
           "baseline": 3421,
-          "change": 1467,
-          "pct": 42.9,
-          "percentage": 8.2
+          "change": 1092,
+          "pct": 31.9,
+          "percentage": 8.0
         },
         {
           "rank": 2,
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 3555,
+          "current": 3466,
           "baseline": 4607,
-          "change": -1052,
-          "pct": -22.8,
-          "percentage": 5.9
+          "change": -1141,
+          "pct": -24.8,
+          "percentage": 6.1
         },
         {
           "rank": 3,
-          "occ_code": "0456",
-          "title": "WILDLAND FIRE MANAGEMENT",
-          "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 3485,
-          "baseline": 1187,
-          "change": 2298,
-          "pct": 193.6,
+          "occ_code": "4749",
+          "title": "MAINTENANCE MECHANIC",
+          "family": "GENERAL MAINTENANCE AND OPERATIONS WORK FAMILY",
+          "current": 3267,
+          "baseline": 2808,
+          "change": 459,
+          "pct": 16.3,
           "percentage": 5.8
         },
         {
           "rank": 4,
-          "occ_code": "4749",
-          "title": "MAINTENANCE MECHANIC",
-          "family": "GENERAL MAINTENANCE AND OPERATIONS WORK FAMILY",
-          "current": 3429,
-          "baseline": 2808,
-          "change": 621,
-          "pct": 22.1,
-          "percentage": 5.7
+          "occ_code": "0456",
+          "title": "WILDLAND FIRE MANAGEMENT",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "current": 2653,
+          "baseline": 1187,
+          "change": 1466,
+          "pct": 123.5,
+          "percentage": 4.7
         },
         {
           "rank": 5,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 2367,
+          "current": 2265,
           "baseline": 2998,
-          "change": -631,
-          "pct": -21.0,
+          "change": -733,
+          "pct": -24.4,
           "percentage": 4.0
         },
         {
           "rank": 6,
-          "occ_code": "0404",
-          "title": "BIOLOGICAL SCIENCE TECHNICIAN",
-          "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 1752,
-          "baseline": 1036,
-          "change": 716,
-          "pct": 69.1,
-          "percentage": 2.9
-        },
-        {
-          "rank": 7,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 1652,
+          "current": 1567,
           "baseline": 2191,
-          "change": -539,
-          "pct": -24.6,
+          "change": -624,
+          "pct": -28.5,
           "percentage": 2.8
+        },
+        {
+          "rank": 7,
+          "occ_code": "0404",
+          "title": "BIOLOGICAL SCIENCE TECHNICIAN",
+          "family": "BIOLOGICAL SCIENCES GROUP",
+          "current": 1516,
+          "baseline": 1036,
+          "change": 480,
+          "pct": 46.3,
+          "percentage": 2.7
         },
         {
           "rank": 8,
           "occ_code": "0303",
           "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1590,
+          "current": 1488,
           "baseline": 1934,
-          "change": -344,
-          "pct": -17.8,
-          "percentage": 2.7
+          "change": -446,
+          "pct": -23.1,
+          "percentage": 2.6
         },
         {
           "rank": 9,
-          "occ_code": "0343",
-          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1308,
-          "baseline": 1734,
-          "change": -426,
-          "pct": -24.6,
-          "percentage": 2.2
-        },
-        {
-          "rank": 10,
           "occ_code": "1316",
           "title": "HYDROLOGIC TECHNICIAN",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 1270,
+          "current": 1305,
           "baseline": 1506,
-          "change": -236,
-          "pct": -15.7,
-          "percentage": 2.1
+          "change": -201,
+          "pct": -13.3,
+          "percentage": 2.3
+        },
+        {
+          "rank": 10,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 1264,
+          "baseline": 1734,
+          "change": -470,
+          "pct": -27.1,
+          "percentage": 2.2
         },
         {
           "rank": 11,
-          "occ_code": "0503",
-          "title": "FINANCIAL CLERICAL AND ASSISTANCE",
-          "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 980,
-          "baseline": 558,
-          "change": 422,
-          "pct": 75.6,
-          "percentage": 1.6
-        },
-        {
-          "rank": 12,
           "occ_code": "1801",
           "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 950,
+          "current": 946,
           "baseline": 976,
-          "change": -26,
-          "pct": -2.7,
+          "change": -30,
+          "pct": -3.1,
+          "percentage": 1.7
+        },
+        {
+          "rank": 12,
+          "occ_code": "1315",
+          "title": "HYDROLOGY",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "current": 925,
+          "baseline": 1230,
+          "change": -305,
+          "pct": -24.8,
           "percentage": 1.6
         },
         {
           "rank": 13,
-          "occ_code": "1315",
-          "title": "HYDROLOGY",
-          "family": "PHYSICAL SCIENCES GROUP",
-          "current": 946,
-          "baseline": 1230,
-          "change": -284,
-          "pct": -23.1,
+          "occ_code": "0810",
+          "title": "CIVIL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "current": 896,
+          "baseline": 1195,
+          "change": -299,
+          "pct": -25.0,
           "percentage": 1.6
         },
         {
           "rank": 14,
-          "occ_code": "0201",
-          "title": "HUMAN RESOURCES MANAGEMENT",
-          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 937,
-          "baseline": 1181,
-          "change": -244,
-          "pct": -20.7,
-          "percentage": 1.6
+          "occ_code": "0503",
+          "title": "FINANCIAL CLERICAL AND ASSISTANCE",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 864,
+          "baseline": 558,
+          "change": 306,
+          "pct": 54.8,
+          "percentage": 1.5
         },
         {
           "rank": 15,
-          "occ_code": "0810",
-          "title": "CIVIL ENGINEERING",
-          "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 910,
-          "baseline": 1195,
-          "change": -285,
-          "pct": -23.8,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "current": 846,
+          "baseline": 1181,
+          "change": -335,
+          "pct": -28.4,
           "percentage": 1.5
         }
       ]
@@ -1575,19 +1575,19 @@
     "DJ": {
       "code": "DJ",
       "name": "Department of Justice",
-      "current_total": 107516,
+      "current_total": 108617,
       "baseline_total": 116718,
-      "unique_occupations": 225,
+      "unique_occupations": 228,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 22899,
+          "current": 23101,
           "baseline": 23748,
-          "change": -849,
-          "pct": -3.6,
+          "change": -647,
+          "pct": -2.7,
           "percentage": 21.3
         },
         {
@@ -1595,32 +1595,32 @@
           "occ_code": "0007",
           "title": "CORRECTIONAL OFFICER",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 14816,
+          "current": 15373,
           "baseline": 15851,
-          "change": -1035,
-          "pct": -6.5,
-          "percentage": 13.8
+          "change": -478,
+          "pct": -3.0,
+          "percentage": 14.2
         },
         {
           "rank": 3,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 10496,
+          "current": 10739,
           "baseline": 12773,
-          "change": -2277,
-          "pct": -17.8,
-          "percentage": 9.8
+          "change": -2034,
+          "pct": -15.9,
+          "percentage": 9.9
         },
         {
           "rank": 4,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 4635,
+          "current": 4650,
           "baseline": 6683,
-          "change": -2048,
-          "pct": -30.6,
+          "change": -2033,
+          "pct": -30.4,
           "percentage": 4.3
         },
         {
@@ -1628,54 +1628,54 @@
           "occ_code": "0132",
           "title": "INTELLIGENCE",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 4040,
+          "current": 4048,
           "baseline": 4442,
-          "change": -402,
-          "pct": -9.0,
-          "percentage": 3.8
+          "change": -394,
+          "pct": -8.9,
+          "percentage": 3.7
         },
         {
           "rank": 6,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 3752,
+          "current": 3660,
           "baseline": 4378,
-          "change": -626,
-          "pct": -14.3,
-          "percentage": 3.5
+          "change": -718,
+          "pct": -16.4,
+          "percentage": 3.4
         },
         {
           "rank": 7,
           "occ_code": "1801",
           "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 3298,
+          "current": 3302,
           "baseline": 3491,
-          "change": -193,
-          "pct": -5.5,
-          "percentage": 3.1
+          "change": -189,
+          "pct": -5.4,
+          "percentage": 3.0
         },
         {
           "rank": 8,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 3186,
+          "current": 3204,
           "baseline": 3418,
-          "change": -232,
-          "pct": -6.8,
-          "percentage": 3.0
+          "change": -214,
+          "pct": -6.3,
+          "percentage": 2.9
         },
         {
           "rank": 9,
           "occ_code": "0303",
           "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 2937,
+          "current": 2963,
           "baseline": 3056,
-          "change": -119,
-          "pct": -3.9,
+          "change": -93,
+          "pct": -3.0,
           "percentage": 2.7
         },
         {
@@ -1683,10 +1683,10 @@
           "occ_code": "1805",
           "title": "INVESTIGATIVE ANALYSIS",
           "family": "INVESTIGATION GROUP",
-          "current": 2290,
+          "current": 2246,
           "baseline": 512,
-          "change": 1778,
-          "pct": 347.3,
+          "change": 1734,
+          "pct": 338.7,
           "percentage": 2.1
         },
         {
@@ -1694,10 +1694,10 @@
           "occ_code": "0101",
           "title": "SOCIAL SCIENCE",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 2163,
+          "current": 2156,
           "baseline": 2291,
-          "change": -128,
-          "pct": -5.6,
+          "change": -135,
+          "pct": -5.9,
           "percentage": 2.0
         },
         {
@@ -1705,10 +1705,10 @@
           "occ_code": "0950",
           "title": "PARALEGAL SPECIALIST",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 1862,
+          "current": 1863,
           "baseline": 2264,
-          "change": -402,
-          "pct": -17.8,
+          "change": -401,
+          "pct": -17.7,
           "percentage": 1.7
         },
         {
@@ -1716,21 +1716,21 @@
           "occ_code": "0901",
           "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 1676,
+          "current": 1831,
           "baseline": 1519,
-          "change": 157,
-          "pct": 10.3,
-          "percentage": 1.6
+          "change": 312,
+          "pct": 20.5,
+          "percentage": 1.7
         },
         {
           "rank": 14,
           "occ_code": "0006",
           "title": "CORRECTIONAL INSTITUTION ADMINISTRATION",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 1655,
+          "current": 1670,
           "baseline": 1773,
-          "change": -118,
-          "pct": -6.7,
+          "change": -103,
+          "pct": -5.8,
           "percentage": 1.5
         },
         {
@@ -1738,10 +1738,10 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 1548,
+          "current": 1535,
           "baseline": 1643,
-          "change": -95,
-          "pct": -5.8,
+          "change": -108,
+          "pct": -6.6,
           "percentage": 1.4
         }
       ]
@@ -1749,63 +1749,63 @@
     "DL": {
       "code": "DL",
       "name": "Department of Labor",
-      "current_total": 11112,
+      "current_total": 11287,
       "baseline_total": 14237,
-      "unique_occupations": 115,
+      "unique_occupations": 117,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0110",
           "title": "ECONOMIST",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 1001,
+          "current": 1036,
           "baseline": 1239,
-          "change": -238,
-          "pct": -19.2,
-          "percentage": 9.0
+          "change": -203,
+          "pct": -16.4,
+          "percentage": 9.2
         },
         {
           "rank": 2,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 987,
+          "current": 1018,
           "baseline": 1133,
-          "change": -146,
-          "pct": -12.9,
-          "percentage": 8.9
+          "change": -115,
+          "pct": -10.2,
+          "percentage": 9.0
         },
         {
           "rank": 3,
-          "occ_code": "1849",
-          "title": "WAGE AND HOUR INVESTIGATION SERIES",
+          "occ_code": "1822",
+          "title": "MINE SAFETY AND HEALTH INSPECTION SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 878,
-          "baseline": 1022,
-          "change": -144,
-          "pct": -14.1,
+          "current": 889,
+          "baseline": 1031,
+          "change": -142,
+          "pct": -13.8,
           "percentage": 7.9
         },
         {
           "rank": 4,
-          "occ_code": "1822",
-          "title": "MINE SAFETY AND HEALTH INSPECTION SERIES",
+          "occ_code": "1849",
+          "title": "WAGE AND HOUR INVESTIGATION SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 871,
-          "baseline": 1031,
-          "change": -160,
-          "pct": -15.5,
-          "percentage": 7.8
+          "current": 865,
+          "baseline": 1022,
+          "change": -157,
+          "pct": -15.4,
+          "percentage": 7.7
         },
         {
           "rank": 5,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 820,
+          "current": 831,
           "baseline": 1021,
-          "change": -201,
-          "pct": -19.7,
+          "change": -190,
+          "pct": -18.6,
           "percentage": 7.4
         },
         {
@@ -1813,54 +1813,54 @@
           "occ_code": "0991",
           "title": "WORKER'S COMPENSATION CLAIMS EXAMINING",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 817,
+          "current": 805,
           "baseline": 1113,
-          "change": -296,
-          "pct": -26.6,
-          "percentage": 7.4
+          "change": -308,
+          "pct": -27.7,
+          "percentage": 7.1
         },
         {
           "rank": 7,
           "occ_code": "0018",
           "title": "SAFETY AND OCCUPATIONAL HEALTH MANAGEMENT",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 745,
+          "current": 773,
           "baseline": 864,
-          "change": -119,
-          "pct": -13.8,
-          "percentage": 6.7
+          "change": -91,
+          "pct": -10.5,
+          "percentage": 6.8
         },
         {
           "rank": 8,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 581,
+          "current": 621,
           "baseline": 788,
-          "change": -207,
-          "pct": -26.3,
-          "percentage": 5.2
+          "change": -167,
+          "pct": -21.2,
+          "percentage": 5.5
         },
         {
           "rank": 9,
           "occ_code": "1801",
           "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 498,
+          "current": 514,
           "baseline": 920,
-          "change": -422,
-          "pct": -45.9,
-          "percentage": 4.5
+          "change": -406,
+          "pct": -44.1,
+          "percentage": 4.6
         },
         {
           "rank": 10,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 448,
+          "current": 449,
           "baseline": 600,
-          "change": -152,
-          "pct": -25.3,
+          "change": -151,
+          "pct": -25.2,
           "percentage": 4.0
         },
         {
@@ -1879,32 +1879,32 @@
           "occ_code": "0690",
           "title": "INDUSTRIAL HYGIENE",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 271,
+          "current": 277,
           "baseline": 308,
-          "change": -37,
-          "pct": -12.0,
-          "percentage": 2.4
+          "change": -31,
+          "pct": -10.1,
+          "percentage": 2.5
         },
         {
           "rank": 13,
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 221,
+          "current": 215,
           "baseline": 281,
-          "change": -60,
-          "pct": -21.4,
-          "percentage": 2.0
+          "change": -66,
+          "pct": -23.5,
+          "percentage": 1.9
         },
         {
           "rank": 14,
           "occ_code": "1802",
           "title": "COMPLIANCE INSPECTION AND SUPPORT",
           "family": "INVESTIGATION GROUP",
-          "current": 213,
+          "current": 214,
           "baseline": 286,
-          "change": -73,
-          "pct": -25.5,
+          "change": -72,
+          "pct": -25.2,
           "percentage": 1.9
         },
         {
@@ -1912,10 +1912,10 @@
           "occ_code": "0142",
           "title": "WORKFORCE DEVELOPMENT",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 156,
+          "current": 155,
           "baseline": 239,
-          "change": -83,
-          "pct": -34.7,
+          "change": -84,
+          "pct": -35.1,
           "percentage": 1.4
         }
       ]
@@ -1923,7 +1923,7 @@
     "ST": {
       "code": "ST",
       "name": "Department of State",
-      "current_total": 11252,
+      "current_total": 11211,
       "baseline_total": 14478,
       "unique_occupations": 127,
       "top_occupations": [
@@ -1932,206 +1932,206 @@
           "occ_code": "0967",
           "title": "PASSPORT AND VISA EXAMINING",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 2005,
+          "current": 2004,
           "baseline": 2058,
-          "change": -53,
+          "change": -54,
           "pct": -2.6,
-          "percentage": 17.8
+          "percentage": 17.9
         },
         {
           "rank": 2,
           "occ_code": "0130",
           "title": "FOREIGN AFFAIRS",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 1946,
+          "current": 1952,
           "baseline": 2835,
-          "change": -889,
-          "pct": -31.4,
-          "percentage": 17.3
+          "change": -883,
+          "pct": -31.1,
+          "percentage": 17.4
         },
         {
           "rank": 3,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1232,
+          "current": 1212,
           "baseline": 1589,
-          "change": -357,
-          "pct": -22.5,
-          "percentage": 10.9
+          "change": -377,
+          "pct": -23.7,
+          "percentage": 10.8
         },
         {
           "rank": 4,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 826,
+          "current": 829,
           "baseline": 979,
-          "change": -153,
-          "pct": -15.6,
-          "percentage": 7.3
+          "change": -150,
+          "pct": -15.3,
+          "percentage": 7.4
         },
         {
           "rank": 5,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 777,
+          "current": 767,
           "baseline": 1048,
-          "change": -271,
-          "pct": -25.9,
-          "percentage": 6.9
+          "change": -281,
+          "pct": -26.8,
+          "percentage": 6.8
         },
         {
           "rank": 6,
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 377,
+          "current": 371,
           "baseline": 522,
-          "change": -145,
-          "pct": -27.8,
-          "percentage": 3.4
+          "change": -151,
+          "pct": -28.9,
+          "percentage": 3.3
         },
         {
           "rank": 7,
           "occ_code": "0080",
           "title": "SECURITY ADMINISTRATION",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 293,
+          "current": 302,
           "baseline": 370,
-          "change": -77,
-          "pct": -20.8,
-          "percentage": 2.6
+          "change": -68,
+          "pct": -18.4,
+          "percentage": 2.7
         },
         {
           "rank": 8,
-          "occ_code": "0560",
-          "title": "BUDGET ANALYSIS",
-          "family": "ACCOUNTING AND BUDGET GROUP",
+          "occ_code": "0905",
+          "title": "GENERAL ATTORNEY",
+          "family": "LEGAL AND KINDRED GROUP",
           "current": 259,
-          "baseline": 313,
-          "change": -54,
-          "pct": -17.3,
+          "baseline": 323,
+          "change": -64,
+          "pct": -19.8,
           "percentage": 2.3
         },
         {
           "rank": 9,
-          "occ_code": "0905",
-          "title": "GENERAL ATTORNEY",
-          "family": "LEGAL AND KINDRED GROUP",
-          "current": 249,
-          "baseline": 323,
-          "change": -74,
-          "pct": -22.9,
-          "percentage": 2.2
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 258,
+          "baseline": 313,
+          "change": -55,
+          "pct": -17.6,
+          "percentage": 2.3
         },
         {
           "rank": 10,
-          "occ_code": "1102",
-          "title": "CONTRACTING",
-          "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 226,
-          "baseline": 273,
-          "change": -47,
-          "pct": -17.2,
-          "percentage": 2.0
-        },
-        {
-          "rank": 11,
           "occ_code": "0132",
           "title": "INTELLIGENCE",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 221,
+          "current": 217,
           "baseline": 265,
-          "change": -44,
-          "pct": -16.6,
-          "percentage": 2.0
+          "change": -48,
+          "pct": -18.1,
+          "percentage": 1.9
+        },
+        {
+          "rank": 11,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "current": 216,
+          "baseline": 273,
+          "change": -57,
+          "pct": -20.9,
+          "percentage": 1.9
         },
         {
           "rank": 12,
           "occ_code": "1712",
           "title": "TRAINING INSTRUCTION",
           "family": "EDUCATION GROUP",
-          "current": 212,
+          "current": 211,
           "baseline": 256,
-          "change": -44,
-          "pct": -17.2,
+          "change": -45,
+          "pct": -17.6,
           "percentage": 1.9
         },
         {
           "rank": 13,
-          "occ_code": "0341",
-          "title": "ADMINISTRATIVE OFFICER",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 177,
-          "baseline": 225,
-          "change": -48,
-          "pct": -21.3,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 178,
+          "baseline": 236,
+          "change": -58,
+          "pct": -24.6,
           "percentage": 1.6
         },
         {
           "rank": 14,
-          "occ_code": "0501",
-          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
-          "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 176,
-          "baseline": 236,
-          "change": -60,
-          "pct": -25.4,
+          "occ_code": "1035",
+          "title": "PUBLIC AFFAIRS",
+          "family": "INFORMATION AND ARTS GROUP",
+          "current": 177,
+          "baseline": 239,
+          "change": -62,
+          "pct": -25.9,
           "percentage": 1.6
         },
         {
           "rank": 15,
-          "occ_code": "1035",
-          "title": "PUBLIC AFFAIRS",
-          "family": "INFORMATION AND ARTS GROUP",
-          "current": 175,
-          "baseline": 239,
-          "change": -64,
-          "pct": -26.8,
-          "percentage": 1.6
+          "occ_code": "0341",
+          "title": "ADMINISTRATIVE OFFICER",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 169,
+          "baseline": 225,
+          "change": -56,
+          "pct": -24.9,
+          "percentage": 1.5
         }
       ]
     },
     "TD": {
       "code": "TD",
       "name": "Department of Transportation",
-      "current_total": 52791,
+      "current_total": 52800,
       "baseline_total": 57423,
-      "unique_occupations": 205,
+      "unique_occupations": 203,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "2152",
           "title": "AIR TRAFFIC CONTROL",
           "family": "TRANSPORTATION GROUP",
-          "current": 19834,
+          "current": 19892,
           "baseline": 18738,
-          "change": 1096,
-          "pct": 5.8,
-          "percentage": 37.6
+          "change": 1154,
+          "pct": 6.2,
+          "percentage": 37.7
         },
         {
           "rank": 2,
           "occ_code": "2101",
           "title": "TRANSPORTATION SPECIALIST",
           "family": "TRANSPORTATION GROUP",
-          "current": 6577,
+          "current": 6731,
           "baseline": 6603,
-          "change": -26,
-          "pct": -0.4,
-          "percentage": 12.5
+          "change": 128,
+          "pct": 1.9,
+          "percentage": 12.7
         },
         {
           "rank": 3,
           "occ_code": "1825",
           "title": "AVIATION SAFETY",
           "family": "INVESTIGATION GROUP",
-          "current": 4136,
+          "current": 4132,
           "baseline": 4212,
-          "change": -76,
-          "pct": -1.8,
+          "change": -80,
+          "pct": -1.9,
           "percentage": 7.8
         },
         {
@@ -2139,32 +2139,32 @@
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 2396,
+          "current": 2373,
           "baseline": 3319,
-          "change": -923,
-          "pct": -27.8,
+          "change": -946,
+          "pct": -28.5,
           "percentage": 4.5
         },
         {
           "rank": 5,
-          "occ_code": "2210",
-          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
-          "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 1488,
-          "baseline": 1866,
-          "change": -378,
-          "pct": -20.3,
+          "occ_code": "0801",
+          "title": "GENERAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "current": 1496,
+          "baseline": 1735,
+          "change": -239,
+          "pct": -13.8,
           "percentage": 2.8
         },
         {
           "rank": 6,
-          "occ_code": "0801",
-          "title": "GENERAL ENGINEERING",
-          "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 1487,
-          "baseline": 1735,
-          "change": -248,
-          "pct": -14.3,
+          "occ_code": "2210",
+          "title": "INFORMATION TECHNOLOGY MANAGEMENT",
+          "family": "INFORMATION TECHNOLOGY GROUP",
+          "current": 1458,
+          "baseline": 1866,
+          "change": -408,
+          "pct": -21.9,
           "percentage": 2.8
         },
         {
@@ -2172,10 +2172,10 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1335,
+          "current": 1332,
           "baseline": 1913,
-          "change": -578,
-          "pct": -30.2,
+          "change": -581,
+          "pct": -30.4,
           "percentage": 2.5
         },
         {
@@ -2183,10 +2183,10 @@
           "occ_code": "1801",
           "title": "GENERAL INSPECTION, INVESTIGATION, ENFORCEMENT, AND COMPLIANCE SERIES",
           "family": "INVESTIGATION GROUP",
-          "current": 1136,
+          "current": 1152,
           "baseline": 846,
-          "change": 290,
-          "pct": 34.3,
+          "change": 306,
+          "pct": 36.2,
           "percentage": 2.2
         },
         {
@@ -2194,10 +2194,10 @@
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1022,
+          "current": 1023,
           "baseline": 1332,
-          "change": -310,
-          "pct": -23.3,
+          "change": -309,
+          "pct": -23.2,
           "percentage": 1.9
         },
         {
@@ -2205,21 +2205,21 @@
           "occ_code": "0810",
           "title": "CIVIL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 982,
+          "current": 971,
           "baseline": 1365,
-          "change": -383,
-          "pct": -28.1,
-          "percentage": 1.9
+          "change": -394,
+          "pct": -28.9,
+          "percentage": 1.8
         },
         {
           "rank": 11,
           "occ_code": "0861",
           "title": "AEROSPACE ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 842,
+          "current": 831,
           "baseline": 891,
-          "change": -49,
-          "pct": -5.5,
+          "change": -60,
+          "pct": -6.7,
           "percentage": 1.6
         },
         {
@@ -2227,21 +2227,21 @@
           "occ_code": "2186",
           "title": "TECHNICAL SYSTEMS PROGRAM MANAGER",
           "family": "TRANSPORTATION GROUP",
-          "current": 664,
+          "current": 654,
           "baseline": 799,
-          "change": -135,
-          "pct": -16.9,
-          "percentage": 1.3
+          "change": -145,
+          "pct": -18.1,
+          "percentage": 1.2
         },
         {
           "rank": 13,
           "occ_code": "0344",
           "title": "MANAGEMENT AND PROGRAM CLERICAL AND ASSISTANCE",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 590,
+          "current": 589,
           "baseline": 753,
-          "change": -163,
-          "pct": -21.6,
+          "change": -164,
+          "pct": -21.8,
           "percentage": 1.1
         },
         {
@@ -2249,41 +2249,41 @@
           "occ_code": "0802",
           "title": "ENGINEERING TECHNICAL",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 566,
+          "current": 547,
           "baseline": 590,
-          "change": -24,
-          "pct": -4.1,
-          "percentage": 1.1
+          "change": -43,
+          "pct": -7.3,
+          "percentage": 1.0
         },
         {
           "rank": 15,
           "occ_code": "0855",
           "title": "ELECTRONICS ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 560,
+          "current": 546,
           "baseline": 628,
-          "change": -68,
-          "pct": -10.8,
-          "percentage": 1.1
+          "change": -82,
+          "pct": -13.1,
+          "percentage": 1.0
         }
       ]
     },
     "TR": {
       "code": "TR",
       "name": "Department of the Treasury",
-      "current_total": 83321,
+      "current_total": 83500,
       "baseline_total": 116709,
-      "unique_occupations": 177,
+      "unique_occupations": 179,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0962",
           "title": "CONTACT REPRESENTATIVE",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 18739,
+          "current": 18758,
           "baseline": 25041,
-          "change": -6302,
-          "pct": -25.2,
+          "change": -6283,
+          "pct": -25.1,
           "percentage": 22.5
         },
         {
@@ -2291,32 +2291,32 @@
           "occ_code": "0592",
           "title": "TAX EXAMINING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 10640,
+          "current": 11189,
           "baseline": 15152,
-          "change": -4512,
-          "pct": -29.8,
-          "percentage": 12.8
+          "change": -3963,
+          "pct": -26.2,
+          "percentage": 13.4
         },
         {
           "rank": 3,
           "occ_code": "0512",
           "title": "INTERNAL REVENUE AGENT",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 7598,
+          "current": 7495,
           "baseline": 11321,
-          "change": -3723,
-          "pct": -32.9,
-          "percentage": 9.1
+          "change": -3826,
+          "pct": -33.8,
+          "percentage": 9.0
         },
         {
           "rank": 4,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 7026,
+          "current": 6976,
           "baseline": 9482,
-          "change": -2456,
-          "pct": -25.9,
+          "change": -2506,
+          "pct": -26.4,
           "percentage": 8.4
         },
         {
@@ -2324,10 +2324,10 @@
           "occ_code": "0303",
           "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 5086,
+          "current": 5072,
           "baseline": 7131,
-          "change": -2045,
-          "pct": -28.7,
+          "change": -2059,
+          "pct": -28.9,
           "percentage": 6.1
         },
         {
@@ -2335,10 +2335,10 @@
           "occ_code": "0501",
           "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 4257,
+          "current": 4269,
           "baseline": 5813,
-          "change": -1556,
-          "pct": -26.8,
+          "change": -1544,
+          "pct": -26.6,
           "percentage": 5.1
         },
         {
@@ -2346,10 +2346,10 @@
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 3896,
+          "current": 3918,
           "baseline": 5800,
-          "change": -1904,
-          "pct": -32.8,
+          "change": -1882,
+          "pct": -32.4,
           "percentage": 4.7
         },
         {
@@ -2357,10 +2357,10 @@
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 2337,
+          "current": 2306,
           "baseline": 2663,
-          "change": -326,
-          "pct": -12.2,
+          "change": -357,
+          "pct": -13.4,
           "percentage": 2.8
         },
         {
@@ -2368,43 +2368,43 @@
           "occ_code": "1169",
           "title": "INTERNAL REVENUE OFFICER",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 2145,
+          "current": 2060,
           "baseline": 3416,
-          "change": -1271,
-          "pct": -37.2,
-          "percentage": 2.6
+          "change": -1356,
+          "pct": -39.7,
+          "percentage": 2.5
         },
         {
           "rank": 10,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1905,
+          "current": 1899,
           "baseline": 2771,
-          "change": -866,
-          "pct": -31.3,
+          "change": -872,
+          "pct": -31.5,
           "percentage": 2.3
         },
         {
           "rank": 11,
-          "occ_code": "0201",
-          "title": "HUMAN RESOURCES MANAGEMENT",
-          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 1887,
-          "baseline": 2711,
-          "change": -824,
-          "pct": -30.4,
-          "percentage": 2.3
-        },
-        {
-          "rank": 12,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 1847,
+          "current": 1865,
           "baseline": 2416,
-          "change": -569,
-          "pct": -23.6,
+          "change": -551,
+          "pct": -22.8,
+          "percentage": 2.2
+        },
+        {
+          "rank": 12,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "current": 1809,
+          "baseline": 2711,
+          "change": -902,
+          "pct": -33.3,
           "percentage": 2.2
         },
         {
@@ -2412,21 +2412,21 @@
           "occ_code": "0570",
           "title": "FINANCIAL INSTITUTION EXAMINING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 1744,
+          "current": 1703,
           "baseline": 2379,
-          "change": -635,
-          "pct": -26.7,
-          "percentage": 2.1
+          "change": -676,
+          "pct": -28.4,
+          "percentage": 2.0
         },
         {
           "rank": 14,
           "occ_code": "0503",
           "title": "FINANCIAL CLERICAL AND ASSISTANCE",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 1033,
+          "current": 1017,
           "baseline": 1742,
-          "change": -709,
-          "pct": -40.7,
+          "change": -725,
+          "pct": -41.6,
           "percentage": 1.2
         },
         {
@@ -2434,41 +2434,41 @@
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 968,
+          "current": 955,
           "baseline": 1447,
-          "change": -479,
-          "pct": -33.1,
-          "percentage": 1.2
+          "change": -492,
+          "pct": -34.0,
+          "percentage": 1.1
         }
       ]
     },
     "VA": {
       "code": "VA",
       "name": "Department of Veterans Affairs",
-      "current_total": 447225,
+      "current_total": 449243,
       "baseline_total": 479003,
-      "unique_occupations": 290,
+      "unique_occupations": 293,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0610",
           "title": "NURSE",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 92229,
+          "current": 92944,
           "baseline": 94410,
-          "change": -2181,
-          "pct": -2.3,
-          "percentage": 20.6
+          "change": -1466,
+          "pct": -1.6,
+          "percentage": 20.7
         },
         {
           "rank": 2,
           "occ_code": "0679",
           "title": "MEDICAL SUPPORT ASSISTANCE",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 35844,
+          "current": 35732,
           "baseline": 36576,
-          "change": -732,
-          "pct": -2.0,
+          "change": -844,
+          "pct": -2.3,
           "percentage": 8.0
         },
         {
@@ -2476,10 +2476,10 @@
           "occ_code": "0602",
           "title": "MEDICAL OFFICER",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 28578,
+          "current": 28852,
           "baseline": 30366,
-          "change": -1788,
-          "pct": -5.9,
+          "change": -1514,
+          "pct": -5.0,
           "percentage": 6.4
         },
         {
@@ -2487,21 +2487,21 @@
           "occ_code": "0185",
           "title": "SOCIAL WORK",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 20709,
+          "current": 21181,
           "baseline": 21665,
-          "change": -956,
-          "pct": -4.4,
-          "percentage": 4.6
+          "change": -484,
+          "pct": -2.2,
+          "percentage": 4.7
         },
         {
           "rank": 5,
           "occ_code": "0996",
           "title": "VETERANS CLAIMS EXAMINING",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 17825,
+          "current": 17987,
           "baseline": 20737,
-          "change": -2912,
-          "pct": -14.0,
+          "change": -2750,
+          "pct": -13.3,
           "percentage": 4.0
         },
         {
@@ -2509,10 +2509,10 @@
           "occ_code": "0620",
           "title": "PRACTICAL NURSE",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 14285,
+          "current": 14265,
           "baseline": 15047,
-          "change": -762,
-          "pct": -5.1,
+          "change": -782,
+          "pct": -5.2,
           "percentage": 3.2
         },
         {
@@ -2520,10 +2520,10 @@
           "occ_code": "0621",
           "title": "NURSING ASSISTANT",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 13740,
+          "current": 13752,
           "baseline": 14136,
-          "change": -396,
-          "pct": -2.8,
+          "change": -384,
+          "pct": -2.7,
           "percentage": 3.1
         },
         {
@@ -2531,10 +2531,10 @@
           "occ_code": "0660",
           "title": "PHARMACIST",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 12581,
+          "current": 12636,
           "baseline": 12706,
-          "change": -125,
-          "pct": -1.0,
+          "change": -70,
+          "pct": -0.6,
           "percentage": 2.8
         },
         {
@@ -2542,10 +2542,10 @@
           "occ_code": "3566",
           "title": "CUSTODIAL WORKING",
           "family": "GENERAL SERVICES AND SUPPORT WORK FAMILY",
-          "current": 10878,
+          "current": 10785,
           "baseline": 11865,
-          "change": -987,
-          "pct": -8.3,
+          "change": -1080,
+          "pct": -9.1,
           "percentage": 2.4
         },
         {
@@ -2553,10 +2553,10 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 8806,
+          "current": 8927,
           "baseline": 9926,
-          "change": -1120,
-          "pct": -11.3,
+          "change": -999,
+          "pct": -10.1,
           "percentage": 2.0
         },
         {
@@ -2564,43 +2564,43 @@
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 8431,
+          "current": 8536,
           "baseline": 10186,
-          "change": -1755,
-          "pct": -17.2,
+          "change": -1650,
+          "pct": -16.2,
           "percentage": 1.9
         },
         {
           "rank": 12,
-          "occ_code": "0640",
-          "title": "HEALTH AID AND TECHNICIAN",
-          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 8141,
-          "baseline": 8760,
-          "change": -619,
-          "pct": -7.1,
+          "occ_code": "0180",
+          "title": "PSYCHOLOGY",
+          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
+          "current": 8192,
+          "baseline": 8395,
+          "change": -203,
+          "pct": -2.4,
           "percentage": 1.8
         },
         {
           "rank": 13,
-          "occ_code": "0601",
-          "title": "GENERAL HEALTH SCIENCE",
+          "occ_code": "0640",
+          "title": "HEALTH AID AND TECHNICIAN",
           "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
-          "current": 8115,
-          "baseline": 8744,
-          "change": -629,
-          "pct": -7.2,
+          "current": 8137,
+          "baseline": 8760,
+          "change": -623,
+          "pct": -7.1,
           "percentage": 1.8
         },
         {
           "rank": 14,
-          "occ_code": "0180",
-          "title": "PSYCHOLOGY",
-          "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 8111,
-          "baseline": 8395,
-          "change": -284,
-          "pct": -3.4,
+          "occ_code": "0601",
+          "title": "GENERAL HEALTH SCIENCE",
+          "family": "MEDICAL, HOSPITAL, DENTAL, AND PUBLIC HEALTH GROUP",
+          "current": 8134,
+          "baseline": 8744,
+          "change": -610,
+          "pct": -7.0,
           "percentage": 1.8
         },
         {
@@ -2608,41 +2608,41 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 7397,
+          "current": 7358,
           "baseline": 9103,
-          "change": -1706,
-          "pct": -18.7,
-          "percentage": 1.7
+          "change": -1745,
+          "pct": -19.2,
+          "percentage": 1.6
         }
       ]
     },
     "EP": {
       "code": "EP",
       "name": "Environmental Protection Agency",
-      "current_total": 12397,
+      "current_total": 12278,
       "baseline_total": 16931,
-      "unique_occupations": 128,
+      "unique_occupations": 126,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1301",
           "title": "GENERAL PHYSICAL SCIENCE",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 2025,
+          "current": 2010,
           "baseline": 2575,
-          "change": -550,
-          "pct": -21.4,
-          "percentage": 16.3
+          "change": -565,
+          "pct": -21.9,
+          "percentage": 16.4
         },
         {
           "rank": 2,
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 1860,
+          "current": 1843,
           "baseline": 2274,
-          "change": -414,
-          "pct": -18.2,
+          "change": -431,
+          "pct": -19.0,
           "percentage": 15.0
         },
         {
@@ -2650,10 +2650,10 @@
           "occ_code": "0028",
           "title": "ENVIRONMENTAL PROTECTION SPECIALIST",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 1148,
+          "current": 1145,
           "baseline": 1724,
-          "change": -576,
-          "pct": -33.4,
+          "change": -579,
+          "pct": -33.6,
           "percentage": 9.3
         },
         {
@@ -2661,21 +2661,21 @@
           "occ_code": "0819",
           "title": "ENVIRONMENTAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 1061,
+          "current": 1048,
           "baseline": 1456,
-          "change": -395,
-          "pct": -27.1,
-          "percentage": 8.6
+          "change": -408,
+          "pct": -28.0,
+          "percentage": 8.5
         },
         {
           "rank": 5,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 942,
+          "current": 939,
           "baseline": 1276,
-          "change": -334,
-          "pct": -26.2,
+          "change": -337,
+          "pct": -26.4,
           "percentage": 7.6
         },
         {
@@ -2683,10 +2683,10 @@
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 831,
+          "current": 822,
           "baseline": 1134,
-          "change": -303,
-          "pct": -26.7,
+          "change": -312,
+          "pct": -27.5,
           "percentage": 6.7
         },
         {
@@ -2694,10 +2694,10 @@
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 572,
+          "current": 566,
           "baseline": 709,
-          "change": -137,
-          "pct": -19.3,
+          "change": -143,
+          "pct": -20.2,
           "percentage": 4.6
         },
         {
@@ -2705,10 +2705,10 @@
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 352,
+          "current": 346,
           "baseline": 550,
-          "change": -198,
-          "pct": -36.0,
+          "change": -204,
+          "pct": -37.1,
           "percentage": 2.8
         },
         {
@@ -2716,32 +2716,32 @@
           "occ_code": "1320",
           "title": "CHEMISTRY",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 332,
+          "current": 325,
           "baseline": 448,
-          "change": -116,
-          "pct": -25.9,
-          "percentage": 2.7
+          "change": -123,
+          "pct": -27.5,
+          "percentage": 2.6
         },
         {
           "rank": 10,
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 254,
+          "current": 262,
           "baseline": 273,
-          "change": -19,
-          "pct": -7.0,
-          "percentage": 2.0
+          "change": -11,
+          "pct": -4.0,
+          "percentage": 2.1
         },
         {
           "rank": 11,
           "occ_code": "1102",
           "title": "CONTRACTING",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 221,
+          "current": 222,
           "baseline": 304,
-          "change": -83,
-          "pct": -27.3,
+          "change": -82,
+          "pct": -27.0,
           "percentage": 1.8
         },
         {
@@ -2749,10 +2749,10 @@
           "occ_code": "1035",
           "title": "PUBLIC AFFAIRS",
           "family": "INFORMATION AND ARTS GROUP",
-          "current": 204,
+          "current": 199,
           "baseline": 288,
-          "change": -84,
-          "pct": -29.2,
+          "change": -89,
+          "pct": -30.9,
           "percentage": 1.6
         },
         {
@@ -2760,10 +2760,10 @@
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 199,
+          "current": 198,
           "baseline": 229,
-          "change": -30,
-          "pct": -13.1,
+          "change": -31,
+          "pct": -13.5,
           "percentage": 1.6
         },
         {
@@ -2771,21 +2771,21 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 193,
+          "current": 189,
           "baseline": 247,
-          "change": -54,
-          "pct": -21.9,
-          "percentage": 1.6
+          "change": -58,
+          "pct": -23.5,
+          "percentage": 1.5
         },
         {
           "rank": 15,
           "occ_code": "1109",
           "title": "GRANTS MANAGEMENT",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 149,
+          "current": 147,
           "baseline": 185,
-          "change": -36,
-          "pct": -19.5,
+          "change": -38,
+          "pct": -20.5,
           "percentage": 1.2
         }
       ]
@@ -2793,173 +2793,173 @@
     "NN": {
       "code": "NN",
       "name": "National Aeronautics and Space Administration",
-      "current_total": 15387,
+      "current_total": 18363,
       "baseline_total": 18078,
-      "unique_occupations": 104,
+      "unique_occupations": 106,
       "top_occupations": [
         {
           "rank": 1,
-          "occ_code": "0861",
-          "title": "AEROSPACE ENGINEERING",
-          "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 3752,
-          "baseline": 4400,
-          "change": -648,
-          "pct": -14.7,
-          "percentage": 24.4
-        },
-        {
-          "rank": 2,
           "occ_code": "0801",
           "title": "GENERAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 3337,
+          "current": 4104,
           "baseline": 3510,
-          "change": -173,
-          "pct": -4.9,
-          "percentage": 21.7
+          "change": 594,
+          "pct": 16.9,
+          "percentage": 22.3
+        },
+        {
+          "rank": 2,
+          "occ_code": "0861",
+          "title": "AEROSPACE ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "current": 4053,
+          "baseline": 4400,
+          "change": -347,
+          "pct": -7.9,
+          "percentage": 22.1
         },
         {
           "rank": 3,
-          "occ_code": "0301",
-          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 827,
-          "baseline": 962,
-          "change": -135,
-          "pct": -14.0,
-          "percentage": 5.4
-        },
-        {
-          "rank": 4,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 786,
+          "current": 974,
           "baseline": 664,
-          "change": 122,
-          "pct": 18.4,
-          "percentage": 5.1
+          "change": 310,
+          "pct": 46.7,
+          "percentage": 5.3
+        },
+        {
+          "rank": 4,
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 972,
+          "baseline": 962,
+          "change": 10,
+          "pct": 1.0,
+          "percentage": 5.3
         },
         {
           "rank": 5,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 742,
+          "current": 783,
           "baseline": 954,
-          "change": -212,
-          "pct": -22.2,
-          "percentage": 4.8
+          "change": -171,
+          "pct": -17.9,
+          "percentage": 4.3
         },
         {
           "rank": 6,
-          "occ_code": "1102",
-          "title": "CONTRACTING",
-          "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 617,
-          "baseline": 765,
-          "change": -148,
-          "pct": -19.3,
-          "percentage": 4.0
-        },
-        {
-          "rank": 7,
-          "occ_code": "0855",
-          "title": "ELECTRONICS ENGINEERING",
-          "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 506,
-          "baseline": 705,
-          "change": -199,
-          "pct": -28.2,
-          "percentage": 3.3
-        },
-        {
-          "rank": 8,
           "occ_code": "0854",
           "title": "COMPUTER ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 434,
+          "current": 649,
           "baseline": 600,
-          "change": -166,
+          "change": 49,
+          "pct": 8.2,
+          "percentage": 3.5
+        },
+        {
+          "rank": 7,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "current": 620,
+          "baseline": 765,
+          "change": -145,
+          "pct": -19.0,
+          "percentage": 3.4
+        },
+        {
+          "rank": 8,
+          "occ_code": "0802",
+          "title": "ENGINEERING TECHNICAL",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "current": 592,
+          "baseline": 257,
+          "change": 335,
+          "pct": 130.4,
+          "percentage": 3.2
+        },
+        {
+          "rank": 9,
+          "occ_code": "0855",
+          "title": "ELECTRONICS ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "current": 510,
+          "baseline": 705,
+          "change": -195,
           "pct": -27.7,
           "percentage": 2.8
         },
         {
-          "rank": 9,
-          "occ_code": "1301",
-          "title": "GENERAL PHYSICAL SCIENCE",
-          "family": "PHYSICAL SCIENCES GROUP",
-          "current": 385,
-          "baseline": 500,
-          "change": -115,
-          "pct": -23.0,
-          "percentage": 2.5
-        },
-        {
           "rank": 10,
-          "occ_code": "0802",
-          "title": "ENGINEERING TECHNICAL",
-          "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 325,
-          "baseline": 257,
-          "change": 68,
-          "pct": 26.5,
-          "percentage": 2.1
-        },
-        {
-          "rank": 11,
-          "occ_code": "1330",
-          "title": "ASTRONOMY AND SPACE SCIENCE",
-          "family": "PHYSICAL SCIENCES GROUP",
-          "current": 287,
-          "baseline": 352,
-          "change": -65,
-          "pct": -18.5,
-          "percentage": 1.9
-        },
-        {
-          "rank": 12,
-          "occ_code": "0560",
-          "title": "BUDGET ANALYSIS",
-          "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 270,
-          "baseline": 309,
-          "change": -39,
-          "pct": -12.6,
-          "percentage": 1.8
-        },
-        {
-          "rank": 13,
           "occ_code": "0850",
           "title": "ELECTRICAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 269,
+          "current": 447,
           "baseline": 304,
-          "change": -35,
-          "pct": -11.5,
-          "percentage": 1.7
+          "change": 143,
+          "pct": 47.0,
+          "percentage": 2.4
+        },
+        {
+          "rank": 11,
+          "occ_code": "0830",
+          "title": "MECHANICAL ENGINEERING",
+          "family": "ENGINEERING AND ARCHITECTURE GROUP",
+          "current": 414,
+          "baseline": 109,
+          "change": 305,
+          "pct": 279.8,
+          "percentage": 2.3
+        },
+        {
+          "rank": 12,
+          "occ_code": "1301",
+          "title": "GENERAL PHYSICAL SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "current": 396,
+          "baseline": 500,
+          "change": -104,
+          "pct": -20.8,
+          "percentage": 2.2
+        },
+        {
+          "rank": 13,
+          "occ_code": "1330",
+          "title": "ASTRONOMY AND SPACE SCIENCE",
+          "family": "PHYSICAL SCIENCES GROUP",
+          "current": 340,
+          "baseline": 352,
+          "change": -12,
+          "pct": -3.4,
+          "percentage": 1.9
         },
         {
           "rank": 14,
-          "occ_code": "0201",
-          "title": "HUMAN RESOURCES MANAGEMENT",
-          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 259,
-          "baseline": 323,
-          "change": -64,
-          "pct": -19.8,
-          "percentage": 1.7
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 339,
+          "baseline": 309,
+          "change": 30,
+          "pct": 9.7,
+          "percentage": 1.8
         },
         {
           "rank": 15,
-          "occ_code": "0806",
-          "title": "MATERIALS ENGINEERING",
+          "occ_code": "0899",
+          "title": "ENGINEERING AND ARCHITECTURE STUDENT TRAINEE",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 246,
-          "baseline": 263,
-          "change": -17,
-          "pct": -6.5,
+          "current": 297,
+          "baseline": 241,
+          "change": 56,
+          "pct": 23.2,
           "percentage": 1.6
         }
       ]
@@ -2967,7 +2967,7 @@
     "AM": {
       "code": "AM",
       "name": "U.S. Agency for International Development",
-      "current_total": 229,
+      "current_total": 231,
       "baseline_total": 4969,
       "unique_occupations": 22,
       "top_occupations": [
@@ -2980,51 +2980,51 @@
           "baseline": 84,
           "change": -30,
           "pct": -35.7,
-          "percentage": 23.6
+          "percentage": 23.4
         },
         {
           "rank": 2,
-          "occ_code": "1102",
-          "title": "CONTRACTING",
-          "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 30,
-          "baseline": 396,
-          "change": -366,
-          "pct": -92.4,
-          "percentage": 13.1
-        },
-        {
-          "rank": 3,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 29,
+          "current": 28,
           "baseline": 821,
-          "change": -792,
-          "pct": -96.5,
-          "percentage": 12.7
+          "change": -793,
+          "pct": -96.6,
+          "percentage": 12.1
+        },
+        {
+          "rank": 3,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "current": 27,
+          "baseline": 396,
+          "change": -369,
+          "pct": -93.2,
+          "percentage": 11.7
         },
         {
           "rank": 4,
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 22,
+          "current": 25,
           "baseline": 47,
-          "change": -25,
-          "pct": -53.2,
-          "percentage": 9.6
+          "change": -22,
+          "pct": -46.8,
+          "percentage": 10.8
         },
         {
           "rank": 5,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 19,
+          "current": 22,
           "baseline": 979,
-          "change": -960,
-          "pct": -98.1,
-          "percentage": 8.3
+          "change": -957,
+          "pct": -97.8,
+          "percentage": 9.5
         },
         {
           "rank": 6,
@@ -3035,7 +3035,7 @@
           "baseline": 118,
           "change": -102,
           "pct": -86.4,
-          "percentage": 7.0
+          "percentage": 6.9
         },
         {
           "rank": 7,
@@ -3053,33 +3053,33 @@
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 8,
+          "current": 9,
           "baseline": 136,
-          "change": -128,
-          "pct": -94.1,
-          "percentage": 3.5
+          "change": -127,
+          "pct": -93.4,
+          "percentage": 3.9
         },
         {
           "rank": 9,
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 8,
+          "current": 7,
           "baseline": 250,
-          "change": -242,
-          "pct": -96.8,
-          "percentage": 3.5
+          "change": -243,
+          "pct": -97.2,
+          "percentage": 3.0
         },
         {
           "rank": 10,
           "occ_code": "0341",
           "title": "ADMINISTRATIVE OFFICER",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 7,
+          "current": 6,
           "baseline": 205,
-          "change": -198,
-          "pct": -96.6,
-          "percentage": 3.1
+          "change": -199,
+          "pct": -97.1,
+          "percentage": 2.6
         },
         {
           "rank": 11,
@@ -3094,6 +3094,17 @@
         },
         {
           "rank": 12,
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 3,
+          "baseline": 55,
+          "change": -52,
+          "pct": -94.5,
+          "percentage": 1.3
+        },
+        {
+          "rank": 13,
           "occ_code": "0510",
           "title": "ACCOUNTING",
           "family": "ACCOUNTING AND BUDGET GROUP",
@@ -3104,7 +3115,7 @@
           "percentage": 1.3
         },
         {
-          "rank": 13,
+          "rank": 14,
           "occ_code": "1082",
           "title": "WRITING AND EDITING",
           "family": "INFORMATION AND ARTS GROUP",
@@ -3112,17 +3123,6 @@
           "baseline": 5,
           "change": -2,
           "pct": -40.0,
-          "percentage": 1.3
-        },
-        {
-          "rank": 14,
-          "occ_code": "0501",
-          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
-          "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 3,
-          "baseline": 55,
-          "change": -52,
-          "pct": -94.5,
           "percentage": 1.3
         },
         {
@@ -3141,85 +3141,85 @@
     "GS": {
       "code": "GS",
       "name": "General Services Administration",
-      "current_total": 8236,
+      "current_total": 8226,
       "baseline_total": 13367,
-      "unique_occupations": 83,
+      "unique_occupations": 84,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1102",
           "title": "CONTRACTING",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 1684,
+          "current": 1713,
           "baseline": 2313,
-          "change": -629,
-          "pct": -27.2,
-          "percentage": 20.4
+          "change": -600,
+          "pct": -25.9,
+          "percentage": 20.8
         },
         {
           "rank": 2,
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 1369,
+          "current": 1372,
           "baseline": 2140,
-          "change": -771,
-          "pct": -36.0,
-          "percentage": 16.6
+          "change": -768,
+          "pct": -35.9,
+          "percentage": 16.7
         },
         {
           "rank": 3,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 885,
+          "current": 888,
           "baseline": 1360,
-          "change": -475,
-          "pct": -34.9,
-          "percentage": 10.7
+          "change": -472,
+          "pct": -34.7,
+          "percentage": 10.8
         },
         {
           "rank": 4,
           "occ_code": "1176",
           "title": "BUILDING MANAGEMENT",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 661,
+          "current": 653,
           "baseline": 903,
-          "change": -242,
-          "pct": -26.8,
-          "percentage": 8.0
+          "change": -250,
+          "pct": -27.7,
+          "percentage": 7.9
         },
         {
           "rank": 5,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 602,
+          "current": 590,
           "baseline": 1172,
-          "change": -570,
-          "pct": -48.6,
-          "percentage": 7.3
+          "change": -582,
+          "pct": -49.7,
+          "percentage": 7.2
         },
         {
           "rank": 6,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 514,
+          "current": 499,
           "baseline": 1095,
-          "change": -581,
-          "pct": -53.1,
-          "percentage": 6.2
+          "change": -596,
+          "pct": -54.4,
+          "percentage": 6.1
         },
         {
           "rank": 7,
           "occ_code": "1170",
           "title": "REALTY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 309,
+          "current": 312,
           "baseline": 495,
-          "change": -186,
-          "pct": -37.6,
+          "change": -183,
+          "pct": -37.0,
           "percentage": 3.8
         },
         {
@@ -3227,10 +3227,10 @@
           "occ_code": "2150",
           "title": "TRANSPORTATION OPERATIONS",
           "family": "TRANSPORTATION GROUP",
-          "current": 252,
+          "current": 256,
           "baseline": 359,
-          "change": -107,
-          "pct": -29.8,
+          "change": -103,
+          "pct": -28.7,
           "percentage": 3.1
         },
         {
@@ -3238,10 +3238,10 @@
           "occ_code": "0501",
           "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 196,
+          "current": 197,
           "baseline": 310,
-          "change": -114,
-          "pct": -36.8,
+          "change": -113,
+          "pct": -36.5,
           "percentage": 2.4
         },
         {
@@ -3249,43 +3249,43 @@
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 155,
+          "current": 152,
           "baseline": 249,
-          "change": -94,
-          "pct": -37.8,
-          "percentage": 1.9
+          "change": -97,
+          "pct": -39.0,
+          "percentage": 1.8
         },
         {
           "rank": 11,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 126,
+          "current": 125,
           "baseline": 185,
-          "change": -59,
-          "pct": -31.9,
+          "change": -60,
+          "pct": -32.4,
           "percentage": 1.5
         },
         {
           "rank": 12,
-          "occ_code": "0510",
-          "title": "ACCOUNTING",
+          "occ_code": "0560",
+          "title": "BUDGET ANALYSIS",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 123,
-          "baseline": 169,
-          "change": -46,
-          "pct": -27.2,
+          "current": 121,
+          "baseline": 242,
+          "change": -121,
+          "pct": -50.0,
           "percentage": 1.5
         },
         {
           "rank": 13,
-          "occ_code": "0560",
-          "title": "BUDGET ANALYSIS",
+          "occ_code": "0510",
+          "title": "ACCOUNTING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 123,
-          "baseline": 242,
-          "change": -119,
-          "pct": -49.2,
+          "current": 120,
+          "baseline": 169,
+          "change": -49,
+          "pct": -29.0,
           "percentage": 1.5
         },
         {
@@ -3293,10 +3293,10 @@
           "occ_code": "0511",
           "title": "AUDITING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 114,
+          "current": 116,
           "baseline": 128,
-          "change": -14,
-          "pct": -10.9,
+          "change": -12,
+          "pct": -9.4,
           "percentage": 1.4
         },
         {
@@ -3317,117 +3317,117 @@
       "name": "National Science Foundation",
       "current_total": 1119,
       "baseline_total": 1699,
-      "unique_occupations": 63,
+      "unique_occupations": 61,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 203,
+          "current": 201,
           "baseline": 256,
-          "change": -53,
-          "pct": -20.7,
-          "percentage": 18.1
+          "change": -55,
+          "pct": -21.5,
+          "percentage": 18.0
         },
         {
           "rank": 2,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 113,
+          "current": 107,
           "baseline": 163,
-          "change": -50,
-          "pct": -30.7,
-          "percentage": 10.1
+          "change": -56,
+          "pct": -34.4,
+          "percentage": 9.6
         },
         {
           "rank": 3,
           "occ_code": "1301",
           "title": "GENERAL PHYSICAL SCIENCE",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 89,
+          "current": 103,
           "baseline": 166,
-          "change": -77,
-          "pct": -46.4,
-          "percentage": 8.0
+          "change": -63,
+          "pct": -38.0,
+          "percentage": 9.2
         },
         {
           "rank": 4,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 64,
+          "current": 65,
           "baseline": 100,
-          "change": -36,
-          "pct": -36.0,
-          "percentage": 5.7
+          "change": -35,
+          "pct": -35.0,
+          "percentage": 5.8
         },
         {
           "rank": 5,
           "occ_code": "0401",
           "title": "GENERAL NATURAL RESOURCES MANAGEMENT AND BIOLOGICAL SCIENCES",
           "family": "BIOLOGICAL SCIENCES GROUP",
-          "current": 59,
+          "current": 65,
           "baseline": 99,
-          "change": -40,
-          "pct": -40.4,
-          "percentage": 5.3
+          "change": -34,
+          "pct": -34.3,
+          "percentage": 5.8
         },
         {
           "rank": 6,
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 53,
+          "current": 50,
           "baseline": 42,
-          "change": 11,
-          "pct": 26.2,
-          "percentage": 4.7
+          "change": 8,
+          "pct": 19.0,
+          "percentage": 4.5
         },
         {
           "rank": 7,
           "occ_code": "0801",
           "title": "GENERAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 47,
+          "current": 48,
           "baseline": 98,
-          "change": -51,
-          "pct": -52.0,
-          "percentage": 4.2
+          "change": -50,
+          "pct": -51.0,
+          "percentage": 4.3
         },
         {
           "rank": 8,
-          "occ_code": "0201",
-          "title": "HUMAN RESOURCES MANAGEMENT",
-          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 41,
-          "baseline": 54,
-          "change": -13,
-          "pct": -24.1,
-          "percentage": 3.7
-        },
-        {
-          "rank": 9,
           "occ_code": "1701",
           "title": "GENERAL EDUCATION AND TRAINING",
           "family": "EDUCATION GROUP",
-          "current": 40,
+          "current": 44,
           "baseline": 84,
-          "change": -44,
-          "pct": -52.4,
-          "percentage": 3.6
+          "change": -40,
+          "pct": -47.6,
+          "percentage": 3.9
+        },
+        {
+          "rank": 9,
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "current": 43,
+          "baseline": 54,
+          "change": -11,
+          "pct": -20.4,
+          "percentage": 3.8
         },
         {
           "rank": 10,
           "occ_code": "1109",
           "title": "GRANTS MANAGEMENT",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 39,
+          "current": 40,
           "baseline": 48,
-          "change": -9,
-          "pct": -18.8,
-          "percentage": 3.5
+          "change": -8,
+          "pct": -16.7,
+          "percentage": 3.6
         },
         {
           "rank": 11,
@@ -3445,97 +3445,97 @@
           "occ_code": "0101",
           "title": "SOCIAL SCIENCE",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 38,
+          "current": 34,
           "baseline": 66,
-          "change": -28,
-          "pct": -42.4,
-          "percentage": 3.4
+          "change": -32,
+          "pct": -48.5,
+          "percentage": 3.0
         },
         {
           "rank": 13,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 26,
+          "current": 25,
           "baseline": 35,
-          "change": -9,
-          "pct": -25.7,
-          "percentage": 2.3
+          "change": -10,
+          "pct": -28.6,
+          "percentage": 2.2
         },
         {
           "rank": 14,
           "occ_code": "0303",
           "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 23,
+          "current": 22,
           "baseline": 26,
-          "change": -3,
-          "pct": -11.5,
-          "percentage": 2.1
+          "change": -4,
+          "pct": -15.4,
+          "percentage": 2.0
         },
         {
           "rank": 15,
           "occ_code": "1530",
           "title": "STATISTICS",
           "family": "MATHEMATICS AND STATISTICS GROUP",
-          "current": 21,
+          "current": 20,
           "baseline": 26,
-          "change": -5,
-          "pct": -19.2,
-          "percentage": 1.9
+          "change": -6,
+          "pct": -23.1,
+          "percentage": 1.8
         }
       ]
     },
     "NU": {
       "code": "NU",
       "name": "Nuclear Regulatory Commission",
-      "current_total": 2451,
+      "current_total": 2428,
       "baseline_total": 2926,
-      "unique_occupations": 83,
+      "unique_occupations": 85,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0801",
           "title": "GENERAL ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 718,
+          "current": 719,
           "baseline": 909,
-          "change": -191,
-          "pct": -21.0,
-          "percentage": 29.3
+          "change": -190,
+          "pct": -20.9,
+          "percentage": 29.6
         },
         {
           "rank": 2,
           "occ_code": "0840",
           "title": "NUCLEAR ENGINEERING",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 247,
+          "current": 238,
           "baseline": 280,
-          "change": -33,
-          "pct": -11.8,
-          "percentage": 10.1
+          "change": -42,
+          "pct": -15.0,
+          "percentage": 9.8
         },
         {
           "rank": 3,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 142,
+          "current": 137,
           "baseline": 160,
-          "change": -18,
-          "pct": -11.2,
-          "percentage": 5.8
+          "change": -23,
+          "pct": -14.4,
+          "percentage": 5.6
         },
         {
           "rank": 4,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 126,
+          "current": 128,
           "baseline": 142,
-          "change": -16,
-          "pct": -11.3,
-          "percentage": 5.1
+          "change": -14,
+          "pct": -9.9,
+          "percentage": 5.3
         },
         {
           "rank": 5,
@@ -3553,22 +3553,22 @@
           "occ_code": "1306",
           "title": "HEALTH PHYSICS",
           "family": "PHYSICAL SCIENCES GROUP",
-          "current": 110,
+          "current": 105,
           "baseline": 138,
-          "change": -28,
-          "pct": -20.3,
-          "percentage": 4.5
+          "change": -33,
+          "pct": -23.9,
+          "percentage": 4.3
         },
         {
           "rank": 7,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 82,
+          "current": 85,
           "baseline": 92,
-          "change": -10,
-          "pct": -10.9,
-          "percentage": 3.3
+          "change": -7,
+          "pct": -7.6,
+          "percentage": 3.5
         },
         {
           "rank": 8,
@@ -3586,25 +3586,14 @@
           "occ_code": "0318",
           "title": "SECRETARY",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 77,
+          "current": 70,
           "baseline": 98,
-          "change": -21,
-          "pct": -21.4,
-          "percentage": 3.1
-        },
-        {
-          "rank": 10,
-          "occ_code": "0343",
-          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 71,
-          "baseline": 100,
-          "change": -29,
-          "pct": -29.0,
+          "change": -28,
+          "pct": -28.6,
           "percentage": 2.9
         },
         {
-          "rank": 11,
+          "rank": 10,
           "occ_code": "0340",
           "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
@@ -3615,14 +3604,25 @@
           "percentage": 2.8
         },
         {
+          "rank": 11,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 62,
+          "baseline": 100,
+          "change": -38,
+          "pct": -38.0,
+          "percentage": 2.6
+        },
+        {
           "rank": 12,
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 56,
+          "current": 55,
           "baseline": 55,
-          "change": 1,
-          "pct": 1.8,
+          "change": 0,
+          "pct": 0.0,
           "percentage": 2.3
         },
         {
@@ -3630,11 +3630,11 @@
           "occ_code": "0303",
           "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 45,
+          "current": 46,
           "baseline": 58,
-          "change": -13,
-          "pct": -22.4,
-          "percentage": 1.8
+          "change": -12,
+          "pct": -20.7,
+          "percentage": 1.9
         },
         {
           "rank": 14,
@@ -3652,85 +3652,85 @@
           "occ_code": "0560",
           "title": "BUDGET ANALYSIS",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 35,
+          "current": 37,
           "baseline": 29,
-          "change": 6,
-          "pct": 20.7,
-          "percentage": 1.4
+          "change": 8,
+          "pct": 27.6,
+          "percentage": 1.5
         }
       ]
     },
     "OM": {
       "code": "OM",
       "name": "Office of Personnel Management",
-      "current_total": 2017,
+      "current_total": 2054,
       "baseline_total": 3055,
-      "unique_occupations": 57,
+      "unique_occupations": 60,
       "top_occupations": [
         {
           "rank": 1,
-          "occ_code": "0901",
-          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
-          "family": "LEGAL AND KINDRED GROUP",
-          "current": 300,
-          "baseline": 357,
-          "change": -57,
-          "pct": -16.0,
-          "percentage": 14.9
+          "occ_code": "0201",
+          "title": "HUMAN RESOURCES MANAGEMENT",
+          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
+          "current": 303,
+          "baseline": 399,
+          "change": -96,
+          "pct": -24.1,
+          "percentage": 14.8
         },
         {
           "rank": 2,
-          "occ_code": "0962",
-          "title": "CONTACT REPRESENTATIVE",
+          "occ_code": "0901",
+          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 294,
-          "baseline": 377,
-          "change": -83,
-          "pct": -22.0,
+          "current": 299,
+          "baseline": 357,
+          "change": -58,
+          "pct": -16.2,
           "percentage": 14.6
         },
         {
           "rank": 3,
-          "occ_code": "0201",
-          "title": "HUMAN RESOURCES MANAGEMENT",
-          "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 292,
-          "baseline": 399,
-          "change": -107,
-          "pct": -26.8,
-          "percentage": 14.5
+          "occ_code": "0962",
+          "title": "CONTACT REPRESENTATIVE",
+          "family": "LEGAL AND KINDRED GROUP",
+          "current": 293,
+          "baseline": 377,
+          "change": -84,
+          "pct": -22.3,
+          "percentage": 14.3
         },
         {
           "rank": 4,
-          "occ_code": "0343",
-          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 223,
-          "baseline": 387,
-          "change": -164,
-          "pct": -42.4,
-          "percentage": 11.1
-        },
-        {
-          "rank": 5,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 210,
+          "current": 232,
           "baseline": 309,
-          "change": -99,
-          "pct": -32.0,
-          "percentage": 10.4
+          "change": -77,
+          "pct": -24.9,
+          "percentage": 11.3
+        },
+        {
+          "rank": 5,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 224,
+          "baseline": 387,
+          "change": -163,
+          "pct": -42.1,
+          "percentage": 10.9
         },
         {
           "rank": 6,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 150,
+          "current": 153,
           "baseline": 350,
-          "change": -200,
-          "pct": -57.1,
+          "change": -197,
+          "pct": -56.3,
           "percentage": 7.4
         },
         {
@@ -3742,17 +3742,17 @@
           "baseline": 167,
           "change": -51,
           "pct": -30.5,
-          "percentage": 5.8
+          "percentage": 5.6
         },
         {
           "rank": 8,
           "occ_code": "0080",
           "title": "SECURITY ADMINISTRATION",
           "family": "MISCELLANEOUS OCCUPATIONS GROUP",
-          "current": 55,
+          "current": 56,
           "baseline": 58,
-          "change": -3,
-          "pct": -5.2,
+          "change": -2,
+          "pct": -3.4,
           "percentage": 2.7
         },
         {
@@ -3764,40 +3764,40 @@
           "baseline": 50,
           "change": -4,
           "pct": -8.0,
-          "percentage": 2.3
+          "percentage": 2.2
         },
         {
           "rank": 10,
           "occ_code": "0511",
           "title": "AUDITING",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 41,
+          "current": 39,
           "baseline": 64,
-          "change": -23,
-          "pct": -35.9,
-          "percentage": 2.0
+          "change": -25,
+          "pct": -39.1,
+          "percentage": 1.9
         },
         {
           "rank": 11,
           "occ_code": "0180",
           "title": "PSYCHOLOGY",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 31,
+          "current": 32,
           "baseline": 49,
-          "change": -18,
-          "pct": -36.7,
-          "percentage": 1.5
+          "change": -17,
+          "pct": -34.7,
+          "percentage": 1.6
         },
         {
           "rank": 12,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 28,
+          "current": 30,
           "baseline": 36,
-          "change": -8,
-          "pct": -22.2,
-          "percentage": 1.4
+          "change": -6,
+          "pct": -16.7,
+          "percentage": 1.5
         },
         {
           "rank": 13,
@@ -3826,140 +3826,140 @@
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 18,
+          "current": 16,
           "baseline": 22,
-          "change": -4,
-          "pct": -18.2,
-          "percentage": 0.9
+          "change": -6,
+          "pct": -27.3,
+          "percentage": 0.8
         }
       ]
     },
     "SB": {
       "code": "SB",
       "name": "Small Business Administration",
-      "current_total": 5032,
+      "current_total": 4890,
       "baseline_total": 8562,
-      "unique_occupations": 50,
+      "unique_occupations": 51,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "1101",
           "title": "GENERAL BUSINESS AND INDUSTRY",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 1395,
+          "current": 1295,
           "baseline": 2435,
-          "change": -1040,
-          "pct": -42.7,
-          "percentage": 27.7
+          "change": -1140,
+          "pct": -46.8,
+          "percentage": 26.5
         },
         {
           "rank": 2,
           "occ_code": "1165",
           "title": "LOAN SPECIALIST",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 1114,
+          "current": 1132,
           "baseline": 2153,
-          "change": -1039,
-          "pct": -48.3,
-          "percentage": 22.1
+          "change": -1021,
+          "pct": -47.4,
+          "percentage": 23.1
         },
         {
           "rank": 3,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 412,
+          "current": 396,
           "baseline": 621,
-          "change": -209,
-          "pct": -33.7,
-          "percentage": 8.2
+          "change": -225,
+          "pct": -36.2,
+          "percentage": 8.1
         },
         {
           "rank": 4,
           "occ_code": "0301",
           "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 382,
+          "current": 362,
           "baseline": 446,
-          "change": -64,
-          "pct": -14.3,
-          "percentage": 7.6
+          "change": -84,
+          "pct": -18.8,
+          "percentage": 7.4
         },
         {
           "rank": 5,
           "occ_code": "0828",
           "title": "CONSTRUCTION ANALYST",
           "family": "ENGINEERING AND ARCHITECTURE GROUP",
-          "current": 297,
+          "current": 283,
           "baseline": 669,
-          "change": -372,
-          "pct": -55.6,
-          "percentage": 5.9
+          "change": -386,
+          "pct": -57.7,
+          "percentage": 5.8
         },
         {
           "rank": 6,
-          "occ_code": "0950",
-          "title": "PARALEGAL SPECIALIST",
-          "family": "LEGAL AND KINDRED GROUP",
-          "current": 190,
-          "baseline": 353,
-          "change": -163,
-          "pct": -46.2,
+          "occ_code": "0343",
+          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
+          "current": 186,
+          "baseline": 191,
+          "change": -5,
+          "pct": -2.6,
           "percentage": 3.8
         },
         {
           "rank": 7,
-          "occ_code": "1035",
-          "title": "PUBLIC AFFAIRS",
-          "family": "INFORMATION AND ARTS GROUP",
-          "current": 190,
-          "baseline": 194,
-          "change": -4,
-          "pct": -2.1,
+          "occ_code": "0950",
+          "title": "PARALEGAL SPECIALIST",
+          "family": "LEGAL AND KINDRED GROUP",
+          "current": 184,
+          "baseline": 353,
+          "change": -169,
+          "pct": -47.9,
           "percentage": 3.8
         },
         {
           "rank": 8,
-          "occ_code": "0340",
-          "title": "PROGRAM MANAGEMENT",
-          "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 166,
-          "baseline": 195,
-          "change": -29,
-          "pct": -14.9,
-          "percentage": 3.3
-        },
-        {
-          "rank": 9,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 164,
+          "current": 176,
           "baseline": 275,
-          "change": -111,
-          "pct": -40.4,
+          "change": -99,
+          "pct": -36.0,
+          "percentage": 3.6
+        },
+        {
+          "rank": 9,
+          "occ_code": "1035",
+          "title": "PUBLIC AFFAIRS",
+          "family": "INFORMATION AND ARTS GROUP",
+          "current": 162,
+          "baseline": 194,
+          "change": -32,
+          "pct": -16.5,
           "percentage": 3.3
         },
         {
           "rank": 10,
-          "occ_code": "0343",
-          "title": "MANAGEMENT AND PROGRAM ANALYSIS",
+          "occ_code": "0340",
+          "title": "PROGRAM MANAGEMENT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 122,
-          "baseline": 191,
-          "change": -69,
-          "pct": -36.1,
-          "percentage": 2.4
+          "current": 128,
+          "baseline": 195,
+          "change": -67,
+          "pct": -34.4,
+          "percentage": 2.6
         },
         {
           "rank": 11,
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 96,
+          "current": 93,
           "baseline": 176,
-          "change": -80,
-          "pct": -45.5,
+          "change": -83,
+          "pct": -47.2,
           "percentage": 1.9
         },
         {
@@ -3967,43 +3967,43 @@
           "occ_code": "1160",
           "title": "FINANCIAL ANALYSIS",
           "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 60,
+          "current": 54,
           "baseline": 80,
-          "change": -20,
-          "pct": -25.0,
-          "percentage": 1.2
+          "change": -26,
+          "pct": -32.5,
+          "percentage": 1.1
         },
         {
           "rank": 13,
           "occ_code": "0986",
           "title": "LEGAL ASSISTANCE",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 53,
+          "current": 51,
           "baseline": 84,
-          "change": -31,
-          "pct": -36.9,
-          "percentage": 1.1
+          "change": -33,
+          "pct": -39.3,
+          "percentage": 1.0
         },
         {
           "rank": 14,
-          "occ_code": "1102",
-          "title": "CONTRACTING",
-          "family": "BUSINESS AND INDUSTRY GROUP",
-          "current": 47,
-          "baseline": 75,
-          "change": -28,
-          "pct": -37.3,
-          "percentage": 0.9
+          "occ_code": "0501",
+          "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
+          "family": "ACCOUNTING AND BUDGET GROUP",
+          "current": 48,
+          "baseline": 58,
+          "change": -10,
+          "pct": -17.2,
+          "percentage": 1.0
         },
         {
           "rank": 15,
-          "occ_code": "1811",
-          "title": "CRIMINAL INVESTIGATION",
-          "family": "INVESTIGATION GROUP",
-          "current": 46,
-          "baseline": 79,
-          "change": -33,
-          "pct": -41.8,
+          "occ_code": "1102",
+          "title": "CONTRACTING",
+          "family": "BUSINESS AND INDUSTRY GROUP",
+          "current": 44,
+          "baseline": 75,
+          "change": -31,
+          "pct": -41.3,
           "percentage": 0.9
         }
       ]
@@ -4011,96 +4011,96 @@
     "SZ": {
       "code": "SZ",
       "name": "Social Security Administration",
-      "current_total": 49457,
+      "current_total": 49753,
       "baseline_total": 57384,
-      "unique_occupations": 94,
+      "unique_occupations": 92,
       "top_occupations": [
         {
           "rank": 1,
           "occ_code": "0105",
           "title": "SOCIAL INSURANCE ADMINISTRATION",
           "family": "SOCIAL SCIENCE, PSYCHOLOGY, AND WELFARE GROUP",
-          "current": 24242,
+          "current": 24471,
           "baseline": 26843,
-          "change": -2601,
-          "pct": -9.7,
-          "percentage": 49.0
+          "change": -2372,
+          "pct": -8.8,
+          "percentage": 49.2
         },
         {
           "rank": 2,
           "occ_code": "0962",
           "title": "CONTACT REPRESENTATIVE",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 8402,
+          "current": 8447,
           "baseline": 9612,
-          "change": -1210,
-          "pct": -12.6,
+          "change": -1165,
+          "pct": -12.1,
           "percentage": 17.0
         },
         {
           "rank": 3,
-          "occ_code": "0901",
-          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
-          "family": "LEGAL AND KINDRED GROUP",
-          "current": 3058,
-          "baseline": 3502,
-          "change": -444,
-          "pct": -12.7,
-          "percentage": 6.2
-        },
-        {
-          "rank": 4,
           "occ_code": "2210",
           "title": "INFORMATION TECHNOLOGY MANAGEMENT",
           "family": "INFORMATION TECHNOLOGY GROUP",
-          "current": 2976,
+          "current": 3051,
           "baseline": 3920,
-          "change": -944,
-          "pct": -24.1,
-          "percentage": 6.0
+          "change": -869,
+          "pct": -22.2,
+          "percentage": 6.1
+        },
+        {
+          "rank": 4,
+          "occ_code": "0901",
+          "title": "GENERAL LEGAL AND KINDRED ADMINISTRATION",
+          "family": "LEGAL AND KINDRED GROUP",
+          "current": 3034,
+          "baseline": 3502,
+          "change": -468,
+          "pct": -13.4,
+          "percentage": 6.1
         },
         {
           "rank": 5,
           "occ_code": "0905",
           "title": "GENERAL ATTORNEY",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 2696,
+          "current": 2648,
           "baseline": 3171,
-          "change": -475,
-          "pct": -15.0,
-          "percentage": 5.5
+          "change": -523,
+          "pct": -16.5,
+          "percentage": 5.3
         },
         {
           "rank": 6,
           "occ_code": "0343",
           "title": "MANAGEMENT AND PROGRAM ANALYSIS",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 1880,
+          "current": 1846,
           "baseline": 2132,
-          "change": -252,
-          "pct": -11.8,
-          "percentage": 3.8
+          "change": -286,
+          "pct": -13.4,
+          "percentage": 3.7
         },
         {
           "rank": 7,
           "occ_code": "0986",
           "title": "LEGAL ASSISTANCE",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 1425,
+          "current": 1406,
           "baseline": 1711,
-          "change": -286,
-          "pct": -16.7,
-          "percentage": 2.9
+          "change": -305,
+          "pct": -17.8,
+          "percentage": 2.8
         },
         {
           "rank": 8,
           "occ_code": "0935",
           "title": "ADMINISTRATIVE LAW JUDGE",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 974,
+          "current": 985,
           "baseline": 1110,
-          "change": -136,
-          "pct": -12.3,
+          "change": -125,
+          "pct": -11.3,
           "percentage": 2.0
         },
         {
@@ -4119,43 +4119,43 @@
           "occ_code": "0950",
           "title": "PARALEGAL SPECIALIST",
           "family": "LEGAL AND KINDRED GROUP",
-          "current": 519,
+          "current": 530,
           "baseline": 660,
-          "change": -141,
-          "pct": -21.4,
-          "percentage": 1.0
+          "change": -130,
+          "pct": -19.7,
+          "percentage": 1.1
         },
         {
           "rank": 11,
           "occ_code": "0201",
           "title": "HUMAN RESOURCES MANAGEMENT",
           "family": "HUMAN RESOURCES MANAGEMENT GROUP",
-          "current": 425,
+          "current": 429,
           "baseline": 804,
-          "change": -379,
-          "pct": -47.1,
+          "change": -375,
+          "pct": -46.6,
           "percentage": 0.9
         },
         {
           "rank": 12,
-          "occ_code": "0301",
-          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
+          "occ_code": "0303",
+          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 391,
-          "baseline": 735,
-          "change": -344,
-          "pct": -46.8,
+          "current": 382,
+          "baseline": 474,
+          "change": -92,
+          "pct": -19.4,
           "percentage": 0.8
         },
         {
           "rank": 13,
-          "occ_code": "0303",
-          "title": "MISCELLANEOUS CLERK AND ASSISTANT",
+          "occ_code": "0301",
+          "title": "MISCELLANEOUS ADMINISTRATION AND PROGRAM",
           "family": "GENERAL ADMINISTRATIVE, CLERICAL, AND OFFICE SERVICES GROUP",
-          "current": 373,
-          "baseline": 474,
-          "change": -101,
-          "pct": -21.3,
+          "current": 379,
+          "baseline": 735,
+          "change": -356,
+          "pct": -48.4,
           "percentage": 0.8
         },
         {
@@ -4163,10 +4163,10 @@
           "occ_code": "1811",
           "title": "CRIMINAL INVESTIGATION",
           "family": "INVESTIGATION GROUP",
-          "current": 180,
+          "current": 199,
           "baseline": 230,
-          "change": -50,
-          "pct": -21.7,
+          "change": -31,
+          "pct": -13.5,
           "percentage": 0.4
         },
         {
@@ -4174,10 +4174,10 @@
           "occ_code": "0501",
           "title": "FINANCIAL ADMINISTRATION AND PROGRAM",
           "family": "ACCOUNTING AND BUDGET GROUP",
-          "current": 160,
+          "current": 161,
           "baseline": 174,
-          "change": -14,
-          "pct": -8.0,
+          "change": -13,
+          "pct": -7.5,
           "percentage": 0.3
         }
       ]

@@ -3,7 +3,7 @@
 Centralized Contractor Name Normalization Utility
 
 This module provides a single source of truth for contractor name normalization
-across the TSC platform. It consolidates 5 inconsistent normalization functions
+across the FORM platform. It consolidates 5 inconsistent normalization functions
 found across different scripts and provides systematic entity resolution.
 
 Usage:
@@ -41,7 +41,7 @@ class ContractorNormalizer:
     def __init__(self):
         self.logger = logging.getLogger(__name__)
 
-        # Business suffix mappings (most comprehensive found across TSC scripts)
+        # Business suffix mappings (most comprehensive found across FORM scripts)
         self.suffix_mappings = {
             # Corporation variations
             " CORPORATION": " CORP",
@@ -414,7 +414,7 @@ class ContractorNormalizer:
             True if all known cases normalize correctly
         """
         test_cases = [
-            # General Dynamics IT case from a PI's email
+            # General Dynamics IT case
             [
                 "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
                 "GENERAL DYNAMICS INFORMATION TECHNOLOGY INC.",

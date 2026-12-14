@@ -1,5 +1,5 @@
 /**
- * TSC Provenance Ontology System
+ * FORM Provenance Ontology System
  *
  * Computational ontology where every factual claim traces to verified sources.
  * Two-layer approach:

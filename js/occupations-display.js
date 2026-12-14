@@ -4,7 +4,7 @@
  * Self-contained IIFE; does not depend on federal-app.js globals.
  *
  * Data sources:
- *   data/fedscope_occupations.json         (August 2026 snapshot; drives the
+ *   data/fedscope_occupations.json         (October 2026 snapshot; drives the
  *                                            federal-wide top-15 chart, 2.3.1.4)
  *   data/agency_occupation_changes.json    (per-agency top-15 + change vs
  *                                            Jan 2025 baseline, ticket 2.5)
@@ -40,7 +40,7 @@
     // Batch B2b of [internal note, not in this copy]; until 2026-10-04 a private list of
     // 15. Without cfo-act.js on the page, whatever the data file holds.
     var CFO = (window.CFO_ACT && window.CFO_ACT.agencies) ? window.CFO_ACT : null;
-    // The table opens on Agriculture (REL.tgF.6, PI (WashU) 2026-11-11).
+    // The table opens on Agriculture (REL.tgF.6).
     var DEFAULT_AGENCY = 'AG';
 
     function agencyCodes(data) {
@@ -91,14 +91,14 @@
             + '<div style="padding: 16px; background: #f9fafb; border-bottom: 1px solid #e5e7eb;">'
             + '<div style="font-size: 16px; font-weight: 700; color: #1e40af;">' + escapeHtml(agency.name) + '</div>'
             + '<div style="font-size: 13px; color: #6b7280; margin-top: 4px;">'
-            + agency.current_total.toLocaleString() + ' employees (August 2026) &bull; '
+            + agency.current_total.toLocaleString() + ' employees (October 2026) &bull; '
             + agency.unique_occupations + ' unique job types &bull; '
             + 'net change since ' + baseLabel + ': <span style="color:' + (net < 0 ? '#dc2626' : '#059669') + ';font-weight:600;">'
             + netSign + net.toLocaleString() + '</span>'
             + '</div>'
             // Open question 5 default (B2a/B2b): USAID stays one of the 24, with a note.
             + (currentAgency === 'AM'
-                ? '<div style="font-size: 12px; color: #6b7280; margin-top: 4px;">USAID was folded into the State Department during 2025, so the August 2026 cube holds only a small remnant of it.</div>'
+                ? '<div style="font-size: 12px; color: #6b7280; margin-top: 4px;">USAID was folded into the State Department during 2025, so the October 2026 cube holds only a small remnant of it.</div>'
                 : '')
             + '</div>'
             + '<div style="padding: 16px; overflow-x: auto;">'
@@ -142,7 +142,7 @@
             + '<thead><tr style="border-bottom: 1px solid #e5e7eb; text-align: left;">'
             + '<th style="padding-bottom: 8px; color: #6b7280; font-weight: 500; width: 32px;">#</th>'
             + '<th style="padding-bottom: 8px; color: #6b7280; font-weight: 500;">Job Type</th>'
-            + '<th style="padding-bottom: 8px; color: #6b7280; font-weight: 500; text-align: right;">Employees (August 2026)</th>'
+            + '<th style="padding-bottom: 8px; color: #6b7280; font-weight: 500; text-align: right;">Employees (October 2026)</th>'
             + '<th style="padding-bottom: 8px; color: #6b7280; font-weight: 500; text-align: right; width: 130px;">Change since ' + escapeHtml(baseLabel) + '</th>'
             + '<th style="padding-bottom: 8px; color: #6b7280; font-weight: 500; text-align: right; width: 140px;">% of Agency</th>'
             + '</tr></thead>'

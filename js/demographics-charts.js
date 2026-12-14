@@ -3,8 +3,8 @@
  * for the Federal Overview page. Uses Chart.js (loaded by federal-analysis.html).
  *
  * Data sources:
- *   data/fedscope_demographics.json      (OPM FedScope August 2026 snapshot)
- *   data/fedscope_changes.json           (Jan 2025 vs August 2026 agency+subagency deltas)
+ *   data/fedscope_demographics.json      (OPM FedScope October 2026 snapshot)
+ *   data/fedscope_changes.json           (Jan 2025 vs October 2026 agency+subagency deltas)
  *   data/fedscope_occupation_changes.json (top-15 occupation changes, ticket 2.3.2.2)
  *   data/separations_by_agency.json      (OPM Separations by agency/subagency, ticket 2.4.2)
  *   data/accessions_by_agency.json       (OPM Accessions by agency/subagency, ticket 2.4.3)
@@ -230,7 +230,7 @@
             var occContainerSnap = document.getElementById('occ-changes-container');
             if (occContainerSnap) occContainerSnap.style.display = 'none';
             if (occChangesChart) { occChangesChart.destroy(); occChangesChart = null; }
-            if (sectionTitle) sectionTitle.textContent = 'Workforce Demographics (OPM FedScope, August 2026)';
+            if (sectionTitle) sectionTitle.textContent = 'Workforce Demographics (OPM FedScope, October 2026)';
             if (sourceText) setSourceText(sourceText, snapshotSourceText());
         } else if (view === 'changes') {
             // Ticket 2.3.2.1: the changes view shows grade changes and age
@@ -309,7 +309,7 @@
                 if (occPlot) occPlot.style.display = '';
                 if (occNote) occNote.style.display = 'none';
                 if (occHeading) occHeading.textContent =
-                    'Largest Occupation Changes (Federal-wide, Jan 2025 to August 2026)';
+                    'Largest Occupation Changes (Federal-wide, Jan 2025 to October 2026)';
             } else if (occChangesData) {
                 if (occChangesChart) { occChangesChart.destroy(); occChangesChart = null; }
                 if (occPlot) occPlot.style.display = 'none';
@@ -323,7 +323,7 @@
                 if (occHeading) occHeading.textContent = 'Largest Occupation Changes';
             }
 
-            if (sectionTitle) sectionTitle.textContent = 'Workforce Changes (Jan 2025 to August 2026)';
+            if (sectionTitle) sectionTitle.textContent = 'Workforce Changes (Jan 2025 to October 2026)';
             if (sourceText) setSourceText(sourceText, changesSourceText());
         }
     }
@@ -339,12 +339,12 @@
     // Source lines that fold in the current agency scope (ticket 2.3.3).
     function snapshotSourceText() {
         var scope = scopeLabel(snapshotData);
-        var base = 'Source: OPM FedScope Employment Cube (August 2026).';
+        var base = 'Source: OPM FedScope Employment Cube (October 2026).';
         if (currentAgency && snapshotData && snapshotData.agencies[currentAgency]) {
             var n = snapshotData.agencies[currentAgency].total_employees;
             // Open question 5 default (B2a/B2b): USAID stays one of the 24, with a note.
             var usaid = currentAgency === 'AM'
-                ? ' USAID was folded into the State Department during 2025, so the August 2026 cube holds only a small remnant of it.'
+                ? ' USAID was folded into the State Department during 2025, so the October 2026 cube holds only a small remnant of it.'
                 : '';
             return base + ' Showing ' + scope + ' ('
                 + (typeof n === 'number' ? n.toLocaleString() : '?') + ' employees).' + usaid;
@@ -357,7 +357,7 @@
 
     function changesSourceText() {
         var scope = scopeLabel(changesData);
-        return 'Source: FORM-computed from OPM FedScope record-level cubes (Jan 2025 to August 2026). '
+        return 'Source: FORM-computed from OPM FedScope record-level cubes (Jan 2025 to October 2026). '
             + 'Showing ' + scope + '. GS-grade changes use a consistent GS-only definition across both '
             + 'endpoints. Age changes are exact '
             + 'headcounts per bracket.';
@@ -663,7 +663,7 @@
                                 return sign + (v / 1000).toFixed(1) + 'k';
                             }
                         },
-                        title: { display: true, text: 'Change (Jan 2025 to August 2026)', font: { size: 11 } }
+                        title: { display: true, text: 'Change (Jan 2025 to October 2026)', font: { size: 11 } }
                     }
                 }
             }
@@ -745,7 +745,7 @@
                                 return sign + (v / 1000).toFixed(1) + 'k';
                             }
                         },
-                        title: { display: true, text: 'Change (Jan 2025 to August 2026)', font: { size: 11 } }
+                        title: { display: true, text: 'Change (Jan 2025 to October 2026)', font: { size: 11 } }
                     }
                 }
             }
@@ -1211,7 +1211,7 @@
                     x: {
                         stacked: true,
                         ticks: { font: { size: 10 }, callback: function (v) { return window.formatAxisThousands(v); } },
-                        title: { display: true, text: 'Employees (August 2026)', font: { size: 11 } }
+                        title: { display: true, text: 'Employees (October 2026)', font: { size: 11 } }
                     },
                     y: { stacked: true, ticks: { font: { size: 10 } } }
                 }
@@ -1226,7 +1226,7 @@
     }
 
     // Ticket 2.3.2.2: the 15 largest occupational-series changes by magnitude,
-    // federal-wide (all agencies), Jan 2025 -> August 2026. Horizontal bars
+    // federal-wide (all agencies), Jan 2025 -> October 2026. Horizontal bars
     // (occupation titles are long); red for losses, green for gains; ranked by
     // absolute change (as delivered by build_fedscope_occupation_changes.py).
     function renderOccChangesChart(data) {
@@ -1284,7 +1284,7 @@
                                 return window.formatAxisThousands(v, { plus: true });
                             }
                         },
-                        title: { display: true, text: 'Change in employees (Jan 2025 to August 2026)', font: { size: 11 } }
+                        title: { display: true, text: 'Change in employees (Jan 2025 to October 2026)', font: { size: 11 } }
                     },
                     y: { ticks: { font: { size: 10 } } }
                 }
@@ -1293,7 +1293,7 @@
 
         var heading = document.getElementById('occ-changes-heading');
         if (heading) {
-            heading.textContent = 'Largest Occupation Changes (Federal-wide, Jan 2025 to August 2026)';
+            heading.textContent = 'Largest Occupation Changes (Federal-wide, Jan 2025 to October 2026)';
         }
     }
 

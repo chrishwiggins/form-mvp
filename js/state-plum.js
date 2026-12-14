@@ -24,18 +24,18 @@
     let bureauFilter = '';  // WALK.15: lowercase substring typed into #bureau-search
     let currentSort = { key: 'current', dir: 'desc' };
     // REL.tgF.9: the page opens on Agriculture. Looked up by name so this
-    // file still names no agency keys (tests/unit/data/plum-cfo-act.test.js).
+    // file still names no agency keys.
     let currentAgency = CFO_ACT.agencies.find(function (a) {
         return a.name === 'Department of Agriculture';
     }).key;
-    let currentData = null;   // plum_book_current.json  (July 2026)
+    let currentData = null;   // plum_book_current.json  (retrieved 2026-09-29)
     let compData = null;      // plum_book_comparison.json (carries the Biden baseline)
     let data2025 = null;      // plum_book_2025.json      (Wayback 2025-07-11)
     let vacancyChart = null;  // Chart instances, destroyed on agency switch
     let changesChart = null;
 
     // Ticket 3.5: time-point toggle. Three snapshots exist: Biden archive
-    // (2021-2025), mid-2025 (Wayback 2025-07-11), and current (July 2026).
+    // (2021-2025), mid-2025 (Wayback 2025-07-11), and current (retrieved 2026-09-29).
     // A comparison is (fromKey -> toKey). The "to" side is always a FULL snapshot
     // (2025 or current) so the table's filled/by_type columns are populated;
     // Biden is baseline-only (org-level total/vacant, no filled/by_type), so it
@@ -49,7 +49,7 @@
     // term (positions with an incumbent at the end plus listed vacancies), so
     // it is labeled by that date. The archive's full-term union is kept in the
     // comparison file as biden_term_union_positions for reference.
-    const SNAP_LABEL = { biden: 'Jan 2025', s2025: 'Jul 2025', current: 'Jul 2026' };
+    const SNAP_LABEL = { biden: 'Jan 2025', s2025: 'Jul 2025', current: 'Sep 2026' };
     let compareFrom = 'biden';
     let compareTo = 'current';
 
@@ -67,6 +67,17 @@
             .then(function (d) { positionsData = d; return d; })
             .catch(function () { return null; });
         return positionsLoading;
+    }
+
+    // The list is the latest pull whatever comparison the toggle shows,
+    // so name its month (the file's as_of) beside the count.
+    function positionsAsOf() {
+        const a = positionsData && positionsData.as_of;
+        const m = a && /^(\d{4})-(\d{2})/.exec(a);
+        if (!m) return '';
+        const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
+            'August', 'September', 'October', 'November', 'December'];
+        return ' listed in ' + months[Number(m[2]) - 1] + ' ' + m[1];
     }
 
     async function init() {
@@ -258,7 +269,7 @@
         renderVacancyChart();
         renderChangesChart();
 
-        // REL.tgF.10 and REL.tgF.11 (PI (WashU) 2026-11-11): no source link
+        // REL.tgF.10 and REL.tgF.11: no source link
         // on the Vacancy Rates or Position Changes charts; the description
         // under the title names the sources.
     }
@@ -532,7 +543,7 @@
         }).join('');
 
         return '<div style="font-size:12px; color:#374151; margin-bottom:8px; font-weight:600;">'
-            + escapeHtml(bureauName) + ' &mdash; ' + org.total + ' positions ('
+            + escapeHtml(bureauName) + ' &mdash; ' + org.total + ' positions' + positionsAsOf() + ' ('
             + '<span style="color:#059669;">' + org.filled + ' filled</span>, '
             + '<span style="color:#dc2626;">' + org.vacant + ' vacant</span>)'
             + '</div>'

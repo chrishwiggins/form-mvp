@@ -281,6 +281,7 @@
         <div class="container">
             <h1>Our Methods</h1>
             <p>The figures on this beta site are drawn from official government records on the federal workforce, senior appointees, and contract spending: all publicly available data from the U.S. Office of Personnel Management and USASpending.gov. This page lists each data source, what information we use from it, and a link to the original source enabling all data points to be traced to a government website or resource.</p>
+            <p>The code and data behind this site are open source on GitHub: <a href="https://github.com/chrishwiggins/form-mvp">github.com/chrishwiggins/form-mvp</a>.</p>
             <p class="page-meta" id="sources-updated" style="font-size: 13px; color: #9ca3af; margin-top: 8px;"></p>
         </div>
     </section>
@@ -337,10 +338,10 @@
             <p>Across the site you will see three headline figures for how the federal workforce changed. All three are correct; they measure different things over different windows and coverage. They should not be expected to match.</p>
             <ul>
                 <li><strong>494,619 separations (Workforce page).</strong> Total separations since January 20, 2025, through August 2026, governmentwide, from OPM Workforce Changes. With 230,590 accessions over the same window, the implied net personnel-action flow is &minus;264,029. This is a <em>flow over about 19 months</em>, not a headcount level.</li>
-                <li><strong>&minus;274,167 positions reduced, &minus;12.1% (Federal Overview).</strong> Headcount snapshot delta: 2,274,914 (January 2025) to 2,000,747 (August 2026), across the 24 CFO Act agencies and select independent agencies (six agencies outside the CFO Act, shown together as &ldquo;Other agencies&rdquo;), from OPM FedScope. This is the <em>level change over about 19 months</em>.</li>
-                <li><strong>&minus;279,753, &minus;12.1% (governmentwide callout, Workforce page).</strong> Same snapshot and same window as the 274,167, but all federal agencies rather than the 30 on the Federal Overview: January 2025 (2,304,585) to August 2026 (2,024,832), OPM FedScope.</li>
+                <li><strong>&minus;278,496 positions reduced, &minus;12.2% (Federal Overview).</strong> Headcount snapshot delta: 2,274,914 (January 2025) to 1,996,418 (October 2026), across the 24 CFO Act agencies and select independent agencies (six agencies outside the CFO Act, shown together as &ldquo;Other agencies&rdquo;), from OPM FedScope. This is the <em>level change over about 21 months</em>.</li>
+                <li><strong>&minus;283,983, &minus;12.3% (governmentwide callout, Workforce page).</strong> Same snapshot and same window as the 278,496, but all federal agencies rather than the 30 on the Federal Overview: January 2025 (2,304,585) to October 2026 (2,020,602), OPM FedScope.</li>
             </ul>
-            <p>All three cover about 19 months from January 2025. The gaps come from two axes: the measure (personnel-action flow vs headcount level) and the coverage (the 30 agencies on the Federal Overview vs all agencies). Nothing is inconsistent; the numbers answer different questions.</p>
+            <p>All three start in January 2025: the separations count covers about 19 months, the two headcount changes about 21. The gaps come from two axes: the measure (personnel-action flow vs headcount level) and the coverage (the 30 agencies on the Federal Overview vs all agencies). Nothing is inconsistent; the numbers answer different questions.</p>
         </section>
         <section id="calculations" class="method">
             <h2><span class="source-pill tier-c">Tier C</span>Derived calculations (overview)</h2>
@@ -383,9 +384,9 @@
         </section>
         <section id="temporal-integration" class="method">
             <h2><span class="source-pill tier-c">Tier C</span>Temporal integration</h2>
-            <p>Different sources have different update cadences. USASpending refreshes daily; FedScope publishes annually in September; CBJ documents land once per fiscal year cycle.</p>
+            <p>Different sources have different update cadences. USASpending refreshes daily; the Office of Personnel Management publishes workforce counts monthly, about five weeks after each month ends; CBJ documents land once per fiscal year cycle.</p>
             <p>When a FORM view combines data with mismatched fiscal years (e.g., FY2025 spending vs FY2024 headcount because the FY2025 FedScope snapshot has not been released yet), the badge's temporal-health indicator switches to <em>caution</em> and the panel notes the year mismatch explicitly.</p>
-            <p>Default temporal-health buckets are based on age since collection: ≤90 days <em>high</em>, ≤365 days <em>medium</em>, ≤540 days <em>caution</em>, otherwise <em>warning</em>. Per-source overrides can be passed via the badge's <code>temporalHealth</code> config when an annual-cadence source is being measured against a different rule (FedScope at 350 days is fresh by its own standards).</p>
+            <p>Default temporal-health buckets are based on age since collection: ≤90 days <em>high</em>, ≤365 days <em>medium</em>, ≤540 days <em>caution</em>, otherwise <em>warning</em>. Per-source overrides can be passed via the badge's <code>temporalHealth</code> config when an annual-cadence source is being measured against a different rule (a budget document at 350 days is fresh by its own standards).</p>
             <p class="src-link">Code: <code>js/components/provenance-badge.js</code> (calculateTemporalHealth)</p>
         </section>
         </section>

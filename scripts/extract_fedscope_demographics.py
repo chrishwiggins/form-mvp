@@ -2,7 +2,7 @@
 """
 Extract FedScope GS grade, tenure, and age distributions by agency/subagency.
 
-Auto-detects which cube release is available in the TSC dropbox and uses the
+Auto-detects which cube release is available in the FORM dropbox and uses the
 newest one. Currently supported releases:
 
   - 202503 Employment (March 2025):

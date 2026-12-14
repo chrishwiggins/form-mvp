@@ -18,12 +18,12 @@ Smoke-test without a client:
     uv run --script src/form_mcp.py --selftest
 
 Never served: data_notes.json and contractor_name_notes.json. Those are
-PM/developer-only on the site (C1 fix, 0dffa06), and this server has no roles,
+not public on the site, and this server has no roles,
 so it must not read them. ALLOWED_FILES below is the guard; the tool functions
 open files only through _load(), which enforces it.
 
 The tool functions are plain Python and do not import mcp, so tests can call
-them directly (tests/python/test_form_mcp.py).
+them directly.
 """
 
 import json

@@ -33,7 +33,7 @@ from contractor_normalizer import ContractorNormalizer
 # at 0 bytes and a COMPLETED fetch was misread as dead and redundantly rerun.
 sys.stdout.reconfigure(line_buffering=True)
 
-# Agency codes (matches existing TSC data)
+# Agency codes (matches existing FORM data)
 AGENCY_CODES = {
     "state": {"code": "019", "name": "Department of State"},
     "va": {"code": "036", "name": "Department of Veterans Affairs"},
@@ -625,6 +625,12 @@ def main():
         else:
             print(f"  {agency}: ERROR - {data.get('error', 'Unknown')}")
 
+    # Exit nonzero when any agency failed, so `make` and update_site.sh
+    # report the failure instead of passing stale files off as fresh.
+    failed = [k for k, v in results.items() if "contractors" not in v]
+    if failed:
+        print(f"❌ {len(failed)} of {len(results)} agencies failed: {', '.join(sorted(failed))}")
+        return 1
     return 0
 
 

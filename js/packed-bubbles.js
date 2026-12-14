@@ -142,7 +142,7 @@
             .on('mouseover', function(event, d) {
                 d3.select(this).attr('opacity', 1).attr('stroke-width', 2.5);
                 const pct = totalValue > 0 ? ((d.data.value / totalValue) * 100).toFixed(1) : 0;
-                let html = `<strong>${d.data.name}</strong><br>${formatDollars(d.data.value)} (${pct}%)`;
+                let html = `<strong>${d.data.name}</strong><br>${formatDollars(d.data.value)} (${pct}% of the ${items.length} shown)`;
                 if (d.data.code) html += `<br><span style="opacity:0.7">PSC: ${d.data.code}</span>`;
                 if (d.data.agencies) html += `<br><span style="opacity:0.7">${d.data.agencies} ${d.data.agencies === 1 ? 'agency' : 'agencies'}</span>`;
                 tooltip.html(html)

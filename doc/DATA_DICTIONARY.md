@@ -18,7 +18,7 @@ from the edition's file list, so it changes when the list does.
 ## data/age_tenure_crosstab.json
 
 - Size: 40 KB
-- Source: OPM Federal Workforce Data Employment record cube (2026-08),
+- Source: OPM Federal Workforce Data Employment record cube (2026-10),
   one row per employee; age from age_bracket, years of service banded
   from numeric length_of_service_years. The 24 CFO Act agencies, exactly
   reconciled per agency against data/fedscope_demographics.json.
@@ -50,7 +50,7 @@ from the edition's file list, so it changes when the list does.
 
 - Size: 115 KB
 - Source: FORM-computed from OPM FedScope Employment cubes (2025-01
-  fwd_record baseline, 2026-08 FWD current). Per-agency top-15
+  fwd_record baseline, 2026-10 FWD current). Per-agency top-15
   occupational series with change vs baseline. Current per-agency counts
   use the same extractor as data/fedscope_occupations.json. Regenerate:
   uv run python3 scripts/build_agency_occupation_changes.py --current
@@ -72,13 +72,13 @@ from the edition's file list, so it changes when the list does.
 ## data/bargaining_unit_status.json
 
 - Size: 32 KB
-- Source: OPM FedScope Employment Cube 202608 (August 2026, record
+- Source: OPM FedScope Employment Cube 202610 (October 2026, record
   level), field bargaining_unit_status. ELIGIBLE_IN_BU means the
   employee's position is in a certified bargaining unit; OPM does not
   record union membership. Shares are over employees whose status OPM
   published; OPM redacts the status for some agencies, and a department
   with more than 50% redacted has no share. Regenerate: uv run python3
-  scripts/extract_bargaining_unit.py --cube "202608 Employment"
+  scripts/extract_bargaining_unit.py --cube "202610 Employment"
 - Read by: js/demographics-charts.js, workforce-changes.html
 - Named in scripts: scripts/extract_bargaining_unit.py
 
@@ -96,7 +96,7 @@ from the edition's file list, so it changes when the list does.
   every MVP page (PI decision 2026-09-30; plan in
   [internal note, not in this copy]). Hand-kept. Browser copy is generated: uv run
   python3 [internal script, not in this copy] (writes js/shared/cfo-act.js).
-  Drift test: tests/unit/data/cfo-act-agencies.test.js.
+  Drift test: in the full repository.
 - Read by: js/components/working-provenance-system.js,
   js/contract-display.js, js/demographics-charts.js,
   js/occupations-display.js, js/plum-charts.js, js/shared/cfo-act.js,
@@ -178,16 +178,16 @@ from the edition's file list, so it changes when the list does.
 
 ## data/employment_baseline.json
 
-- Size: 526 B
+- Size: 527 B
 - Source: OPM FedScope record-level Employment cubes, governmentwide
   totals (all agencies): OPM Federal Workforce Data (Employment,
-  2025-01); OPM Federal Workforce Data (Employment, 2026-08).
+  2025-01); OPM Federal Workforce Data (Employment, 2026-10).
 - Read by: js/workforce-changes.js, workforce-changes.html
 - Named in scripts: scripts/build_employment_baseline.py
 
 ## data/external_sources.json
 
-- Size: 4 KB
+- Size: 7 KB
 - Description: Registry of external transparency data sources evaluated
   for FORM integration. Each source carries explicit provenance
   metadata: tier (A/B/C/D authority), temporal health, methodology, and
@@ -204,10 +204,10 @@ from the edition's file list, so it changes when the list does.
 ## data/fedscope_changes.json
 
 - Size: 188 KB
-- Description: Workforce changes between 2025-01 and 2026-08: GS grade
+- Description: Workforce changes between 2025-01 and 2026-10: GS grade
   shifts, age-bracket shifts, and subagency headcount changes.
 - Source: FORM-computed from OPM FedScope record-level cubes (2025-01 →
-  2026-08)
+  2026-10)
 - Read by: js/demographics-charts.js, js/workforce-changes.js
 - Named in scripts: scripts/build_fedscope_changes_from_snapshots.py,
   scripts/extract_fedscope_changes.py,
@@ -218,7 +218,7 @@ from the edition's file list, so it changes when the list does.
 - Size: 2 MB
 - Description: GS grade, tenure, and age distributions by agency and
   subagency
-- Source: OPM Federal Workforce Data (Employment, 2026-08)
+- Source: OPM Federal Workforce Data (Employment, 2026-10)
 - Read by: js/demographics-charts.js, js/shared/utils/constants.js
 - Named in scripts: scripts/build_age_tenure_crosstab.py,
   scripts/build_fedscope_changes_from_snapshots.py,
@@ -229,9 +229,9 @@ from the edition's file list, so it changes when the list does.
 
 - Size: 5 KB
 - Description: Top 15 occupational series by magnitude of headcount
-  change, federal-wide (all agencies), 2025-01 to 2026-08.
+  change, federal-wide (all agencies), 2025-01 to 2026-10.
 - Source: FORM-computed from OPM FedScope record-level cubes (2025-01 to
-  2026-08)
+  2026-10)
 - Read by: js/demographics-charts.js
 - Named in scripts: scripts/build_fedscope_occupation_changes.py
 
@@ -260,7 +260,7 @@ from the edition's file list, so it changes when the list does.
 
 ## data/headcount_monthly.json
 
-- Size: 813 KB
+- Size: 822 KB
 - Source: OPM employment snapshots, data.opm.gov/api/v1/files/employment
   (Parquet), downloaded by [internal script, not in this copy];
   manifest.json alongside the raw files
@@ -270,7 +270,7 @@ from the edition's file list, so it changes when the list does.
 
 ## data/plum_book_2025.json
 
-- Size: 242 KB
+- Size: 244 KB
 - Description: Political and career senior positions by agency, mid-2025
   snapshot
 - Source: OPM Plum Book (ESCS API), as archived by the Internet Archive
@@ -280,7 +280,7 @@ from the edition's file list, so it changes when the list does.
 
 ## data/plum_book_comparison.json
 
-- Size: 250 KB
+- Size: 251 KB
 - Source: OPM Plum Book comparison: Biden archive vs current
 - Read by: js/plum-charts.js, js/state-plum.js
 - Named in scripts: scripts/fetch_plum_book.py
