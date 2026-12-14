@@ -61,7 +61,7 @@ def _load(rel: str):
 
 
 def _edition_ok(fn):
-    """The open-source edition ships a subset of data/ (no recipient
+    """The source-available edition ships a subset of data/ (no recipient
     timelines), so a tool whose file is absent says so instead of raising."""
     @wraps(fn)
     def inner(*args, **kwargs):

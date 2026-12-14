@@ -1,8 +1,9 @@
-# FORM (open-source local edition)
+# FORM (source-available local edition)
 
 FORM is a static website that presents public U.S. federal workforce and
-contract-spending data. This repository is a clean, self-contained edition of
-the pages FORM shows the public. It runs entirely on your machine with one
+contract-spending data. This repository is a source-available local edition
+of FORM, free for non-commercial use under CC BY-NC 4.0: a clean,
+self-contained copy of the pages FORM shows the public. It runs entirely on your machine with one
 command, no login, no cloud account, no database, no secrets.
 
 Use of this repository constitutes acceptance of the terms of use for

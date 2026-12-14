@@ -2,8 +2,9 @@
 
 FORM (Federal Organization and Resource Monitor) presents public U.S. federal
 workforce, political-appointment and contract-spending data. This
-is the open-source edition: static HTML and JSON, with no login, no API keys
-and no database.
+is a source-available local edition of FORM, free for non-commercial use
+under CC BY-NC 4.0: static HTML and JSON, with no login, no API keys and no
+database.
 
 This guide is written for an AI agent acting for a person. Follow it top to
 bottom. Steps marked "User step" need the person; everything else you can do

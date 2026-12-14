@@ -394,5 +394,5 @@ from the edition's file list, so it changes when the list does.
 
 ## data/version.json
 
-- Size: 80 B
+- Size: 85 B
 - Read by: js/external-sources-app.js

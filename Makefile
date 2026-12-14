@@ -1,4 +1,4 @@
-# FORM (Federal Organization and Resource Monitor) - open-source local build.
+# FORM (Federal Organization and Resource Monitor) - source-available local build.
 #
 # The site is static HTML/JS/CSS + JSON data. It needs NO login, NO cloud,
 # NO database, NO secrets. `make` serves it in place with Python's stdlib.
